@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-11-21*
-*Total papers: 7302*
+*Generated: 2026-11-25*
+*Total papers: 7303*
 
 
 ## Cluster: aging_neuro
@@ -1642,6 +1642,13 @@
 **PMID:** 43022635  **DOI:** 10.3389/fimmu.2026.1950144
 **Entities:** Alzheimer, aging  
 **Abstract:** Brain aging involves concurrent changes in cerebral vessels, immune regulation, and waste clearance, yet these processes are often studied separately. This fragmented approach limits understanding of ...
+
+### Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study.
+**Authors:** Korologou-Linden R, Kang S, Han J, Ford J, Alexopoulou Z et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43079928  **DOI:** 10.1002/alz.72015
+**Entities:** Alzheimer, aging  
+**Abstract:** INTRODUCTION: Magnetic resonance imaging (MRI)-based brain age may provide a more informative marker of brain aging than chronological age alone. METHODS: We examined associations of brain age gap (BA...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  

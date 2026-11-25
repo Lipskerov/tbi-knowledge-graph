@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7302,
+  "n_papers": 7303,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -60,6 +60,14 @@
         "entities": "aging"
       },
       {
+        "pmid": "43079928",
+        "title": "Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study.",
+        "authors": "Korologou-Linden R, Kang S, Han J, Ford J, Alexopoulou Z et al.",
+        "year": 2026,
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "entities": "Alzheimer, aging"
+      },
+      {
         "pmid": "43030267",
         "title": "Mapping the Oral-Nutrition-Brain Axis in Aging: A Scoping Review of Evidence Linking Oral Health, Nutrition, and Cognitive Outcomes.",
         "authors": "Chamut S, Nowak H, Dadras S, Kumari R, Castrej\u00f3n-P\u00e9rez RC et al.",
@@ -82,14 +90,6 @@
         "year": 2026,
         "journal": "Aging brain",
         "entities": "neuroinflammation, BBB, Alzheimer"
-      },
-      {
-        "pmid": "42977507",
-        "title": "Mitochondria-Associated Membranes as a Convergent Hub of Brain Aging: From Neurodegeneration to Cerebral Ischemia.",
-        "authors": "Li M, Xu D, Li Y, Zhao Q",
-        "year": 2026,
-        "journal": "The European journal of neuroscience",
-        "entities": "Alzheimer, aging"
       }
     ],
     "exosomal_rna": [
@@ -805,12 +805,12 @@
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 1576
+      "paper_count": 1577
     },
     {
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1555
+      "paper_count": 1556
     },
     {
       "name": "GFAP",
@@ -952,7 +952,7 @@
     {
       "source": "Alzheimer",
       "target": "aging",
-      "weight": 862.0
+      "weight": 863.0
     },
     {
       "source": "GFAP",

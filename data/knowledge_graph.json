@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-21T15:16:21.169757",
-  "n_papers": 7302,
+  "generated_at": "2026-11-25T17:55:47.106153",
+  "n_papers": 7303,
   "n_entities": 115,
   "n_edges": 760,
   "cluster_stats": {
-    "aging_neuro": 1869,
+    "aging_neuro": 1870,
     "exosomal_rna": 399,
     "gfap_uchl1": 790,
     "nfl_tau": 805,
@@ -34,14 +34,14 @@
       "id": 710,
       "name": "aging",
       "type": "disease",
-      "paper_count": 1576,
+      "paper_count": 1577,
       "centrality": 0.3684
     },
     {
       "id": 42,
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1555,
+      "paper_count": 1556,
       "centrality": 0.4211
     },
     {
@@ -1769,8 +1769,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 862.0,
-      "n_papers": 862.0,
+      "weight": 863.0,
+      "n_papers": 863.0,
       "annotation": null
     },
     {
