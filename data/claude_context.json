@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7303,
+  "n_papers": 7307,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -60,6 +60,14 @@
         "entities": "aging"
       },
       {
+        "pmid": "43089951",
+        "title": "Single-Cell and Spatial Transcriptomic Perspectives on Brain Ageing and Alzheimer Disease Neuroinflammation: Shared Programs and Disease-Related Reorganization.",
+        "authors": "Guan J, Li X, Huang L",
+        "year": 2026,
+        "journal": "Biomolecules",
+        "entities": "tau, neuroinflammation, Alzheimer, MBP, aging"
+      },
+      {
         "pmid": "43079928",
         "title": "Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study.",
         "authors": "Korologou-Linden R, Kang S, Han J, Ford J, Alexopoulou Z et al.",
@@ -82,14 +90,6 @@
         "year": 2026,
         "journal": "Frontiers in immunology",
         "entities": "Alzheimer, aging"
-      },
-      {
-        "pmid": "43001258",
-        "title": "The hypertension-NVU-cognition Axis: Mechanisms and interventions.",
-        "authors": "Tao Z",
-        "year": 2026,
-        "journal": "Aging brain",
-        "entities": "neuroinflammation, BBB, Alzheimer"
       }
     ],
     "exosomal_rna": [
@@ -100,6 +100,14 @@
         "year": 2026,
         "journal": "bioRxiv",
         "entities": null
+      },
+      {
+        "pmid": "43091851",
+        "title": "Urinary Biomarkers in Traumatic Brain Injury: A Systematic Review.",
+        "authors": "Ding X, Deng Y, Gao G, Wu L",
+        "year": 2026,
+        "journal": "International journal of molecular sciences",
+        "entities": "S100B, mTBI, TBI"
       },
       {
         "pmid": "42975241",
@@ -163,14 +171,6 @@
         "authors": "Stewart W, Hejl C, Guleria RS, Gupta S",
         "year": 2026,
         "journal": "Neurotrauma reports",
-        "entities": "TBI"
-      },
-      {
-        "pmid": "42534937",
-        "title": "Advances in biomarkers for diagnosing and prognosticating disorders of consciousness.",
-        "authors": "Yang X, Luo Y, Chen Z, Li Y, Pan L et al.",
-        "year": 2026,
-        "journal": "Frontiers in neuroscience",
         "entities": "TBI"
       }
     ],
@@ -636,6 +636,22 @@
         "entities": "mTBI, TBI"
       },
       {
+        "pmid": "43091682",
+        "title": "Comparison of Prognostic Performance, Sensitivity, Specificity, and Long-Term Outcome Prediction in Biomarkers for Pediatric Traumatic Brain Injuries: A Review.",
+        "authors": "Fracasso JL, Russo L, Ahmed N",
+        "year": 2026,
+        "journal": "Medicina (Kaunas, Lithuania)",
+        "entities": null
+      },
+      {
+        "pmid": "43084405",
+        "title": "Infectious complications are preceded by specific longitudinal neutrophil cell surface patterns after polytrauma: Preliminary results of a prospective analysis.",
+        "authors": "H\u00fcbner CT, Klingebiel FK, Kalbas Y, de Fraiture E, Shehu A et al.",
+        "year": 2026,
+        "journal": "The journal of trauma and acute care surgery",
+        "entities": "TBI"
+      },
+      {
         "pmid": "43061366",
         "title": "Feasibility of a prehospital point-of-care bioassay in patients with mild traumatic brain injury (GFAP-TBI): a pilot simulation study.",
         "authors": "Quinlan M, Levy MJ, Vetreno KG, Meyer T, Ziai WC",
@@ -690,22 +706,6 @@
         "year": 2026,
         "journal": "Irish journal of medical science",
         "entities": "TNF-\u03b1, IL-1\u03b2, neuroinflammation, mTBI, TBI"
-      },
-      {
-        "pmid": "42764010",
-        "title": "CRISPR-AMPED: A CRISPR/Cas-based immunoassay with attomolar sensitivity enabled by magnetic proximity extension and detection.",
-        "authors": "Shao F, Hu J, Traylor A, Lei H, Zhang P et al.",
-        "year": 2026,
-        "journal": "Biosensors & bioelectronics",
-        "entities": "TBI, Alzheimer, Olink"
-      },
-      {
-        "pmid": "42746292",
-        "title": "Whole-blood point of care biomarker testing following traumatic brain injury.",
-        "authors": "Whitehouse DP, Richter S, Newcombe VFJ",
-        "year": 2026,
-        "journal": "Lancet regional health. Americas",
-        "entities": null
       }
     ],
     "tbi_proteomics": [
@@ -795,22 +795,22 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3741
+      "paper_count": 3743
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2384
+      "paper_count": 2385
     },
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 1577
+      "paper_count": 1578
     },
     {
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1556
+      "paper_count": 1557
     },
     {
       "name": "GFAP",
@@ -820,12 +820,12 @@
     {
       "name": "tau",
       "type": "protein",
-      "paper_count": 907
+      "paper_count": 908
     },
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 710
+      "paper_count": 711
     },
     {
       "name": "NfL",
@@ -865,7 +865,7 @@
     {
       "name": "S100B",
       "type": "protein",
-      "paper_count": 283
+      "paper_count": 284
     },
     {
       "name": "p-tau",
@@ -900,7 +900,7 @@
     {
       "name": "MBP",
       "type": "protein",
-      "paper_count": 133
+      "paper_count": 134
     },
     {
       "name": "NQO1",
@@ -947,12 +947,12 @@
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1607.0
+      "weight": 1608.0
     },
     {
       "source": "Alzheimer",
       "target": "aging",
-      "weight": 863.0
+      "weight": 864.0
     },
     {
       "source": "GFAP",
@@ -972,7 +972,7 @@
     {
       "source": "tau",
       "target": "Alzheimer",
-      "weight": 481.0
+      "weight": 482.0
     },
     {
       "source": "ROS",
@@ -1012,7 +1012,7 @@
     {
       "source": "neuroinflammation",
       "target": "Alzheimer",
-      "weight": 288.0
+      "weight": 289.0
     },
     {
       "source": "GFAP",
@@ -1027,7 +1027,7 @@
     {
       "source": "neuroinflammation",
       "target": "aging",
-      "weight": 266.0
+      "weight": 267.0
     },
     {
       "source": "tau",
@@ -1052,12 +1052,12 @@
     {
       "source": "S100B",
       "target": "TBI",
-      "weight": 244.0
+      "weight": 245.0
     },
     {
       "source": "tau",
       "target": "aging",
-      "weight": 237.0
+      "weight": 238.0
     },
     {
       "source": "ROS",
@@ -1140,13 +1140,13 @@
       "weight": 147.0
     },
     {
-      "source": "A\u03b242",
-      "target": "Alzheimer",
-      "weight": 141.0
-    },
-    {
       "source": "S100B",
       "target": "mTBI",
+      "weight": 142.0
+    },
+    {
+      "source": "A\u03b242",
+      "target": "Alzheimer",
       "weight": 141.0
     },
     {
@@ -1162,7 +1162,7 @@
     {
       "source": "tau",
       "target": "neuroinflammation",
-      "weight": 130.0
+      "weight": 131.0
     },
     {
       "source": "ROS",

@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-11-25*
-*Total papers: 7303*
+*Generated: 2026-11-26*
+*Total papers: 7307*
 
 
 ## Cluster: aging_neuro
@@ -1649,6 +1649,13 @@
 **PMID:** 43079928  **DOI:** 10.1002/alz.72015
 **Entities:** Alzheimer, aging  
 **Abstract:** INTRODUCTION: Magnetic resonance imaging (MRI)-based brain age may provide a more informative marker of brain aging than chronological age alone. METHODS: We examined associations of brain age gap (BA...
+
+### Single-Cell and Spatial Transcriptomic Perspectives on Brain Ageing and Alzheimer Disease Neuroinflammation: Shared Programs and Disease-Related Reorganization.
+**Authors:** Guan J, Li X, Huang L  
+**Journal:** Biomolecules (2026)  
+**PMID:** 43089951  **DOI:** 10.3390/biom16111562
+**Entities:** tau, neuroinflammation, Alzheimer, MBP, aging  
+**Abstract:** Ageing is a major biological context for late-onset Alzheimer disease (AD), but its relationship with AD neuroinflammation remains incompletely understood. This review compares immune and glial change...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  
@@ -13342,6 +13349,13 @@
 **PMID:** 42975241  **DOI:** 10.1002/brb3.71897
 **Entities:** neuroinflammation, BBB, TBI  
 **Abstract:** BACKGROUND: Traumatic brain injury (TBI) is a leading cause of death and long-term neurological disability worldwide. Exosomes (EXOs) have attracted increasing attention because they mediate intercell...
+
+### Urinary Biomarkers in Traumatic Brain Injury: A Systematic Review.
+**Authors:** Ding X, Deng Y, Gao G, Wu L  
+**Journal:** International journal of molecular sciences (2026)  
+**PMID:** 43091851  **DOI:** 10.3390/ijms272210224
+**Entities:** S100B, mTBI, TBI  
+**Abstract:** An accurate diagnosis and longitudinal monitoring of traumatic brain injury (TBI) require non-invasive, objective metrics. This systematic review evaluates the clinical utility of urinary biomarkers a...
 
 ### Biomarkers of acute brain injury.
 **Authors:** Prus K, Sekuła M, Bilotta F  
@@ -43918,6 +43932,20 @@
 **PMID:** 43061366  **DOI:** 10.1136/tsaco-2026-002383
 **Entities:** GFAP, mTBI, TBI  
 **Abstract:** BACKGROUND: Rapid prehospital identification of intracranial hemorrhage (ICH) after traumatic brain injury (TBI) remains a challenge. Point-of-care (POC) bioassays of biomarkers of ICH, glial fibrilla...
+
+### Comparison of Prognostic Performance, Sensitivity, Specificity, and Long-Term Outcome Prediction in Biomarkers for Pediatric Traumatic Brain Injuries: A Review.
+**Authors:** Fracasso JL, Russo L, Ahmed N  
+**Journal:** Medicina (Kaunas, Lithuania) (2026)  
+**PMID:** 43091682  **DOI:** 10.3390/medicina62112285
+**Entities:** —  
+**Abstract:** 
+
+### Infectious complications are preceded by specific longitudinal neutrophil cell surface patterns after polytrauma: Preliminary results of a prospective analysis.
+**Authors:** Hübner CT, Klingebiel FK, Kalbas Y, de Fraiture E, Shehu A et al.  
+**Journal:** The journal of trauma and acute care surgery (2026)  
+**PMID:** 43084405  **DOI:** 10.1097/TA.0000000000005211
+**Entities:** TBI  
+**Abstract:** BACKGROUND: Alterations in neutrophil receptors provide valuable insights into the immune response after polytrauma. Point-of-care (POC) technologies enable rapid on-site analysis of neutrophils. Prev...
 
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  

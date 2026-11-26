@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-25T17:55:47.106153",
-  "n_papers": 7303,
+  "generated_at": "2026-11-26T17:40:59.985721",
+  "n_papers": 7307,
   "n_entities": 115,
   "n_edges": 760,
   "cluster_stats": {
-    "aging_neuro": 1870,
-    "exosomal_rna": 399,
+    "aging_neuro": 1871,
+    "exosomal_rna": 400,
     "gfap_uchl1": 790,
     "nfl_tau": 805,
     "nqo2": 383,
     "ppcs_prognosis": 1033,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 944,
-    "tbi_panel_poc": 258,
+    "tbi_panel_poc": 260,
     "tbi_proteomics": 816
   },
   "nodes": [
@@ -20,28 +20,28 @@
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3741,
+      "paper_count": 3743,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2384,
+      "paper_count": 2385,
       "centrality": 0.3684
     },
     {
       "id": 710,
       "name": "aging",
       "type": "disease",
-      "paper_count": 1577,
+      "paper_count": 1578,
       "centrality": 0.3684
     },
     {
       "id": 42,
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1556,
+      "paper_count": 1557,
       "centrality": 0.4211
     },
     {
@@ -55,14 +55,14 @@
       "id": 14,
       "name": "tau",
       "type": "protein",
-      "paper_count": 907,
+      "paper_count": 908,
       "centrality": 0.3246
     },
     {
       "id": 32,
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 710,
+      "paper_count": 711,
       "centrality": 0.386
     },
     {
@@ -118,7 +118,7 @@
       "id": 11,
       "name": "S100B",
       "type": "protein",
-      "paper_count": 283,
+      "paper_count": 284,
       "centrality": 0.2632
     },
     {
@@ -167,7 +167,7 @@
       "id": 130,
       "name": "MBP",
       "type": "protein",
-      "paper_count": 133,
+      "paper_count": 134,
       "centrality": 0.2281
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1607.0,
-      "n_papers": 1607.0,
+      "weight": 1608.0,
+      "n_papers": 1608.0,
       "annotation": null
     },
     {
@@ -1769,8 +1769,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 863.0,
-      "n_papers": 863.0,
+      "weight": 864.0,
+      "n_papers": 864.0,
       "annotation": null
     },
     {
@@ -1809,8 +1809,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 481.0,
-      "n_papers": 481.0,
+      "weight": 482.0,
+      "n_papers": 482.0,
       "annotation": null
     },
     {
@@ -1889,8 +1889,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 288.0,
-      "n_papers": 288.0,
+      "weight": 289.0,
+      "n_papers": 289.0,
       "annotation": null
     },
     {
@@ -1919,8 +1919,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 266.0,
-      "n_papers": 266.0,
+      "weight": 267.0,
+      "n_papers": 267.0,
       "annotation": null
     },
     {
@@ -1969,8 +1969,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 244.0,
-      "n_papers": 244.0,
+      "weight": 245.0,
+      "n_papers": 245.0,
       "annotation": null
     },
     {
@@ -1979,8 +1979,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 237.0,
-      "n_papers": 237.0,
+      "weight": 238.0,
+      "n_papers": 238.0,
       "annotation": null
     },
     {
@@ -2144,18 +2144,18 @@
       "annotation": null
     },
     {
-      "source": "A\u03b242",
-      "target": "Alzheimer",
+      "source": "S100B",
+      "target": "mTBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 141.0,
-      "n_papers": 141.0,
+      "weight": 142.0,
+      "n_papers": 142.0,
       "annotation": null
     },
     {
-      "source": "S100B",
-      "target": "mTBI",
+      "source": "A\u03b242",
+      "target": "Alzheimer",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2189,8 +2189,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 130.0,
-      "n_papers": 130.0,
+      "weight": 131.0,
+      "n_papers": 131.0,
       "annotation": null
     },
     {
@@ -3164,6 +3164,16 @@
       "annotation": null
     },
     {
+      "source": "Alzheimer",
+      "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 32.0,
+      "n_papers": 32.0,
+      "annotation": null
+    },
+    {
       "source": "NfL",
       "target": "CTE",
       "relation": "co-occurs",
@@ -3186,16 +3196,6 @@
     {
       "source": "SOD",
       "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 31.0,
-      "n_papers": 31.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3254,6 +3254,16 @@
       "annotation": null
     },
     {
+      "source": "tau",
+      "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 30.0,
+      "n_papers": 30.0,
+      "annotation": null
+    },
+    {
       "source": "UCH-L1",
       "target": "GOS-E",
       "relation": "co-occurs",
@@ -3266,16 +3276,6 @@
     {
       "source": "NQO2",
       "target": "MT3",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 29.0,
-      "n_papers": 29.0,
-      "annotation": null
-    },
-    {
-      "source": "tau",
-      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3414,6 +3414,16 @@
       "annotation": null
     },
     {
+      "source": "MBP",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 24.0,
+      "n_papers": 24.0,
+      "annotation": null
+    },
+    {
       "source": "TNF-\u03b1",
       "target": "oxidative stress",
       "relation": "co-occurs",
@@ -3466,16 +3476,6 @@
     {
       "source": "IL-6",
       "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
-      "annotation": null
-    },
-    {
-      "source": "MBP",
-      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3624,6 +3624,16 @@
       "annotation": null
     },
     {
+      "source": "neuroinflammation",
+      "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
       "source": "oxidative stress",
       "target": "NRH",
       "relation": "co-occurs",
@@ -3676,16 +3686,6 @@
     {
       "source": "tau",
       "target": "Quanterix",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 20.0,
-      "n_papers": 20.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
