@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-11-26*
-*Total papers: 7307*
+*Generated: 2026-11-27*
+*Total papers: 7310*
 
 
 ## Cluster: aging_neuro
@@ -46392,6 +46392,27 @@
 **PMID:** 43046857  **DOI:** 10.1021/acschemneuro.6c00634
 **Entities:** TBI, Alzheimer  
 **Abstract:** Severe traumatic brain injury (sTBI) induces metabolic disturbances that remain difficult to assess non-invasively. This exploratory study compared metabolomics profiles of serum small extracellular v...
+
+### Metabolomics in the First Hour After Experimental Rotational Traumatic Brain Injury.
+**Authors:** Andersson D, Elmsjö A, Alkass K, Druid H  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 43099782  **DOI:** 10.1177/08977151261510638
+**Entities:** GFAP, NfL, TBI  
+**Abstract:** To understand the pathophysiology of traumatic brain injury (TBI), it is important to characterize the earliest events of injury, which provide the foundation for subsequent biochemical, structural, a...
+
+### Metabolomic and behavioral changes in a traumatic brain injury adult zebrafish model.
+**Authors:** Leonardos ID, Barka F, Lampros M, Anagnostou PC, Takis PG et al.  
+**Journal:** Neurosurgical review (2026)  
+**PMID:** 43099203  **DOI:** 10.1007/s10143-026-04613-2
+**Entities:** TBI  
+**Abstract:** Traumatic brain injury (TBI) is a leading cause of morbidity and mortality, affecting millions of people globally. Despite the progress of modern medicine, the management and prognosis of patients wit...
+
+### Metabolomic signatures of augmented renal clearance in traumatic brain injury and aneurysmal subarachnoid hemorrhage: A Neuro-Metabolome study.
+**Authors:** Altobelli A, Kharouba M, Aboelezz A, Kutsogiannis DJ, Mahmoud SH  
+**Journal:** Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia (2026)  
+**PMID:** 43097873  **DOI:** 10.1016/j.jocn.2026.112411
+**Entities:** TBI, Arc  
+**Abstract:** BACKGROUND: Augmented renal clearance (ARC), defined as a creatinine clearance (CrCl) ≥ 130 mL/min/1.73 m2, occurs commonly in critically ill patients and accelerates elimination of renally cleared dr...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  

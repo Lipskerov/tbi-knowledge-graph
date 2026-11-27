@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-26T17:40:59.985721",
-  "n_papers": 7307,
+  "generated_at": "2026-11-27T17:24:03.490550",
+  "n_papers": 7310,
   "n_entities": 115,
   "n_edges": 760,
   "cluster_stats": {
@@ -13,14 +13,14 @@
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 944,
     "tbi_panel_poc": 260,
-    "tbi_proteomics": 816
+    "tbi_proteomics": 819
   },
   "nodes": [
     {
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3743,
+      "paper_count": 3746,
       "centrality": 0.4825
     },
     {
@@ -48,7 +48,7 @@
       "id": 9,
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 961,
+      "paper_count": 962,
       "centrality": 0.3596
     },
     {
@@ -69,7 +69,7 @@
       "id": 12,
       "name": "NfL",
       "type": "protein",
-      "paper_count": 550,
+      "paper_count": 551,
       "centrality": 0.2895
     },
     {
@@ -412,7 +412,7 @@
       "id": 126,
       "name": "Arc",
       "type": "protein",
-      "paper_count": 5,
+      "paper_count": 6,
       "centrality": 0.0175
     },
     {
@@ -1779,8 +1779,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 801.0,
-      "n_papers": 801.0,
+      "weight": 802.0,
+      "n_papers": 802.0,
       "annotation": null
     },
     {
@@ -1854,7 +1854,7 @@
       "annotation": null
     },
     {
-      "source": "UCH-L1",
+      "source": "NfL",
       "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
@@ -1864,13 +1864,13 @@
       "annotation": null
     },
     {
-      "source": "NfL",
+      "source": "UCH-L1",
       "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 299.0,
-      "n_papers": 299.0,
+      "weight": 300.0,
+      "n_papers": 300.0,
       "annotation": null
     },
     {
@@ -1909,8 +1909,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 275.0,
-      "n_papers": 275.0,
+      "weight": 276.0,
+      "n_papers": 276.0,
       "annotation": null
     },
     {
