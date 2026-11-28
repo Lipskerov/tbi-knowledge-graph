@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:24:03.490550",
-  "n_papers": 7310,
+  "generated_at": "2026-11-28T16:06:17.046901",
+  "n_papers": 7311,
   "n_entities": 115,
   "n_edges": 760,
   "cluster_stats": {
@@ -8,7 +8,7 @@
     "exosomal_rna": 400,
     "gfap_uchl1": 790,
     "nfl_tau": 805,
-    "nqo2": 383,
+    "nqo2": 384,
     "ppcs_prognosis": 1033,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 944,
@@ -104,7 +104,7 @@
       "id": 1,
       "name": "NQO2",
       "type": "protein",
-      "paper_count": 319,
+      "paper_count": 320,
       "centrality": 0.3421
     },
     {
@@ -216,7 +216,7 @@
       "id": 994,
       "name": "melatonin",
       "type": "drug",
-      "paper_count": 88,
+      "paper_count": 89,
       "centrality": 0.2895
     },
     {
@@ -272,7 +272,7 @@
       "id": 995,
       "name": "MT3",
       "type": "protein",
-      "paper_count": 31,
+      "paper_count": 32,
       "centrality": 0.0965
     },
     {
@@ -2674,8 +2674,8 @@
       "annotation": null
     },
     {
-      "source": "p-tau",
-      "target": "A\u03b242",
+      "source": "NQO2",
+      "target": "melatonin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2684,13 +2684,13 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
-      "target": "melatonin",
+      "source": "p-tau",
+      "target": "A\u03b242",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 57.0,
-      "n_papers": 57.0,
+      "weight": 58.0,
+      "n_papers": 58.0,
       "annotation": null
     },
     {
@@ -3224,6 +3224,16 @@
       "annotation": null
     },
     {
+      "source": "NQO2",
+      "target": "MT3",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 30.0,
+      "n_papers": 30.0,
+      "annotation": null
+    },
+    {
       "source": "GFAP",
       "target": "BDNF",
       "relation": "co-occurs",
@@ -3274,23 +3284,13 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
+      "source": "melatonin",
       "target": "MT3",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
       "weight": 29.0,
       "n_papers": 29.0,
-      "annotation": null
-    },
-    {
-      "source": "melatonin",
-      "target": "MT3",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 28.0,
-      "n_papers": 28.0,
       "annotation": null
     },
     {

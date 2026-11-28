@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-11-27*
-*Total papers: 7310*
+*Generated: 2026-11-28*
+*Total papers: 7311*
 
 
 ## Cluster: aging_neuro
@@ -27225,6 +27225,13 @@
 **PMID:** 42975153  **DOI:** 10.1021/acs.biochem.6c00461
 **Entities:** NQO2, FAD  
 **Abstract:** Human quinone reductase 2 is a cytosolic flavoprotein involved in cell physiology and metabolism, and implicated in several diseases. However, the mechanisms that govern its oligomeric assembly and di...
+
+### Discovery of new 3-arylidene-2-oxindoles with anti-inflammatory and antiglaucoma properties.
+**Authors:** Bezsonova EN, Shatrov TD, Korolyov ED, Babkov DA, Danilov RD et al.  
+**Journal:** Bioorganic chemistry (2026)  
+**PMID:** 43103014  **DOI:** 10.1016/j.bioorg.2026.110793
+**Entities:** NQO2, melatonin, MT3  
+**Abstract:** Glaucoma is a chronic multifactorial neurodegenerative disease that leads to irreversible blindness. The established treatment of glaucoma is focused on lowering the intraocular pressure (IOP) in comb...
 
 ### Insights into the cellular function and mechanism of action of quinone reductase 2 (NQO2).
 **Authors:** Islam F, Shilton B  
