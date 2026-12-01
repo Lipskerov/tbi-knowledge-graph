@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-09-08*
-*Total papers: 4442*
+*Generated: 2026-12-01*
+*Total papers: 5150*
 
 
 ## Cluster: aging_neuro
@@ -23,7 +23,7 @@
 **Authors:** Zhang Z, Zhang C, Zhao Y, Gao Y, Zhang Y et al.  
 **Journal:** Experimental gerontology (2026)  
 **PMID:** 41077290  **DOI:** 10.1016/j.exger.2025.112927
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, NF-kB  
 **Abstract:** OBJECTIVE: Age-related cognitive decline is associated with chronic neuroinflammation, and α-lipoic acid (LA) has been proposed as a potential cognitive enhancer. This study aimed to investigate wheth...
 
 ### A physically and mentally active lifestyle relates to younger brain and cognitive age.
@@ -240,7 +240,7 @@
 **Authors:** Li PD, Han C, Qin YY, Jiang Z, Pan SY et al.  
 **Journal:** The journals of gerontology. Series A, Biological sciences and medical sciences (2026)  
 **PMID:** 41134637  **DOI:** 10.1093/gerona/glaf233
-**Entities:** ROS, neuroinflammation, oxidative stress, aging  
+**Entities:** ROS, neuroinflammation, oxidative stress, aging, LPS  
 **Abstract:** BACKGROUND: Neuroinflammation is a critical aspect of aging and neurodegenerative disorders, increasingly recognized for its significant role in the progression of cognitive impairments. Mitochondrial...
 
 ### Soft tissue changes in Dementia: A comprehensive systematic review.
@@ -317,7 +317,7 @@
 **Authors:** You Y  
 **Journal:** Translational research : the journal of laboratory and clinical medicine (2026)  
 **PMID:** 42082100  **DOI:** 10.1016/j.trsl.2026.05.001
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** β2-microglobulin (β2M) has long been treated as a generic marker of immune activation, kidney function, or cancer prognosis. However, emerging mechanistic evidence suggests that β2M may actively contr...
 
 ### Postoperative cognitive dysfunction and neurodegeneration: From inflammation to precision medicine.
@@ -450,7 +450,7 @@
 **Authors:** Athauda D, Greig NH, Meissner WG, Foltynie T, Gandhi S  
 **Journal:** The Journal of clinical investigation (2026)  
 **PMID:** 41697753  **DOI:** 10.1172/JCI194745
-**Entities:** neuroinflammation, Alzheimer  
+**Entities:** neuroinflammation, Alzheimer, autophagy  
 **Abstract:** Glucagon-like peptide-1 receptor agonists (GLP-1RAs), established therapies for type 2 diabetes and obesity, are increasingly recognized for their potential in neurodegenerative diseases. Preclinical ...
 
 ### Editorial: Exploring miRNA roles in neuroinflammation and brain aging: mechanisms and therapeutic potential.
@@ -534,7 +534,7 @@
 **Authors:** Cantero-Fortiz Y, Butler C, Montalbán X, Boada M  
 **Journal:** Frontiers in cellular neuroscience (2026)  
 **PMID:** 42239645  **DOI:** 10.3389/fncel.2026.1805691
-**Entities:** neuroinflammation, Alzheimer, aging  
+**Entities:** neuroinflammation, Alzheimer, aging, mTOR  
 **Abstract:** Aging remains the predominant risk factor for Alzheimer's disease (AD) and other neurodegenerative disorders, yet the mechanisms linking systemic aging to brain dysfunction remain incompletely underst...
 
 ### Association of plasma p-tau and p-tau/Aβ ratio with Alzheimer's pathology.
@@ -653,7 +653,7 @@
 **Authors:** Ardah MT, Patel PN, Waleed OS, K V J, Tripathi V et al.  
 **Journal:** Brain and behavior (2026)  
 **PMID:** 42087557  **DOI:** 10.1002/brb3.71466
-**Entities:** neuroinflammation, Alzheimer, MBP, aging  
+**Entities:** neuroinflammation, Alzheimer, MBP, aging, autophagy  
 **Abstract:** PURPOSE: Aging is a progressive biological process characterized by the decline of cellular and tissue homeostasis, increasing vulnerability to chronic diseases, especially neurodegeneration. This rev...
 
 ### Rethinking on bile acid-brain axis: decoding neurotoxic and neuroprotective landscape in aging and Alzheimer's disease.
@@ -702,7 +702,7 @@
 **Authors:** Kopalli SR, Kale MB, Yadav A, Alshahrani S, Mohammed A et al.  
 **Journal:** Biogerontology (2026)  
 **PMID:** 41741808  **DOI:** 10.1007/s10522-026-10408-1
-**Entities:** ROS, neuroinflammation, oxidative stress, aging  
+**Entities:** ROS, neuroinflammation, oxidative stress, aging, neurogenesis  
 **Abstract:** Neuroplasticity, the brain's capacity to adapt and reorganize in response to experiences and environmental changes, is fundamental to cognitive aging. As individuals age, cognitive functions such as m...
 
 ### Engineered Clostridium butyricum-pMTL007-GLP-1 Delays Neurodegeneration in Prnp-SNCA*A53T Transgenic Mice Model by Suppressing Astrocyte Senescence.
@@ -723,7 +723,7 @@
 **Authors:** Katsianou MA, Vetsika EK, Markouli M, Piperi C, Gargalionis AN  
 **Journal:** Biomolecules (2026)  
 **PMID:** 42650840  **DOI:** 10.3390/biom16081175
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** Brain aging is characterized by extensive and dynamic epigenetic changes that reshape chromatin architecture and influence gene regulatory networks, leading to deregulation of transcriptional programs...
 
 ### PDK4 as a metabolic biomarker of chronic hydrocephalus.
@@ -751,7 +751,7 @@
 **Authors:** Woodham TA, Kelsey MMG, Sedivy JM  
 **Journal:** bioRxiv : the preprint server for biology (2026)  
 **PMID:** 42094538  **DOI:** 10.64898/2026.04.29.721581
-**Entities:** IL-6, IL-1β, Alzheimer, aging  
+**Entities:** IL-6, IL-1β, Alzheimer, aging, neurogenesis  
 **Abstract:** Senescent astrocytes have been identified in the brains of patients with neurodegenerative disorders, including Alzheimer's disease, yet the molecular characteristics of replicative senescence in huma...
 
 ### Exploring Stem Cell Based Senotherapeutic Strategies for Targeting Cellular Senescence in Brain Aging.
@@ -842,7 +842,7 @@
 **Authors:** Li Z, Ming Q, Fu L, Yang J, Lv Y et al.  
 **Journal:** Frontiers in nutrition (2026)  
 **PMID:** 42488212  **DOI:** 10.3389/fnut.2026.1886340
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, lysosome  
 **Abstract:** Alzheimer's disease is increasingly viewed as a disorder in which age-related disturbances in microglial metabolism and the handling of nutritional substrates contribute to progressive loss of protect...
 
 ### Toward Precision Neuropsychiatry of Dementia: Neuropsychiatric Symptoms as Multidimensional Clinical Phenotypes.
@@ -940,7 +940,7 @@
 **Authors:** Cheng Q, Cui Z, Yu S, Li G, Chen H et al.  
 **Journal:** Communications biology (2026)  
 **PMID:** 42243457  **DOI:** 10.1038/s42003-026-10332-7
-**Entities:** aging  
+**Entities:** aging, autophagy  
 **Abstract:** Brain aging is not an independent process, yet how systemic aging drives neural decline remains unclear. Here, we identified a circulating miR-4433b-3p, packaged within extracellular vesicles (EVs), a...
 
 ### AT(N) Framework in Older Adults with Epilepsy: Plasma Biomarkers and Associations with Demographic, Clinical, and Cognitive Features.
@@ -1033,6 +1033,132 @@
 **PMID:** 42564605  **DOI:** 10.1002/dad2.70437
 **Entities:** tau, Alzheimer, aging  
 **Abstract:** INTRODUCTION: Dementia prevalence is rising with population aging, disproportionately affecting females and ethnically diverse groups. Physical activity (PA) may mitigate age-related cognitive and bra...
+
+### Neuroinflammation in vascular cognitive impairment and dementia: Insights from clinical biomarkers and experimental models.
+**Authors:** Mizutani A, Parra-Pérez C, Shindo A, Lizasoain I, Moro MÁ et al.  
+**Journal:** Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism (2026)  
+**PMID:** 41964274  **DOI:** 10.1177/0271678X261437523
+**Entities:** neuroinflammation, Alzheimer  
+**Abstract:** Vascular cognitive impairment and dementia (VCID) encompasses a heterogeneous group of disorders in which cerebrovascular pathology contributes to cognitive decline. Accumulating evidence from both cl...
+
+### Immune-endothelial crosstalk at the nexus of neuroinflammation and vascular dysfunction in aging.
+**Authors:** Cui Z, Sun H, Chen Z, Li J  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42974162  **DOI:** 10.3389/fimmu.2026.1972284
+**Entities:** ROS, neuroinflammation, oxidative stress, BBB, aging  
+**Abstract:** Aging is the major biological risk factor for cognitive decline and neurodegenerative disease. Increasing evidence indicates that neuroinflammation and cerebrovascular dysfunction are not independent ...
+
+### APOE4-AGE axis is linked to mtDNA release and cGAS-STING-mediated neuroinflammation in the aging brain.
+**Authors:** Akhter F, Akhter A, Zhou J, Xi M, Zhu D  
+**Journal:** Free radical biology & medicine (2026)  
+**PMID:** 42667969  **DOI:** 10.1016/j.freeradbiomed.2026.08.054
+**Entities:** Iba1, neuroinflammation, Alzheimer, aging, interferon-alpha  
+**Abstract:** Advanced glycation end products (AGEs) accumulate with aging and have been implicated in neurodegeneration, yet their relationship with the APOE4 genotype and downstream inflammatory signaling remains...
+
+### Neuroinflammation and depression: immune-brain interface mechanisms, biomarker stratification, and therapeutic strategies.
+**Authors:** Santerre M, Shcherbik N, Sawaya BE  
+**Journal:** Translational psychiatry (2026)  
+**PMID:** 42399626  **DOI:** 10.1038/s41398-026-04255-4
+**Entities:** IL-6, TNF-α, neuroinflammation, AMPA receptor, serotonin  
+**Abstract:** Major depressive disorder is among the most prevalent and disabling conditions in global medicine, yet its biological underpinnings remain incompletely understood, and current pharmacological treatmen...
+
+### Health-related factors and their impact on blood-based biomarkers of Alzheimer's disease.
+**Authors:** Kurz C, Taute M, Tegethoff P, Hufnagel A, Leonhardt S et al.  
+**Journal:** Aging brain (2026)  
+**PMID:** 42733904  **DOI:** 10.1016/j.nbas.2026.100166
+**Entities:** GFAP, NfL, p-tau, Alzheimer, aging  
+**Abstract:** BACKGROUND: Health-related factors may influence blood-based biomarkers (BBBM) of Alzheimer's disease (AD). In this analysis, associations between modifiable factors and plasma biomarkers of neurodege...
+
+### Biomarkers of the blood-brain barrier and the neurovascular unit and their relationship with cognitive decline and cognitive frailty.
+**Authors:** Rodríguez-Callejas JD, Mimenza-Alvarado AJ, Lomas-Soria C, Aguilar-Navarro SG  
+**Journal:** Revista de investigacion clinica; organo del Hospital de Enfermedades de la Nutricion (2026)  
+**PMID:** 42664679  **DOI:** 10.1016/j.ric.2026.100056
+**Entities:** ROS, tau, neuroinflammation, oxidative stress, BBB  
+**Abstract:** Aging is accompanied by an increasing prevalence of frailty and age-related cognitive decline (CD). Cognitive frailty (CF), characterized by physical frailty and cognitive impairment, has been associa...
+
+### The Gut-Immune-Brain Axis in Aging: Integrating Immunosenescence, Inflammaging, and Neuroinflammation for Precision Medicine.
+**Authors:** Bajić D, Vučković J, Pupovac N, Slavić D, Stojšić M et al.  
+**Journal:** Medical sciences (Basel, Switzerland) (2026)  
+**PMID:** 42783409  **DOI:** 10.3390/medsci14050536
+**Entities:** neuroinflammation, aging  
+**Abstract:** 
+
+### Mitochondria-Associated Membranes as a Convergent Hub of Brain Aging: From Neurodegeneration to Cerebral Ischemia.
+**Authors:** Li M, Xu D, Li Y, Zhao Q  
+**Journal:** The European journal of neuroscience (2026)  
+**PMID:** 42977507  **DOI:** 10.1111/ejn.70746
+**Entities:** Alzheimer, aging  
+**Abstract:** Brain aging is the principal risk factor for both neurodegenerative diseases (NDDs) and cerebral ischemic disorders, yet the subcellular mechanisms linking these conditions remain incompletely defined...
+
+### Exercise-Induced Extracellular Vesicle-Associated miRNAs in Cognitive Aging of Older Adults: A Narrative Review.
+**Authors:** Małkowska P, Sochacka M, Proia P, Sawczuk M  
+**Journal:** International journal of molecular sciences (2026)  
+**PMID:** 42883921  **DOI:** 10.3390/ijms27198677
+**Entities:** ROS, neuroinflammation, oxidative stress, BBB, aging  
+**Abstract:** Cognitive aging involves chronic neuroinflammation, microglial dysregulation, vascular dysfunction, oxidative stress, and impaired neuroplasticity, and physical activity is one of the few modifiable i...
+
+### Accelerated brain aging as a transdiagnostic biomarker: A lifespan MRI brain age study across seven disorders.
+**Authors:** Gupta Y, de la Cruz F, Geisler M, Rieger K, Schumann A et al.  
+**Journal:** Psychological medicine (2026)  
+**PMID:** 42839301  **DOI:** 10.1017/S003329172610587X
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Accelerated brain aging has been associated with several neuropsychiatric disorders; however, findings remain inconsistent due to limited lifespan modeling and inadequate age-bias correcti...
+
+### Mapping the Oral-Nutrition-Brain Axis in Aging: A Scoping Review of Evidence Linking Oral Health, Nutrition, and Cognitive Outcomes.
+**Authors:** Chamut S, Nowak H, Dadras S, Kumari R, Castrejón-Pérez RC et al.  
+**Journal:** Nutrients (2026)  
+**PMID:** 43030267  **DOI:** 10.3390/nu18213637
+**Entities:** aging  
+**Abstract:** 
+
+### Dietary Magnolia kobus DC. Attenuates Age-Associated Hippocampal Alterations in Mice in Association with Modulation of Iron Metabolism- and Ferroptosis-Related Markers.
+**Authors:** Kim JM, Na HJ, Kim Y, Lee SH, Sung MJ  
+**Journal:** Journal of microbiology and biotechnology (2026)  
+**PMID:** 42770178  **DOI:** 10.4014/jmb.2606.06032
+**Entities:** oxidative stress, aging  
+**Abstract:** Brain aging is a major contributor to cognitive decline and neurodegenerative disorders. Ferroptosis, a regulated form of cell death driven by iron-dependent lipid peroxidation, has emerged as a key m...
+
+### Blood proteomics of menopause map to brain aging and dementia risk.
+**Authors:** Wood Alexander M, Rabin JS, Caunca M, Iadipaolo A, Cornelis L et al.  
+**Journal:** Nature medicine (2026)  
+**PMID:** 42773212  **DOI:** 10.1038/s41591-026-04648-4
+**Entities:** Alzheimer, Olink, aging  
+**Abstract:** Menopause is a hallmark process in biological aging that has been implicated in later neurodegenerative risk, but the pathways underlying this connection remain unclear. Here we used blood proteomics ...
+
+### Neurovascular-immune-clearance remodeling in brain aging.
+**Authors:** Liu Y, Yang R, Chang H  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 43022635  **DOI:** 10.3389/fimmu.2026.1950144
+**Entities:** Alzheimer, aging  
+**Abstract:** Brain aging involves concurrent changes in cerebral vessels, immune regulation, and waste clearance, yet these processes are often studied separately. This fragmented approach limits understanding of ...
+
+### Alzheimer's Disease: From Molecular Pathogenesis to Disease-Modifying Therapies and Clinical Implementation in Aging Populations.
+**Authors:** Zrineh A, Akwan R, Darawsheh R, Nasser A, Elsharkawy MM  
+**Journal:** Clinical interventions in aging (2026)  
+**PMID:** 42801246  **DOI:** 10.2147/CIA.S639690
+**Entities:** tau, neuroinflammation, Alzheimer, lecanemab, donanemab  
+**Abstract:** Alzheimer's disease (AD) is the leading cause of dementia worldwide, disproportionately affecting individuals over 65 years of age and imposing a rapidly escalating burden on healthcare systems and ca...
+
+### Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study.
+**Authors:** Korologou-Linden R, Kang S, Han J, Ford J, Alexopoulou Z et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43079928  **DOI:** 10.1002/alz.72015
+**Entities:** Alzheimer, aging  
+**Abstract:** INTRODUCTION: Magnetic resonance imaging (MRI)-based brain age may provide a more informative marker of brain aging than chronological age alone. METHODS: We examined associations of brain age gap (BA...
+
+### The hypertension-NVU-cognition Axis: Mechanisms and interventions.
+**Authors:** Tao Z  
+**Journal:** Aging brain (2026)  
+**PMID:** 43001258  **DOI:** 10.1016/j.nbas.2026.100174
+**Entities:** neuroinflammation, BBB, Alzheimer  
+**Abstract:** Midlife hypertension is a major modifiable risk factor for Alzheimer's disease, but the specific molecular pathways through which it contributes to cognitive decline-pathways that are partially indepe...
+
+### Single-Cell and Spatial Transcriptomic Perspectives on Brain Ageing and Alzheimer Disease Neuroinflammation: Shared Programs and Disease-Related Reorganization.
+**Authors:** Guan J, Li X, Huang L  
+**Journal:** Biomolecules (2026)  
+**PMID:** 43089951  **DOI:** 10.3390/biom16111562
+**Entities:** tau, neuroinflammation, Alzheimer, MBP, aging  
+**Abstract:** Ageing is a major biological context for late-onset Alzheimer disease (AD), but its relationship with AD neuroinflammation remains incompletely understood. This review compares immune and glial change...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  
@@ -1325,7 +1451,7 @@
 **Authors:** Tamatta R, Pai V, Jaiswal C, Singh I, Singh AK  
 **Journal:** Biogerontology (2025)  
 **PMID:** 39907842  **DOI:** 10.1007/s10522-025-10199-x
-**Entities:** neuroinflammation, BBB, aging  
+**Entities:** neuroinflammation, BBB, aging, autophagy  
 **Abstract:** Neuroinflammation is closely linked to aging, which damages the structure and function of the brain. It is caused by the intricate interactions of immune cells in the aged brain, such as the dysregula...
 
 ### Exploring senescence markers as potential drivers of osteoarthritis pain in aging adults.
@@ -1395,7 +1521,7 @@
 **Authors:** Srivastava P, Verma AK, Yadawa AK, Rizvi SI  
 **Journal:** Metabolic brain disease (2025)  
 **PMID:** 41182484  **DOI:** 10.1007/s11011-025-01721-8
-**Entities:** neuroinflammation, Alzheimer  
+**Entities:** neuroinflammation, Alzheimer, autophagy  
 **Abstract:** This study investigates the neuroprotective potential of Coenzyme Q
 
 ### Leucine-Rich Repeat Kinase 2 Relates to Neuroaxonal Degeneration via Tau Pathology and Microglial Activation in Alzheimer's Disease.
@@ -1577,7 +1703,7 @@
 **Authors:** Gomez-Oliva, R.; Chamorro-Francisco, A.; Atienza-Navarro, I.; Carrascal, L.; Freire-Aragon, M. D.; Hernandez-Galan, R.; Nunez-Abades, P.; Garcia-Alloza, M.; Castro, C.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.11.25.690416  **DOI:** 10.1101/2025.11.25.690416
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** Aging is associated with cognitive deterioration accompanied by a reduction in hippocampal neurogenesis. Murine models have been widely used to study aging and age-related cognitive decline, as they r...
 
 ### DNA Break Induced Epigenetic Alterations Promote Plaque Formation and Behavioral Deficits in an Alzheimer's Disease Mouse Model
@@ -1598,7 +1724,7 @@
 **Authors:** Drumond-Bock, A. L.; Blankenship, H. E.; Pham, K. D.; Carter, K. A.; Freeman, W. M.; Beckstead, M. J.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.02.28.640868  **DOI:** 10.1101/2025.02.28.640868
-**Entities:** Alzheimer, dopamine, aging  
+**Entities:** Alzheimer, dopamine, aging, serotonin  
 **Abstract:** The consequences of aging can vary dramatically between different brain regions and cell types. In the ventral midbrain, dopaminergic neurons develop physiological deficits with normal aging that like...
 
 ### Evaluation of hippocampal DLGAP2 overexpression on cognition, synaptic function, and dendritic spine structure in a translationally relevant AD mouse model
@@ -1675,7 +1801,7 @@
 **Authors:** Toppe, D.; Huang, S.; Luetzkendorf, J.; Liu, F.; Maglione, M.; Sigrist, S. J.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.07.09.663822  **DOI:** 10.1101/2025.07.09.663822
-**Entities:** aging  
+**Entities:** aging, autophagy  
 **Abstract:** Neural circuits must remain functionally stable while responding flexibly to changing demands, stressors, and aging-related decline. While this balance is thought to be maintained through plasticity p...
 
 ### Quantifying Cognitive Reserve Through Structural-Functional Interactions: Neuroadaptive Biomarkers in Aging and Neurodegenerative Pathologies
@@ -1696,7 +1822,7 @@
 **Authors:** Sahu, A. K.; Minetti, A.; Di Fraia, D.; Marino, A.; Winterhalter, P. R.; Giustarini, D.; Simm, A.; Neri, F.; Galvagni, F.; Gerhardt, C.; Pfirrmann, T.; Ori, A.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.08.15.670606  **DOI:** 10.1101/2025.08.15.670606
-**Entities:** ROS, oxidative stress, aging  
+**Entities:** ROS, oxidative stress, aging, ubiquitin  
 **Abstract:** The ubiquitin-proteasome system is essential for neuronal proteostasis, and its activity declines with age. How deubiquitylating enzymes (DUBs) are affected by aging in the vertebrate brain remains un...
 
 ### Dim light at night impacts circadian rhythms and Alzheimer's disease-like neuroinflammation and neuropathology in humanized APP SAA knock-in mice
@@ -1759,7 +1885,7 @@
 **Authors:** Freizus, N.; Majewska, J. M.; Ovadya, Y.; Kopitman, E.; Porat, Z.; Mayo, A.; Meir-Salame, T.; Dassa, B.; Stelzer, G.; Alon, U.; Krizhanovsky, V.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.11.30.691415  **DOI:** 10.1101/2025.11.30.691415
-**Entities:** aging  
+**Entities:** aging, lysosome  
 **Abstract:** Accumulation of senescent cells promotes ageing and age-related diseases. While senescent cells are heterogenous and increasingly persistent in vivo with age, the mechanisms underlying their heterogen...
 
 ### Chronic sleep curtailment expediates brain aging by activating the complement and coagulation cascades in mice
@@ -1787,7 +1913,7 @@
 **Authors:** Mason, S. J.; Sreeram, S.; Niazi, F.; Leskov, K.; Levine, A. D.; Karn, J.; Valadkhan, S.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.05.08.651477  **DOI:** 10.1101/2025.05.08.651477
-**Entities:** aging  
+**Entities:** aging, mTOR  
 **Abstract:** HIV-associated neurocognitive disorders (HAND) persist in milder forms despite anti-retroviral therapy, leading to premature and exacerbated aging-related cognitive disorders. We investigated the inte...
 
 ### Multimodal brain cell atlas across the adult macaque lifespan
@@ -1864,7 +1990,7 @@
 **Authors:** Serrano GE, Aslam S, Walker JE, Piras IS, Huentelman MJ, Arce RA, Glass MJ, Intorcia AJ, Suszczewicz KE, Borja CI, Cline MP, Qiji SH, Lorenzini I, Beh ST, Mariner M, Krupp A, McHattie R, Shull A, Wermager ZR, Beach TG.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.02.04.25321542  **DOI:** 10.1101/2025.02.04.25321542
-**Entities:** GFAP, Alzheimer, aging  
+**Entities:** GFAP, Alzheimer, aging, ubiquitin  
 **Abstract:** <h4>ABSTRACT</h4> Astrocytes have multiple crucial roles, including maintaining brain homeostasis and synaptic function, performing phagocytic clearance and responding to injury and repair. It has bee...
 
 ### Multimodal cortical connectome in the default mode network across the adult lifespan
@@ -1983,7 +2109,7 @@
 **Authors:** Pinamonti, M.; Moretto, M.; Sammassimo, V.; Castellaro, M.; Veronese, M.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.10.16.682939  **DOI:** 10.1101/2025.10.16.682939
-**Entities:** dopamine, aging  
+**Entities:** dopamine, aging, serotonin  
 **Abstract:** Brain-age prediction from neuroimaging data provides a proxy of biological aging, yet most models rely on structural magnetic resonance imaging (MRI), a modality that captures macroanatomy but offers ...
 
 ### Polygenic Hazard Score for Predicting Age-associated Risk of Alzheimer’s Disease in European Populations: Development and Validation
@@ -2004,7 +2130,7 @@
 **Authors:** Cuni-Lopez, C.; Root, J. T.; Hao, Y.; Kowal, I.; Blomberg, N.; Ghirlando, R.; Yang, L. G.; Koppes-den Hertog, S. J.; Cookson, M. R.; van der Kant, R.; Giera, M.; Qi, Y. A.; Narayan, P. S.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.08.19.669163  **DOI:** 10.1101/2025.08.19.669163
-**Entities:** Alzheimer  
+**Entities:** Alzheimer, autophagy  
 **Abstract:** The lipids and proteins that comprise lipid droplets regulate several cellular functions including lipid storage, stress responses, and inflammation. Glial lipid droplets have been implicated in the p...
 
 ### CSF estrogens' relationships to neuroinflammatory markers and brain networks in middle-aged and older black and white women.
@@ -2151,7 +2277,7 @@
 **Authors:** Veverová K, Katonová A, Horáková H, Laczó J, Angelucci F et al.  
 **Journal:** Acta neuropathologica communications (2025)  
 **PMID:** 39972393  **DOI:** 10.1186/s40478-025-01954-9
-**Entities:** tau, Alzheimer, aging  
+**Entities:** tau, Alzheimer, aging, autophagy, mitophagy  
 **Abstract:** Maintaining cellular homeostasis by removing damaged and senescent mitochondria, a process termed mitophagy, is crucial in preventing Alzheimer's disease (AD) and represents a promising therapeutic ta...
 
 ### Targeting senescent microglia in progressive multiple sclerosis: a geroscience-informed approach.
@@ -2165,7 +2291,7 @@
 **Authors:** Kumar M, Ray S, Sil S  
 **Journal:** Extracellular vesicles and circulating nucleic acids (2025)  
 **PMID:** 41132506  **DOI:** 10.20517/evcna.2025.65
-**Entities:** neuroinflammation, BBB, Alzheimer, aging  
+**Entities:** neuroinflammation, BBB, Alzheimer, aging, neurogenesis  
 **Abstract:** Neuroaging is a complex biological process in which the brain undergoes progressive functional decline marked by synaptic loss, neuroinflammation, and cognitive decline. At the molecular and cellular ...
 
 ### Brain Age Acceleration on MRI Due to Poor Sleep: Associations, Mechanisms, and Clinical Implications.
@@ -2270,14 +2396,14 @@
 **Authors:** Polzer O, Kinloch E, Fitzsimons CP  
 **Journal:** Aging brain (2025)  
 **PMID:** 40584008  **DOI:** 10.1016/j.nbas.2025.100141
-**Entities:** neuroinflammation, Alzheimer, aging  
+**Entities:** neuroinflammation, Alzheimer, aging, neurogenesis  
 **Abstract:** Cellular senescence influences normal physiology and ageing-related diseases, including neurodegeneration. Senescent cells accumulate with age in the brain, secreting pro-inflammatory factors that pro...
 
 ### Synergistic Autophagy-Related Mechanisms of Protection Against Brain Aging and AD: Cellular Pathways and Therapeutic Strategies.
 **Authors:** Cordos B, Tero-Vescan A, Hampson IN, Oliver AW, Slevin M  
 **Journal:** Pharmaceuticals (Basel, Switzerland) (2025)  
 **PMID:** 40573225  **DOI:** 10.3390/ph18060829
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, autophagy, lysosome, mTOR  
 **Abstract:** Brain aging is driven by interconnected processes, including impaired autophagy, chronic inflammation, mitochondrial dysfunction, and cellular senescence, all of which contribute to neurovascular decl...
 
 ### The effect of APOE4 on Alzheimer's plasma biomarkers among Mexican Americans in the HABS-HD cohort.
@@ -2494,7 +2620,7 @@
 **Authors:** Jiao L, Shao W, Quan W, Xu L, Liu P et al.  
 **Journal:** Journal of neuroinflammation (2024)  
 **PMID:** 39294744  **DOI:** 10.1186/s12974-024-03219-z
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, mitophagy  
 **Abstract:** BACKGROUND: During brain aging, disturbances in neuronal phospholipid metabolism result in impaired cognitive function and dysregulation of neurological processes. Mutations in iPLA2β are associated w...
 
 ### Neuroinflammatory Biomarkers in Alzheimer's Disease: From Pathophysiology to Clinical Implications.
@@ -2522,7 +2648,7 @@
 **Authors:** Du Y, Guo T, Hao Y, Li C, Tang L et al.  
 **Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2024)  
 **PMID:** 38938161  **DOI:** 10.1002/alz.14047
-**Entities:** neuroinflammation, Alzheimer  
+**Entities:** neuroinflammation, Alzheimer, NF-kB  
 **Abstract:** INTRODUCTION: To investigate the role of a novel type of protein kinase C delta (PKCδ) in the neuroinflammation of Alzheimer's disease (AD). METHODS: We analyzed PKCδ and inflammatory cytokines levels...
 
 ### Mexican Health and Aging Study Biomarker and Genetic Data Profile.
@@ -2536,7 +2662,7 @@
 **Authors:** Hunt DPJ, Hofer MJ  
 **Journal:** Trends in neurosciences (2024)  
 **PMID:** 39237428  **DOI:** 10.1016/j.tins.2024.08.014
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, interferon-alpha  
 **Abstract:** Neuroinflammation is a feature of both neurodegenerative disease and normal brain aging. The roles of type I interferon (IFN-I) in the aged brain are incompletely understood. A recent article by Roy e...
 
 ### Longitudinal study of traumatic-stress related cellular and cognitive aging.
@@ -2571,7 +2697,7 @@
 **Authors:** Dörfel RP, Arenas-Gomez JM, Svarer C, Ganz M, Knudsen GM et al.  
 **Journal:** GeroScience (2024)  
 **PMID:** 38668887  **DOI:** 10.1007/s11357-024-01148-6
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, serotonin  
 **Abstract:** To better assess the pathology of neurodegenerative disorders and the efficacy of neuroprotective interventions, it is necessary to develop biomarkers that can accurately capture age-related biologica...
 
 ### Plasma Neurodegenerative Biomarkers in Cognitively Preserved Nonagenarians.
@@ -2718,7 +2844,7 @@
 **Authors:** Alsegiani AS, Shah ZA  
 **Journal:** Neurobiology of aging (2024)  
 **PMID:** 39265451  **DOI:** 10.1016/j.neurobiolaging.2024.09.003
-**Entities:** neuroinflammation, Alzheimer, aging  
+**Entities:** neuroinflammation, Alzheimer, aging, LPS  
 **Abstract:** Chronic systemic inflammation (CSI) results in neuroinflammation and neurodegeneration. Cofilin1 is a stress protein that activates microglia and induces neuroinflammation, but its role in CSI at diff...
 
 ### Accelerated Aging Induced by an Unhealthy High-Fat Diet: Initial Evidence for the Role of Nrf2 Deficiency and Impaired Stress Resilience in Cellular Senescence.
@@ -2795,7 +2921,7 @@
 **Authors:** Umeda, T.; Sakai, A.; Uekado, R.; Shigemori, K.; Nakajima, R.; Yamana, K.; Tomiyama, T.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.06.24.600342  **DOI:** 10.1101/2024.06.24.600342
-**Entities:** tau, BDNF, Alzheimer, aging  
+**Entities:** tau, BDNF, Alzheimer, aging, neurogenesis  
 **Abstract:** Neurodegenerative diseases are age-related disorders characterized by the cerebral accumulation of amyloidogenic proteins, and cellular senescence underlies their pathogenesis. Thus, it is necessary f...
 
 ### Endogenous neuronal DNA double-strand breaks are not sufficient to drive brain aging and neurodegeneration
@@ -2816,7 +2942,7 @@
 **Authors:** Roy, E.; Li, S.; Wang, Y.; Cao, W.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.05.20.595027  **DOI:** 10.1101/2024.05.20.595027
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, interferon-alpha  
 **Abstract:** Although aging significantly elevates the risk of developing neurodegenerative diseases, how age-related neuroinflammation preconditions the brain toward pathological progression is ill-understood. To...
 
 ### 15 Years of Longitudinal Genetic, Clinical, Cognitive, Imaging, and Biochemical Measures in DIAN
@@ -2907,7 +3033,7 @@
 **Authors:** Patel, M.; Kumar, S.; Singh, A.; Yadav, P. N.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.10.16.618653  **DOI:** 10.1101/2024.10.16.618653
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, autophagy, LC3  
 **Abstract:** Chemokine receptors belong to the G-protein-coupled receptors family and multiple lines of emerging evidence suggest that several chemokines are elevated in aging associated with central nervous syste...
 
 ### Sex and aging signatures of proteomics in human cerebrospinal fluid identify distinct clusters linked to neurodegeneration
@@ -2942,21 +3068,21 @@
 **Authors:** Curry-Koski, T.; Curtin, L.; Esfandiarei, M.; Thomas, T. C.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.06.30.601409  **DOI:** 10.1101/2024.06.30.601409
-**Entities:** neuroinflammation, BBB, aging  
+**Entities:** neuroinflammation, BBB, aging, neurogenesis  
 **Abstract:** Marfan Syndrome (MFS) is a connective tissue disorder due to mutations in fibrillin-1 (Fbn1), where a Fbn1 missense mutation (Fbn1C1039G/+) can result in systemic increases in the bioavailability and ...
 
 ### The Pgb1 locus controls glycogen aggregation in astrocytes of the aged hippocampus without impacting cognitive function
 **Authors:** Gomez-Pascual, A.; Glikman, D. M.; Ng, H. X.; Tomkins, J. E.; Lu, L.; Xu, Y.; Ashbrook, D. G.; Kaczorowski, C.; Kempermann, G.; Killmar, J.; Mozhui, K.; Ohlenschlaeger, O.; Aebersold, R.; Ingram, D. K.; Williams, E. G.; Williams, R. W.; Overall, R. W.; Jucker, M.; de Bakker, D. E. M.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2023.11.22.567373  **DOI:** 10.1101/2023.11.22.567373
-**Entities:** aging  
+**Entities:** aging, autophagy  
 **Abstract:** In aged humans and mice, aggregates of hypobranched glycogen molecules called polyglucosan bodies (PGBs) accumulate in hippocampal astrocytes. PGBs are known to drive cognitive decline in neurological...
 
 ### Neuron-specific partial reprogramming in the dentate gyrus impacts mouse behavior and ameliorates age-related decline in memory and learning.
 **Authors:** Vilchez-Acosta, A.; Maza, M. d. C.; Parras, A.; Planells, A.; Pico, S.; Desdin-Mico, G.; Mrabti, C.; Branchina, C.; Yacoub Maroun, C.; Deigin, Y.; Ocampo, A.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.07.24.604939  **DOI:** 10.1101/2024.07.24.604939
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** Age-associated neurodegenerative disorders represent significant challenges due to progressive neuronal decline and limited treatments. In aged mice, partial reprogramming, characterized by pulsed exp...
 
 ### Cell cycle re-entry in the aging Drosophila brain.
@@ -3019,7 +3145,7 @@
 **Authors:** Ramnauth, A. D.; Tippani, M.; Divecha, H. R.; Papariello, A. R.; Miller, R. A.; Nelson, E. D.; Pattie, E. A.; Kleinman, J. E.; Maynard, K. R.; Collado-Torres, L.; Hyde, T. M.; Martinowich, K.; Hicks, S. C.; Page, S. C.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2023.11.20.567883  **DOI:** 10.1101/2023.11.20.567883
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, neurogenesis  
 **Abstract:** The dentate gyrus of the hippocampus is important for many cognitive functions, including learning, memory, and mood. Here, we investigated age-associated changes in transcriptome-wide spatial gene ex...
 
 ### A machine-learning model to harmonize brain volumetric data for quantitative neuro-radiological assessment of Alzheimer’s disease
@@ -3061,7 +3187,7 @@
 **Authors:** Dörfel, R. P.; Arenas-Gomez, J. M.; Svarer, C.; Ganz, M.; Knudsen, G. M.; Svensson, J.; Plaven-Sigray, P.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.02.05.578968  **DOI:** 10.1101/2024.02.05.578968
-**Entities:** aging  
+**Entities:** aging, serotonin  
 **Abstract:** To better assess the pathology of neurodegenerative disorders and the efficacy of neuroprotective interventions, it is necessary to develop biomarkers that can accurately capture age-related biologica...
 
 ### Severe motor impairment is associated with lower contralesional brain age in chronic stroke
@@ -3243,7 +3369,7 @@
 **Authors:** Melas K, Talevi V, Imtiaz MA, Etteldorf R, Estrada S et al.  
 **Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2024)  
 **PMID:** 39210637  **DOI:** 10.1002/alz.14197
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** INTRODUCTION: Blood-derived microRNAs (miRNAs) are potential candidates for detecting and preventing subclinical cognitive dysfunction. However, replication of previous findings and identification of ...
 
 ### Circulating sphingolipids and subclinical brain pathology: the cardiovascular health study.
@@ -3439,7 +3565,7 @@
 **Authors:** Kiss T, Mir Y, Stefancsik G, Ganbat G, Askarova A et al.  
 **Journal:** Brain research (2023)  
 **PMID:** 37557976  **DOI:** 10.1016/j.brainres.2023.148517
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, LPS  
 **Abstract:** Microglia cells, the immune cells residing in the brain, express immune regulatory molecules that have a central role in the manifestation of age-related brain characteristics. Our hypothesis suggests...
 
 ### Measures of Aging Biology in Saliva and Blood as Novel Biomarkers for Stroke and Heart Disease in Older Adults.
@@ -3516,14 +3642,14 @@
 **Authors:** Chen, C.; Yi, H.-W.; Zhang, Y.; Wang, T.; Gao, T.-Y.; Lou, Z.-L.; Wei, T.-F.; Lu, Y.-B.; Li, T.-T.; Zhang, W.-P.; Tang, C.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.08.10.552882  **DOI:** 10.1101/2023.08.10.552882
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, ubiquitin  
 **Abstract:** Ser65-phosphorylated ubiquitin (pUb) was found elevated in neurons of aged and neurodegenerative brains. Yet little is known whether a causative link exists between pUb level and brain aging. Here we ...
 
 ### A single-cell transcriptomic analysis of the mouse hippocampus after voluntary exercise
 **Authors:** Methi, A.; Islam, M. R.; Kaurani, L.; Sakib, M. S.; Krüger, D. M.; Burkhardt, S.; Liebetanz, D.; Fischer, A.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.08.03.551761  **DOI:** 10.1101/2023.08.03.551761
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** Exercise has been recognized as a beneficial factor for cognitive health, particularly in relation to the hippocampus, a vital brain region responsible for learning and memory. Previous research has d...
 
 ### SCN9A gene therapy: Novel mechanism to inhibit cellular senescence in astrocytes in vitro
@@ -3558,14 +3684,14 @@
 **Authors:** Ferreira, A. C.; Hemmer, B. M.; Philippi, S. M.; Liu, H.; Zhu, J. D.; Kareva, T.; Ahfeldt, T.; Varghese, M.; Hof, P. R.; Castellano, J. M.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2022.12.28.522138  **DOI:** 10.1101/2022.12.28.522138
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** The functional output of the hippocampus, a brain region subserving memory processes, depends on highly orchestrated cellular and molecular processes that regulate synaptic plasticity throughout life....
 
 ### Loss of TMEM106B exacerbates Tau pathology and neurodegeneration in PS19 mice
 **Authors:** Feng, T.; Du, H.; Hu, F.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.11.11.566707  **DOI:** 10.1101/2023.11.11.566707
-**Entities:** tau, CTE, Alzheimer, aging  
+**Entities:** tau, CTE, Alzheimer, aging, autophagy  
 **Abstract:** TMEM106B, a gene encoding a lysosome membrane protein, is tightly associated with brain aging, hypomyelinating leukodystrophy, and multiple neurodegenerative diseases, including frontotemporal lobar d...
 
 ### Five dominant dimensions of brain aging are identified via deep learning: associations with clinical, lifestyle, and genetic measures
@@ -3649,14 +3775,14 @@
 **Authors:** Nithianandam, V.; Bukhari, H.; Leventhal, M. J.; Battaglia, R. A.; Dong, X.; Fraenkel, E.; Feany, M. B.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.10.06.560646  **DOI:** 10.1101/2023.10.06.560646
-**Entities:** Aβ42, Alzheimer, aging  
+**Entities:** Aβ42, Alzheimer, aging, autophagy  
 **Abstract:** A{beta} peptides derived from the amyloid precursor protein (APP) have been strongly implicated in the pathogenesis of Alzheimers disease. However, the normal function of APP and the importance of tha...
 
 ### Endothelial cell derived microvesicles modulate cerebrovascular and brain aging via miR-17-5p and serve as potential biomarkers for vascular aging
 **Authors:** Zhang, H.; Xie, Z.; Zhao, Y.; Chen, Y.; Xu, X.; Ye, Y.; Yang, Y.; Zhong, W.; Zhao, B.; Ma, X.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.02.02.526751  **DOI:** 10.1101/2023.02.02.526751
-**Entities:** aging  
+**Entities:** aging, microparticles  
 **Abstract:** Vascular aging, characterized by brain endothelial cells (ECs) senescence and dysfunction, has been known to lead to various age-related cerebrovascular and neurodegenerative diseases. However, its un...
 
 ### The effect of head motion on brain age prediction using deep convolutional neural networks
@@ -3677,7 +3803,7 @@
 **Authors:** Scieszka, D.; Gu, H.; Barkley-Levenson, A.; Barr, E.; Garcia, M.; Begay, J. G.; Herbert, G.; Bhaskar, K.; McCormick, M.; Brigman, J.; Ottens, A.; Bleske, B.; Campen, M.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.09.21.558863  **DOI:** 10.1101/2023.09.21.558863
-**Entities:** neuroinflammation, quercetin, resveratrol, aging  
+**Entities:** neuroinflammation, quercetin, resveratrol, aging, serotonin  
 **Abstract:** Wildland fires have become progressively more extensive over the past 30 years in the US, and now routinely generate smoke that deteriorates air quality for most of the country. We explored the neurom...
 
 ### Enhancing Neurocognitive Outcome Prediction in Congenital Heart Disease Patients: The Role of Brain Age Biomarkers and Beyond
@@ -3712,7 +3838,7 @@
 **Authors:** Madhavan, S. S.; Roa Diaz, S.; Peralta, S.; Nomura, M.; King, C. D.; Lin, A.; Bhaumik, D.; Shah, S.; Blade, T.; Gray, W.; Chamoli, M.; Eap, B.; Panda, O.; Diaz, D.; Garcia, T. Y.; Stubbs, B. J.; Lithgow, G. J.; Schilling, B.; Verdin, E.; Chaudhuri, A.; Newman, J. C.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.07.03.547547  **DOI:** 10.1101/2023.07.03.547547
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, autophagy  
 **Abstract:** Loss of proteostasis is a hallmark of aging and Alzheimer disease (AD). Here, we identify {beta}-hydroxybutyrate ({beta}HB), a ketone body, as a regulator of protein solubility in the aging brain. {be...
 
 ### Decoding the Best Automated Segmentation Tools for Vascular White Matter Hyperintensities in the Aging Brain: A Clinician’s Guide to Precision and Purpose
@@ -3726,7 +3852,7 @@
 **Authors:** Barber, A. J.; del Genio, C. L.; Swain, A. B.; Pizzi, E. M.; Watson, S. C.; Tapiavala, V. N.; Zanazzi, G. J.; Gaur, A. B.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.12.23.573209  **DOI:** 10.1101/2023.12.23.573209
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, LPS  
 **Abstract:** BackgroundAging and sex are major risk factors for developing late-onset Alzheimers disease. Compared to men, women are not only nearly twice as likely to develop Alzheimers, but they also experience ...
 
 ### Semantic harmonization of Alzheimer's disease datasets using AD-Mapper
@@ -3915,7 +4041,7 @@
 **Authors:** Dongol A, Chen X, Zheng P, Seyhan ZB, Huang XF  
 **Journal:** Biology direct (2023)  
 **PMID:** 38124116  **DOI:** 10.1186/s13062-023-00445-y
-**Entities:** ROS, neuroinflammation, oxidative stress, aging  
+**Entities:** ROS, neuroinflammation, oxidative stress, aging, mitophagy  
 **Abstract:** Senescent microglia are a distinct microglial phenotype present in aging brain that have been implicated in the progression of aging and age-related neurodegenerative diseases. However, the specific m...
 
 ### Terminally differentiated effector memory T cells associate with cognitive and AD-related biomarkers in an aging-based community cohort.
@@ -3985,7 +4111,7 @@
 **Authors:** Engler-Chiurazzi EB, Russell AE, Povroznik JM, McDonald KO, Porter KN et al.  
 **Journal:** Brain, behavior, and immunity (2023)  
 **PMID:** 36549577  **DOI:** 10.1016/j.bbi.2022.12.013
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, LPS  
 **Abstract:** Age-related cognitive decline, a common component of the brain aging process, is associated with significant impairment in daily functioning and quality of life among geriatric adults. While the compl...
 
 ### Integrated analysis of plasma proteome and cortex single-cell transcriptome reveals the novel biomarkers during cortical aging.
@@ -4006,7 +4132,7 @@
 **Authors:** Mukem S, Sayoh I, Maungchanburi S, Thongbuakaew T  
 **Journal:** Advances in pharmacological and pharmaceutical sciences (2023)  
 **PMID:** 37731679  **DOI:** 10.1155/2023/6641347
-**Entities:** ROS, oxidative stress, Alzheimer, aging  
+**Entities:** ROS, oxidative stress, Alzheimer, aging, mTOR  
 **Abstract:** Increasing evidence highlights that excessive iron accumulation in the brain plays a vital role in neuronal senescence and is implicated in the pathogenesis of age-related neurodegenerative diseases, ...
 
 ### Gut Microbiota Interact With the Brain Through Systemic Chronic Inflammation: Implications on Neuroinflammation, Neurodegeneration, and Aging.
@@ -4139,14 +4265,14 @@
 **Authors:** Engler-Chiurazzi, E. B.; Russell, A. E.; Povroznik, J. M.; McDonald, K. O.; Porter, K.; Wang, D.; Billig, B.; Felton, C.; Hammock, J.; Schreurs, B. G.; O'Callghan, J.; Zwezdaryk, K.; Simpkins, J. W.  
 **Journal:** bioRxiv (2022)  
 **PMID:** biorxiv:10.1101/2022.05.18.491827  **DOI:** 10.1101/2022.05.18.491827
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, LPS  
 **Abstract:** Age-related cognitive decline, a common component of the brain aging process, is associated with significant impairment in daily functioning and quality of life among geriatric adults. While the compl...
 
 ### Telomere-induced senescence increases aberrant intraneuronal amyloid-β accumulation by impairing autophagy in a mouse model of Alzheimer's disease
 **Authors:** Suelves, N.; Saleki, S.; Ibrahim, T.; Palomares, D.; Vrancx, C.; Vadukul, D. M.; Papadopoulos, N.; Viceconte, N.; Claude, E.; Constantinescu, S. N.; Decottignies, A.; Kienlen-Campard, P.  
 **Journal:** bioRxiv (2022)  
 **PMID:** biorxiv:10.1101/2022.10.17.512098  **DOI:** 10.1101/2022.10.17.512098
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, autophagy  
 **Abstract:** Aging is a well-known risk factor for Alzheimers disease (AD) and other neurodegenerative pathologies, but the molecular and cellular changes occurring in the aging brain are poorly understood. AD pat...
 
 ### SIRT6 is a key regulator of mitochondrial function in the brain
@@ -4188,7 +4314,7 @@
 **Authors:** Chung, C. W.; Zhou, A. J.; Mela, I.; Stephens, A. D.; Miyashita, A.; St George-Hyslop, P. H.; Kaminski, C. F.; Knowles, T.; Kaminski Schierle, G. S.  
 **Journal:** bioRxiv (2022)  
 **PMID:** biorxiv:10.1101/2022.10.04.510756  **DOI:** 10.1101/2022.10.04.510756
-**Entities:** aging  
+**Entities:** aging, autophagy, lysosome, TFEB  
 **Abstract:** The molecular mechanisms that connect the formation of aberrant cytoplasmic FUS condensates to biological malfunction are incompletely understood. Here, we develop an approach to determine the intrace...
 
 ### Adherence to a healthy lifestyle and brain structural imaging markers
@@ -4202,7 +4328,7 @@
 **Authors:** Roberts, L. D.; Hornsby, A. K. E.; Thomas, A.; Sassi, M.; Kinzett, A.; Hsiao, N.; David, B. R.; Good, M.; Wells, T.; Davies, J. S.  
 **Journal:** bioRxiv (2022)  
 **PMID:** biorxiv:10.1101/2022.10.03.510613  **DOI:** 10.1101/2022.10.03.510613
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** New neurones are generated throughout life in the mammalian brain in a process known as adult hippocampal neurogenesis (AHN). Since this phenomenon grants a high degree of neuroplasticity influencing ...
 
 ### Amyloid and Tau PET positive cognitively unimpaired individuals: Destined to decline?
@@ -4559,7 +4685,7 @@
 **Authors:** Wang H, Muthu Karuppan MK, Devadoss D, Nair M, Chand HS et al.  
 **Journal:** Neurobiology of aging (2021)  
 **PMID:** 34229273  **DOI:** 10.1016/j.neurobiolaging.2021.06.003
-**Entities:** aging  
+**Entities:** aging, TFEB  
 **Abstract:** Identification of molecules and molecular pathways that can ameliorate aging-associated decline in cognitive function is crucial. Here we report that the protein levels of transcription factor EB (TFE...
 
 ### Emulative, coherent, and causal dynamics between large-scale brain networks are neurobiomarkers of Accelerated Cognitive Ageing in epilepsy.
@@ -4622,7 +4748,7 @@
 **Authors:** Sikora E, Bielak-Zmijewska A, Dudkowska M, Krzystyniak A, Mosieniak G et al.  
 **Journal:** Frontiers in aging neuroscience (2021)  
 **PMID:** 33732142  **DOI:** 10.3389/fnagi.2021.646924
-**Entities:** aging  
+**Entities:** aging, autophagy  
 **Abstract:** Aging of the brain can manifest itself as a memory and cognitive decline, which has been shown to frequently coincide with changes in the structural plasticity of dendritic spines. Decreased number an...
 
 ### Aging brain mechanics: Progress and promise of magnetic resonance elastography.
@@ -4720,7 +4846,7 @@
 **Authors:** Swerdlow NS, Wilkins HM  
 **Journal:** International journal of molecular sciences (2020)  
 **PMID:** 33352896  **DOI:** 10.3390/ijms21249661
-**Entities:** neuroinflammation, Alzheimer  
+**Entities:** neuroinflammation, Alzheimer, autophagy, mitophagy, lysosome  
 **Abstract:** Stress mechanisms have long been associated with neuronal loss and neurodegenerative diseases. The origin of cell stress and neuronal loss likely stems from multiple pathways. These include (but are n...
 
 ### In vivo biomarkers of structural and functional brain development and aging in humans.
@@ -4769,7 +4895,7 @@
 **Authors:** Kalim H, Pratama MZ, Mahardini E, Winoto ES, Krisna PA et al.  
 **Journal:** International journal of rheumatic diseases (2020)  
 **PMID:** 32107852  **DOI:** 10.1111/1756-185X.13816
-**Entities:** aging  
+**Entities:** aging, SLE  
 **Abstract:** AIMS: Cognitive impairment is common in systemic lupus erythematosus (SLE) patients with substantial adverse effects on function and quality of life. One hypothesis to understand the mechanisms of cog...
 
 ### Amyloid beta, tau, synaptic, neurodegeneration, and glial biomarkers in the preclinical stage of the Alzheimer's continuum.
@@ -4797,7 +4923,7 @@
 **Authors:** Xia ML, Xie XH, Ding JH, Du RH, Hu G  
 **Journal:** Journal of neuroinflammation (2020)  
 **PMID:** 32252767  **DOI:** 10.1186/s12974-020-01791-8
-**Entities:** ROS, Alzheimer, dopamine, aging  
+**Entities:** ROS, Alzheimer, dopamine, aging, LPS  
 **Abstract:** BACKGROUND: Senescent astrocytes have been implicated in the aging brain and neurodegenerative disorders, including Parkinson's disease (PD). Astragaloside IV (AS-IV) is an antioxidant derivative from...
 
 ### Astaxanthin attenuates d-galactose-induced brain aging in rats by ameliorating oxidative stress, mitochondrial dysfunction, and regulating metabolic markers.
@@ -4818,7 +4944,7 @@
 **Authors:** Barter J, Kumar A, Rani A, Colon-Perez LM, Febo M et al.  
 **Journal:** Molecular neurobiology (2020)  
 **PMID:** 32651758  **DOI:** 10.1007/s12035-020-02008-y
-**Entities:** neuroinflammation, aging  
+**Entities:** neuroinflammation, aging, LPS  
 **Abstract:** Markers of brain aging and cognitive decline are thought to be influenced by peripheral inflammation. This study compared the effects of repeated lipopolysaccharide (LPS) treatment in young rats to ag...
 
 ### Effect of short-term oral supplementation of crocin on age-related oxidative stress, cholinergic, and mitochondrial dysfunction in rat cerebral cortex.
@@ -5077,7 +5203,7 @@
 **Authors:** Hadem IKH, Majaw T, Kharbuli B, Sharma R  
 **Journal:** Journal of chemical neuroanatomy (2019)  
 **PMID:** 29031555  **DOI:** 10.1016/j.jchemneu.2017.10.001
-**Entities:** ROS, oxidative stress, Alzheimer, aging  
+**Entities:** ROS, oxidative stress, Alzheimer, aging, mTOR  
 **Abstract:** Aging is a multifactorial complex process that leads to the deterioration of biological functions wherein its underlying mechanism is not fully elucidated. It affects the organism at the molecular and...
 
 ### Olfactory dysfunction in the pathophysiological continuum of dementia.
@@ -5315,7 +5441,7 @@
 **Authors:** Moreno-Blas D, Gorostieta-Salas E, Pommer-Alba A, Muciño-Hernández G, Gerónimo-Olvera C et al.  
 **Journal:** Aging (2019)  
 **PMID:** 31469660  **DOI:** 10.18632/aging.102181
-**Entities:** aging  
+**Entities:** aging, autophagy  
 **Abstract:** Senescent cells accumulate in various tissues and organs with aging altering surrounding tissue due to an active secretome, and at least in mice their elimination extends healthy lifespan and ameliora...
 
 ### Soluble Intercellular Adhesion Molecule-1 (sICAM-1) as a Biomarker of Vascular Cognitive Impairment in Older Adults.
@@ -5329,7 +5455,7 @@
 **Authors:** Tan SH, Karri V, Tay NWR, Chang KH, Ah HY et al.  
 **Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2019)  
 **PMID:** 30612001  **DOI:** 10.1016/j.biopha.2018.12.101
-**Entities:** ROS, oxidative stress, Alzheimer  
+**Entities:** ROS, oxidative stress, Alzheimer, ubiquitin  
 **Abstract:** Neurodegenerative diseases are usually sporadic in nature and commonly influenced by a wide range of genetic, life style and environmental factors. A unifying feature of Alzheimer's disease (AD) and P...
 
 ### Associations of Amyloid, Tau, and Neurodegeneration Biomarker Profiles With Rates of Memory Decline Among Individuals Without Dementia.
@@ -5462,7 +5588,7 @@
 **Authors:** Frater J, Lie D, Bartlett P, McGrath JJ  
 **Journal:** Ageing research reviews (2018)  
 **PMID:** 29233786  **DOI:** 10.1016/j.arr.2017.12.002
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** Insulin-like Growth Factor 1 (IGF-1) and its signaling pathway play a primary role in normal growth and ageing, however serum IGF-1 is known to reduce with advancing age. Recent findings suggest IGF-1...
 
 ### Impact of Long-Term RF-EMF on Oxidative Stress and Neuroinflammation in Aging Brains of C57BL/6 Mice.
@@ -5483,7 +5609,7 @@
 **Authors:** Cigliano L, Spagnuolo MS, Crescenzo R, Cancelliere R, Iannotta L et al.  
 **Journal:** Molecular neurobiology (2018)  
 **PMID:** 28455700  **DOI:** 10.1007/s12035-017-0518-2
-**Entities:** ROS, TNF-α, neuroinflammation, oxidative stress  
+**Entities:** ROS, TNF-α, neuroinflammation, oxidative stress, LPS  
 **Abstract:** The drastic increase in the consumption of fructose encouraged the research to focus on its effects on brain physio-pathology. Although young and adults differ largely by their metabolic and physiolog...
 
 ### Serum calcium levels and neuropsychological performance in depression and matched healthy controls: Reversal of correlation a marker of the aging cognitive clock?
@@ -5553,7 +5679,7 @@
 **Authors:** Lee J, Yanckello LM, Ma D, Hoffman JD, Parikh I et al.  
 **Journal:** Frontiers in aging neuroscience (2018)  
 **PMID:** 30140223  **DOI:** 10.3389/fnagi.2018.00225
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, mTOR  
 **Abstract:** The mechanistic target of rapamycin (mTOR) is a nutrient sensor of eukaryotic cells. Inhibition of mechanistic mTOR signaling can increase life and health span in various species via interventions tha...
 
 ### Multiproteinopathy, neurodegeneration and old age: a case study.
@@ -5721,7 +5847,7 @@
 **Authors:** Ma Y, Matsuwaki T, Yamanouchi K, Nishihara M  
 **Journal:** Experimental gerontology (2017)  
 **PMID:** 28479389  **DOI:** 10.1016/j.exger.2017.05.003
-**Entities:** neuroinflammation, TBI, aging  
+**Entities:** neuroinflammation, TBI, aging, lysosome, neurogenesis  
 **Abstract:** It is well established that adult neurogenesis in the hippocampus declines with age. Our previous studies have suggested that progranulin (PGRN) has a facilitative effect on hippocampal neurogenesis. ...
 
 ### Difference in imaging biomarkers of neurodegeneration between early and late-onset amnestic Alzheimer's disease.
@@ -5763,7 +5889,7 @@
 **Authors:** Cabré R, Naudí A, Dominguez-Gonzalez M, Ayala V, Jové M et al.  
 **Journal:** Free radical biology & medicine (2017)  
 **PMID:** 27979658  **DOI:** 10.1016/j.freeradbiomed.2016.12.010
-**Entities:** ROS, oxidative stress, Alzheimer, aging  
+**Entities:** ROS, oxidative stress, Alzheimer, aging, mTOR  
 **Abstract:** Human brain aging is the physiological process which underlies as cause of cognitive decline in the elderly and the main risk factor for neurodegenerative diseases such as Alzheimer's disease. Human n...
 
 ### Dynamic activation of basilar membrane macrophages in response to chronic sensory cell degeneration in aging mouse cochleae.
@@ -5812,7 +5938,7 @@
 **Authors:** Rani A, O'Shea A, Ianov L, Cohen RA, Woods AJ et al.  
 **Journal:** Frontiers in aging neuroscience (2017)  
 **PMID:** 29046635  **DOI:** 10.3389/fnagi.2017.00323
-**Entities:** aging  
+**Entities:** aging, microparticles  
 **Abstract:** Community dwelling older individuals from the North Florida region were examined for health status and a comprehensive neuropsychological battery, including the Montreal Cognitive Assessment (MoCA), w...
 
 ### How Does Exercise Reduce the Rate of Age-Associated Cognitive Decline? A Review of Potential Mechanisms.
@@ -5910,7 +6036,7 @@
 **Authors:** Jiang J, Wen W, Sachdev PS  
 **Journal:** Current opinion in psychiatry (2016)  
 **PMID:** 26731555  **DOI:** 10.1097/YCO.0000000000000225
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** PURPOSE OF REVIEW: As a divergent member of the transforming growth factor-β superfamily, macrophage inhibitory cytokine-1 (MIC-1/GDF15) is an autocrine regulatory molecule that plays important roles ...
 
 ### Physical activity and inflammation: effects on gray-matter volume and cognitive decline in aging.
@@ -5924,7 +6050,7 @@
 **Authors:** Cescon M, Chen P, Castagnaro S, Gregorio I, Bonaldo P  
 **Journal:** Aging (2016)  
 **PMID:** 27060109  **DOI:** 10.18632/aging.100924
-**Entities:** ROS, oxidative stress, Alzheimer, aging  
+**Entities:** ROS, oxidative stress, Alzheimer, aging, autophagy  
 **Abstract:** Collagen VI is an extracellular matrix (ECM) protein with a broad distribution in different tissues and mostly deposited at the close periphery of the cell surface. Previous studies revealed that coll...
 
 ### Ameliorative effect of lotus seedpod proanthocyanidins on cognitive impairment and brain aging induced by D-galactose.
@@ -6008,7 +6134,7 @@
 **Authors:** Thangthaeng N, Poulose SM, Gomes SM, Miller MG, Bielinski DF et al.  
 **Journal:** Age (Dordrecht, Netherlands) (2016)  
 **PMID:** 27578256  **DOI:** 10.1007/s11357-016-9945-7
-**Entities:** GFAP, aging  
+**Entities:** GFAP, aging, autophagy, p62, beclin-1  
 **Abstract:** High consumption of fruits and vegetables has been associated with reduced risk of debilitating diseases and improved cognition in aged populations. These beneficial effects have been attributed to th...
 
 ### Nutritional Cognitive Neuroscience: Innovations for Healthy Brain Aging.
@@ -6239,7 +6365,7 @@
 **Authors:** Rodríguez JJ, Yeh CY, Terzieva S, Olabarria M, Kulijewicz-Nawrot M et al.  
 **Journal:** Neurobiology of aging (2014)  
 **PMID:** 23969179  **DOI:** 10.1016/j.neurobiolaging.2013.07.002
-**Entities:** GFAP, S100B, aging  
+**Entities:** GFAP, S100B, aging, neurogenesis  
 **Abstract:** Morphological aging of astrocytes was investigated in entorhinal cortex (EC), dentate gyrus (DG), and cornu ammonis 1 (CA1) regions of hippocampus of male SV129/C57BL6 mice of different age groups (3,...
 
 ### IGF-1 deficiency impairs cerebral myogenic autoregulation in hypertensive mice.
@@ -6435,7 +6561,7 @@
 **Authors:** Dorszewska J  
 **Journal:** Aging clinical and experimental research (2013)  
 **PMID:** 23740630  **DOI:** 10.1007/s40520-013-0004-2
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** Senescence of the brain seems to be related to increased levels of free oxygen radical (FOR). FOR may damage macromolecular compounds such as: proteins, lipids, and DNA. In the aging brain, increased ...
 
 ### Biomarkers in Parkinson's disease (recent update).
@@ -6561,7 +6687,7 @@
 **Authors:** Wasiluk A, Waszkiewicz N, Szajda SD, Wojewódzka-Żelezniakowicz M, Kępka A et al.  
 **Journal:** Folia histochemica et cytobiologica (2012)  
 **PMID:** 22763966  
-**Entities:** aging  
+**Entities:** aging, lysosome  
 **Abstract:** Lyme disease (LD) is the most prevalent tick-borne disease in Europe. LD is caused by the spirochete Borrelia burgdorferi. LD is a chronic disease which can attack a number of organs: skin, heart, bra...
 
 ### Cigarette smoking accelerated brain aging and induced pre-Alzheimer-like neuropathology in rats.
@@ -6589,7 +6715,7 @@
 **Authors:** Wikgren M, Karlsson T, Lind J, Nilbrink T, Hultdin J et al.  
 **Journal:** PloS one (2012)  
 **PMID:** 22506016  **DOI:** 10.1371/journal.pone.0034292
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** Telomere length shortens with cellular division, and leukocyte telomere length is used as a marker for systemic telomere length. The hippocampus hosts adult neurogenesis and is an important structure ...
 
 ### Astrocytes in the aging brain express characteristics of senescence-associated secretory phenotype.
@@ -6631,14 +6757,14 @@
 **Authors:** Latimer CS, Searcy JL, Bridges MT, Brewer LD, Popović J et al.  
 **Journal:** PloS one (2011)  
 **PMID:** 22046366  **DOI:** 10.1371/journal.pone.0026812
-**Entities:** MBP, aging  
+**Entities:** MBP, aging, neurogenesis  
 **Abstract:** Healthy brain aging and cognitive function are promoted by exercise. The benefits of exercise are attributed to several mechanisms, many which highlight its neuroprotective role via actions that enhan...
 
 ### Postnatal proteasome inhibition induces neurodegeneration and cognitive deficiencies in adult mice: a new model of neurodevelopment syndrome.
 **Authors:** Romero-Granados R, Fontán-Lozano Á, Aguilar-Montilla FJ, Carrión ÁM  
 **Journal:** PloS one (2011)  
 **PMID:** 22174927  **DOI:** 10.1371/journal.pone.0028927
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, ubiquitin, neurogenesis  
 **Abstract:** Defects in the ubiquitin-proteasome system have been related to aging and the development of neurodegenerative disease, although the effects of deficient proteasome activity during early postnatal dev...
 
 ### Concurrent hippocampal induction of MHC II pathway components and glial activation with advanced aging is not correlated with cognitive impairment.
@@ -6687,7 +6813,7 @@
 **Authors:** Wines-Samuelson M, Schulte EC, Smith MJ, Aoki C, Liu X et al.  
 **Journal:** PloS one (2010)  
 **PMID:** 20419112  **DOI:** 10.1371/journal.pone.0010195
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, neurogenesis  
 **Abstract:** Presenilins are the major causative genes of familial Alzheimer's disease (AD). Our previous study has demonstrated essential roles of presenilins in memory and neuronal survival. Here, we explore fur...
 
 ### Age-related decreases in SYN levels associated with increases in MAP-2, apoE, and GFAP levels in the rhesus macaque prefrontal cortex and hippocampus.
@@ -6701,7 +6827,7 @@
 **Authors:** Geng YQ, Guan JT, Xu XH, Fu YC  
 **Journal:** Biochemical and biophysical research communications (2010)  
 **PMID:** 20457127  **DOI:** 10.1016/j.bbrc.2010.05.011
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** To investigate the activity of senescence-associated beta-galactosidase (SA-beta-GAL) in the hippocampus of aging rats. Hippocampi of 6-, 18-, and 24-month-old rats were observed by histochemical stai...
 
 ### The role of alpha-tocopherol in motor hypofunction with aging in alpha-tocopherol transfer protein knockout mice as assessed by oxidative stress biomarkers.
@@ -6792,14 +6918,14 @@
 **Authors:** Potts MB, Rola R, Claus CP, Ferriero DM, Fike JR et al.  
 **Journal:** Journal of neuroscience research (2009)  
 **PMID:** 19170177  **DOI:** 10.1002/jnr.21996
-**Entities:** TBI, glutathione  
+**Entities:** TBI, glutathione, DCX, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) is a leading cause of disability among young children and is associated with long-term cognitive deficits. These clinical findings have prompted an investigation of the hi...
 
 ### Screening of innate immune receptors in neurodegenerative diseases: a similar pattern.
 **Authors:** Letiembre M, Liu Y, Walter S, Hao W, Pfander T et al.  
 **Journal:** Neurobiology of aging (2009)  
 **PMID:** 17905482  
-**Entities:** neuroinflammation, Alzheimer  
+**Entities:** neuroinflammation, Alzheimer, TLR, LPS  
 **Abstract:** In Alzheimer's disease (AD), Parkinson's disease (PD), dementia with Lewy bodies (DLB) and amyotrophic lateral sclerosis (ALS), neuroinflammatory responses are considered to contribute to neuronal inj...
 
 ### Increased serum levels of soluble tumor necrosis factor-alpha receptor-1 in patients with Parkinson's disease.
@@ -6883,7 +7009,7 @@
 **Authors:** Wasserman JK, Yang H, Schlichter LC  
 **Journal:** The European journal of neuroscience (2008)  
 **PMID:** 18973558  **DOI:** 10.1111/j.1460-9568.2008.06442.x
-**Entities:** aging  
+**Entities:** aging, lysosome  
 **Abstract:** Intracerebral hemorrhage (ICH) usually affects older humans but almost no experimental studies have assessed aged animals. We address how aging alters inflammation, neuron death and lesion resolution ...
 
 ### Electroencephalography and event-related potentials as biomarkers of mild cognitive impairment and mild Alzheimer's disease.
@@ -6925,14 +7051,14 @@
 **Authors:** Dong H, Martin MV, Chambers S, Csernansky JG  
 **Journal:** The Journal of comparative neurology (2007)  
 **PMID:** 17111375  
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Although there is evidence that beta-amyloid impairs synaptic function, the relationship between beta-amyloid and synapse loss is not well understood. In this study we assessed synapse density within ...
 
 ### Lysosomal dysfunction produces distinct alterations in synaptic alpha-amino-3-hydroxy-5-methylisoxazolepropionic acid and N-methyl-D-aspartate receptor currents in hippocampus.
 **Authors:** Kanju PM, Parameshwaran K, Vaithianathan T, Sims CM, Huggins K et al.  
 **Journal:** Journal of neuropathology and experimental neurology (2007)  
 **PMID:** 17805008  
-**Entities:** NMDA receptor, aging  
+**Entities:** NMDA receptor, aging, lysosome  
 **Abstract:** The early processes that lead to synaptic dysfunction during aging are not clearly understood. Dysregulation of alpha-amino-3-hydroxy-5-methylisoxazolepropionic acid (AMPA) and N-methyl-D-aspartate (N...
 
 ### Reduced CXCL12/CXCR4 results in impaired learning and is downregulated in a mouse model of Alzheimer disease.
@@ -7016,7 +7142,7 @@
 **Authors:** Chen G, Bonder EM, Cheng MF  
 **Journal:** Journal of neurobiology (2006)  
 **PMID:** 16555235  
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Although neurogenesis in the brain of adult vertebrates is region dependent, lesion induces generation of new neurons in non-neurogenic brain regions. These findings raise the question of the role of ...
 
 ### Oxidative stress in brain aging, neurodegenerative and vascular diseases: an overview.
@@ -7044,7 +7170,7 @@
 **Authors:** Gray DA, Woulfe J  
 **Journal:** Science of aging knowledge environment : SAGE KE (2005)  
 **PMID:** 15689603  
-**Entities:** aging  
+**Entities:** aging, lysosome, ubiquitin  
 **Abstract:** Lipofuscin is membrane-bound cellular waste that can be neither degraded nor ejected from the cell but can only be diluted through cell division and subsequent growth. The fate of postmitotic cells is...
 
 ### Age-related changes in neutral sphingomyelin-specific phospholipase C activity in striatum, hippocampus, and frontal cortex: implication for sensitivity to stress and inflammation.
@@ -7058,7 +7184,7 @@
 **Authors:** McDonald HY, Wojtowicz JM  
 **Journal:** Neuroscience letters (2005)  
 **PMID:** 15967575  
-**Entities:** aging  
+**Entities:** aging, DCX, neurogenesis  
 **Abstract:** Hippocampal neurogenesis declines steadily over the first year of life in the rodent, but the process persists into senescence despite a dramatic drop in the number of neurons it produces. At this poi...
 
 ### P2X(7) receptor-mRNA and -protein in the mouse retina; changes during retinal degeneration in BALBCrds mice.
@@ -7079,7 +7205,7 @@
 **Authors:** Wegiel J, Kuchna I, Nowicki K, Frackowiak J, Dowjat K et al.  
 **Journal:** Brain research (2004)  
 **PMID:** 15126119  
-**Entities:** aging  
+**Entities:** aging, neurogenesis  
 **Abstract:** The minibrain kinase (Mnb/Dyrk1A) gene is localized in the Down syndrome (DS) critical region of chromosome 21. This gene encodes a proline-directed serine/threonine protein kinase (minibrain kinase-M...
 
 ### Mitochondrial enzyme activities as biochemical markers of aging.
@@ -7170,14 +7296,14 @@
 **Authors:** Zaman V, Shetty AK  
 **Journal:** Neurobiology of disease (2001)  
 **PMID:** 11741390  
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Intracerebroventricular administration of kainic acid in the adult rat, a widely used model for studying human temporal lobe epilepsy, results in widespread degeneration of CA3-pyramidal neurons. Tran...
 
 ### Induction of neurogenesis in the neocortex of adult mice.
 **Authors:** Magavi SS, Leavitt BR, Macklis JD  
 **Journal:** Nature (2000)  
 **PMID:** 10879536  
-**Entities:** —  
+**Entities:** DCX, neurogenesis  
 **Abstract:** Neurogenesis normally only occurs in limited areas of the adult mammalian brain--the hippocampus, olfactory bulb and epithelium, and at low levels in some regions of macaque cortex. Here we show that ...
 
 ### Maturation of vulnerability to excitotoxicity: intracellular mechanisms in cultured postnatal hippocampal neurons.
@@ -7233,7 +7359,7 @@
 **Authors:** Chopra VS, Moozar KL, Mehindate K, Schipper HM  
 **Journal:** Experimental neurology (1997)  
 **PMID:** 9344547  
-**Entities:** ROS, oxidative stress, aging  
+**Entities:** ROS, oxidative stress, aging, autophagy, lysosome  
 **Abstract:** Activation of the endosomal-lysosomal system and altered expression of various lysosomal hydrolases have been implicated in several senescence-dependent neurodegenerative disorders and occurs, to a le...
 
 ### Astrocytes, brain aging, and neurodegeneration.
@@ -7275,7 +7401,7 @@
 **Authors:** Lawson LJ, Perry VH  
 **Journal:** The European journal of neuroscience (1995)  
 **PMID:** 7551185  
-**Entities:** —  
+**Entities:** LPS  
 **Abstract:** The kinetics of leukocyte recruitment during acute inflammation in adult mouse brain differ from the stereotyped response occurring in non-CNS tissues; neutrophil recruitment is minimal and monocyte r...
 
 ### Memory systems in normal and pathological aging.
@@ -7303,7 +7429,7 @@
 **Authors:** Kay MM  
 **Journal:** Cellular and molecular biology (Noisy-le-Grand, France) (1993)  
 **PMID:** 8513271  
-**Entities:** Alzheimer, aging  
+**Entities:** Alzheimer, aging, anti-dsDNA  
 **Abstract:** An aging antigen, senescent cell antigen, resides on the 911 amino acid membrane protein band 3. It marks cells for removal by initiating specific IgG autoantibody binding. Band 3 is a ubiquitous memb...
 
 ### Cultured GABA-immunoreactive neurons are resistant to toxicity induced by beta-amyloid.
@@ -7357,6 +7483,13 @@
 
 
 ## Cluster: exosomal_rna
+
+### Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1α/NLRP3-mediated pyroptosis.
+**Authors:** Lyu J, Sun P, Liao Z, Li C  
+**Journal:** Behavioural brain research (2027)  
+**PMID:** 42716132  **DOI:** 10.1016/j.bbr.2026.116467
+**Entities:** IL-1β, BBB, TBI  
+**Abstract:** OBJECTIVE: Pyroptosis is recognized as a critical contributor to the secondary injury following traumatic brain injury (TBI), and its inhibition has been shown to preserve neuronal integrity and impro...
 
 ### Traumatic brain injury: Bridging pathophysiological insights and precision treatment strategies.
 **Authors:** Lu Y, Jin J, Zhang H, Lu Q, Zhang Y et al.  
@@ -7561,6 +7694,41 @@
 **Entities:** BBB, TBI, Alzheimer  
 **Abstract:** Small extracellular vesicles (sEVs; commonly referred to as "exosomes" in many studies) are nanoscopic messengers released by healthy and diseased cells that mediate intercellular communication by tra...
 
+### Epigenetics in Traumatic Brain Injury.
+**Authors:** Doumit M, Liu Q, Pulliam AN, Hammamieh R, Wang KK et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 42928551  **DOI:** 10.1177/08977151261490019
+**Entities:** TBI  
+**Abstract:** Following traumatic brain injury (TBI), changes in proteins, metabolites, and gene expression are highly dynamic and are influenced by genetic and environmental factors, circadian rhythms, and injury ...
+
+### [Blood biomarkers of mild traumatic brain injury in 2026].
+**Authors:** Sapin V  
+**Journal:** Annales pharmaceutiques francaises (2026)  
+**PMID:** 42800508  **DOI:** 10.1016/j.pharma.2026.09.005
+**Entities:** GFAP, S100B, IL-6, mTBI, TBI  
+**Abstract:** Mild traumatic brain injury is a common reason for presentation to emergency departments, where management relies heavily on cerebral computed tomography (CT-scan), a radiological examination that is ...
+
+### Exosomes in Traumatic Brain Injury: From Secondary Injury Mechanisms to Cell-Free Neurorepair.
+**Authors:** Gu G, Tang H, Fan H  
+**Journal:** Brain and behavior (2026)  
+**PMID:** 42975241  **DOI:** 10.1002/brb3.71897
+**Entities:** neuroinflammation, BBB, TBI  
+**Abstract:** BACKGROUND: Traumatic brain injury (TBI) is a leading cause of death and long-term neurological disability worldwide. Exosomes (EXOs) have attracted increasing attention because they mediate intercell...
+
+### Urinary Biomarkers in Traumatic Brain Injury: A Systematic Review.
+**Authors:** Ding X, Deng Y, Gao G, Wu L  
+**Journal:** International journal of molecular sciences (2026)  
+**PMID:** 43091851  **DOI:** 10.3390/ijms272210224
+**Entities:** S100B, mTBI, TBI  
+**Abstract:** An accurate diagnosis and longitudinal monitoring of traumatic brain injury (TBI) require non-invasive, objective metrics. This systematic review evaluates the clinical utility of urinary biomarkers a...
+
+### Histopathological and Epigenetic Insights Into Radioprotective Effects of Homeopathic Cadmium Sulfuratum in Swiss Albino Mice.
+**Authors:** Çetin BE, Ekici S, Ozkabadayi Y, Ekici H  
+**Journal:** Environmental and molecular mutagenesis (2026)  
+**PMID:** 42219805  **DOI:** 10.1002/em.70053
+**Entities:** TBI  
+**Abstract:** Epigenetic mechanisms regulating DNA gene expression have gained significant attention in recent years. MicroRNAs (miRNAs) play a key role in these mechanisms by modulating gene activity and relaying ...
+
 ### Biomarkers of acute brain injury.
 **Authors:** Prus K, Sekuła M, Bilotta F  
 **Journal:** Current opinion in anaesthesiology (2025)  
@@ -7635,7 +7803,7 @@
 **Authors:** Zhang Y, Chen Y, Zhang Y, Su Y, Wang J et al.  
 **Journal:** Folia neuropathologica (2025)  
 **PMID:** 41229244  **DOI:** 10.5114/fn.2024.144259
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** INTRODUCTION: Neuroinflammation plays a significant role in the pathological progression of traumatic brain injury (TBI) and represents a promising therapeutic target. The present study focused on exp...
 
 ### 3,3'-Diindolylmethane improves pathology and neurological outcome following traumatic brain injury.
@@ -7649,14 +7817,14 @@
 **Authors:** Ye Y, Hou X, Sang X, Shi H, Guo Y et al.  
 **Journal:** Neuroreport (2025)  
 **PMID:** 40530514  **DOI:** 10.1097/WNR.0000000000002187
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** OBJECTIVE: Traumatic brain injury (TBI) results in severe long-term sequelae. While mesenchymal stem cell-derived exosomes (MSC-Exos) have demonstrated the ability to regulate microglial responses and...
 
 ### The path to post-traumatic epilepsy: A review of emerging biomarkers and therapeutic targets.
 **Authors:** Yazdi SM, Gomez AJ, Goldman A, Tsetsou S  
 **Journal:** Seizure (2025)  
 **PMID:** 41187576  **DOI:** 10.1016/j.seizure.2025.10.021
-**Entities:** IL-1β, neuroinflammation, BBB, TBI  
+**Entities:** IL-1β, neuroinflammation, BBB, TBI, mTOR  
 **Abstract:** BACKGROUND: Post-traumatic epilepsy (PTE) is a common, disabling sequela of traumatic brain injury (TBI), contributing to long-term morbidity. Short-term antiseizure prophylaxis reduces early provoked...
 
 ### Brain biomarker profiles vary with semi-synthetic and grain-based diets in healthy and mTBI mice.
@@ -7768,7 +7936,7 @@
 **Authors:** Sekar R, Jayaraman S, Veeraraghavan V, Varadarajan S, Alagumuthu M et al.  
 **Journal:** Diagnostic pathology (2025)  
 **PMID:** 41199286  **DOI:** 10.1186/s13000-025-01714-2
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** BACKGROUND: Long non-coding RNAs (lncRNA) H19 has drawn special attention because of its varied role in several malignancies, including OSCC. Therefore, this study was conducted to assess the associat...
 
 ### Standardization of preclinical methodologies for discovery and validation of circulating microRNA biomarkers for post-traumatic epileptogenesis - Lessons learned from the EpiBioS4Rx Project 1.
@@ -7936,7 +8104,7 @@
 **Authors:** Chen Z, Zhang J, Pan Y, Hao Z, Li S  
 **Journal:** Frontiers in immunology (2024)  
 **PMID:** 38558799  **DOI:** 10.3389/fimmu.2024.1343364
-**Entities:** —  
+**Entities:** microparticles  
 **Abstract:** Macrophage/microglia function as immune defense and homeostatic cells that originate from bone marrow progenitor cells. Macrophage/microglia activation is historically divided into proinflammatory M1 ...
 
 ### The multifaceted functions of long non-coding RNA HOTAIR in neuropathologies and its potential as a prognostic marker and therapeutic biotarget.
@@ -7957,7 +8125,7 @@
 **Authors:** Hu W, Zhou J, Jiang Y, Bao Z, Hu X  
 **Journal:** Neurochemical research (2024)  
 **PMID:** 37715822  **DOI:** 10.1007/s11064-023-04029-0
-**Entities:** TBI  
+**Entities:** TBI, LPS  
 **Abstract:** The role of microglia in traumatic brain injury (TBI) has gained considerable attention. The present study aims to elucidate the potential mechanisms of Long intergenic non-protein coding RNA 707 (LIN...
 
 ### LncRNA H19 knockdown promotes neuropathologic and functional recovery via the Nrf2/HO-1 axis after traumatic brain injury.
@@ -8041,28 +8209,28 @@
 **Authors:** Qian Y, Li X, Li G, Liu H, Li Q et al.  
 **Journal:** eNeuro (2024)  
 **PMID:** 38272675  **DOI:** 10.1523/ENEURO.0336-23.2024
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** Interactions between astrocytes and microglia play an important role in the regeneration and repair of traumatic brain injury (TBI), and exosomes are involved in cell-cell interactions. A TBI model wa...
 
 ### Transcriptomic Signatures of Neuronally Derived Extracellular Vesicles Reveal the Presence of Olfactory Receptors in Clinical Samples from Traumatic Brain Injury Patients.
 **Authors:** Bhomia M, Feng Y, Deleon P, Robertson CS, Kobeissy F et al.  
 **Journal:** International journal of molecular sciences (2024)  
 **PMID:** 38474024  **DOI:** 10.3390/ijms25052777
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, microparticles  
 **Abstract:** Traumatic brain injury (TBI) is defined as an injury to the brain by external forces which can lead to cellular damage and the disruption of normal central nervous system functions. The recently appro...
 
 ### Transplantation of miR-193b-3p-Transfected BMSCs Improves Neurological Impairment after Traumatic Brain Injury through S1PR3-Mediated Regulation of the PI3K/AKT/mTOR Signaling Pathway.
 **Authors:** He Y, Li Y, Zhang Y, Chen L, Luo J et al.  
 **Journal:** Critical reviews in eukaryotic gene expression (2024)  
 **PMID:** 39072405  **DOI:** 10.1615/CritRevEukaryotGeneExpr.2024053225
-**Entities:** IL-6, TNF-α, IL-1β, TBI  
+**Entities:** IL-6, TNF-α, IL-1β, TBI, mTOR  
 **Abstract:** The aim of the present study was to explore the molecular mechanisms by which miR-193b-3p-trans-fected bone marrow mesenchymal stem cells (BMSCs) transplantation improves neurological impairment after...
 
 ### Nanoparticles (NPs)-meditated si-lncRNA NONHSAT159592.1 inhibits glioblastoma progression and invasion through targeting the ITGA3/FAK/PI3K/AKT pathway.
 **Authors:** Wang R, Li Q, Chu X, Li N, Liang H et al.  
 **Journal:** Metabolic brain disease (2024)  
 **PMID:** 39570470  **DOI:** 10.1007/s11011-024-01471-z
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** The study aims to investigate the regulatory role of NPs lncRNA NONHSAT159592.1 in glioblastoma cells and its molecular mechanism. We have designed a reduction-responsive nanoparticle (NP) platform fo...
 
 ### Exosomal miRNA-21 derived from umbilical cord mesenchymal stem cells inhibits microglial overactivation to counteract nerve damage.
@@ -8076,14 +8244,14 @@
 **Authors:** Feng S, Wu Z, Zheng X, Shao Z, Lin Q et al.  
 **Journal:** European journal of medical research (2024)  
 **PMID:** 38504296  **DOI:** 10.1186/s40001-024-01790-y
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** BACKGROUND: Microglia play a crucial role in regulating the progression of traumatic brain injury (TBI). In specific, microglia can self-activate and secrete various substances that exacerbate or alle...
 
 ### Exosomes as a therapeutic tool to promote neurorestoration and cognitive function in neurological conditions: Achieve two ends with a single effort.
 **Authors:** Fallahi S, Zangbar HS, Farajdokht F, Rahbarghazi R, Mohaddes G et al.  
 **Journal:** CNS neuroscience & therapeutics (2024)  
 **PMID:** 38775149  **DOI:** 10.1111/cns.14752
-**Entities:** TBI, Alzheimer, MBP  
+**Entities:** TBI, Alzheimer, MBP, neurogenesis  
 **Abstract:** Exosomes possess a significant role in intercellular communications. In the nervous system, various neural cells release exosomes that not only own a role in intercellular communications but also elim...
 
 ### Serum amyloid A and mitochondrial DNA in extracellular vesicles are novel markers for detecting traumatic brain injury in a mouse model.
@@ -8160,14 +8328,14 @@
 **Authors:** Wu P, He B, Li X, Zhang H  
 **Journal:** Frontiers in cellular neuroscience (2023)  
 **PMID:** 38034588  **DOI:** 10.3389/fncel.2023.1298508
-**Entities:** TBI  
+**Entities:** TBI, TLR, NF-kB, mTOR  
 **Abstract:** Traumatic brain injury (TBI) is a prominent global cause of mortality due to the limited availability of effective prevention and treatment strategies for this disorder. An effective molecular biomark...
 
 ### MiR-124 Reduced Neuroinflammation after Traumatic Brain Injury by Inhibiting TRAF6.
 **Authors:** Yang Y, Ye Y, Fan K, Luo J, Yang Y et al.  
 **Journal:** Neuroimmunomodulation (2023)  
 **PMID:** 36858024  **DOI:** 10.1159/000528502
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, TLR  
 **Abstract:** INTRODUCTION: Neuroinflammation contributes to secondary injury after traumatic brain injury (TBI), which has been mainly mediated by the microglia. MiR-124 was reported to play an important role in t...
 
 ### Roles and therapeutic potential of different extracellular vesicle subtypes on traumatic brain injury.
@@ -8412,7 +8580,7 @@
 **Authors:** Ghafouri-Fard S, Poornajaf Y, Dashti F, Hussen BM, Taheri M et al.  
 **Journal:** Frontiers in immunology (2022)  
 **PMID:** 35572537  **DOI:** 10.3389/fimmu.2022.877243
-**Entities:** TBI  
+**Entities:** TBI, SLE  
 **Abstract:** Interferons (IFNs) are a group of cellular proteins with critical roles in the regulation of immune responses in the course of microbial infections. Moreover, expressions of IFNs are dysregulated in a...
 
 ### Non-coding RNAs in the regulation of blood-brain barrier functions in central nervous system disorders.
@@ -8426,7 +8594,7 @@
 **Authors:** Wang JP, Li C, Ding WC, Peng G, Xiao GL et al.  
 **Journal:** Frontiers in molecular neuroscience (2022)  
 **PMID:** 35359568  **DOI:** 10.3389/fnmol.2022.835012
-**Entities:** ROS, oxidative stress, BBB, TBI  
+**Entities:** ROS, oxidative stress, BBB, TBI, neurogenesis  
 **Abstract:** Globally, traumatic brain injury (TBI) is an acute clinical event and an important cause of death and long-term disability. However, the underlying mechanism of the pathophysiological has not been ful...
 
 ### Cell-Derived Exosomes as Therapeutic Strategies and Exosome-Derived microRNAs as Biomarkers for Traumatic Brain Injury.
@@ -8468,14 +8636,14 @@
 **Authors:** Zhang L, Li Z, Mao L, Wang H  
 **Journal:** Frontiers in molecular neuroscience (2022)  
 **PMID:** 35392276  **DOI:** 10.3389/fnmol.2022.816182
-**Entities:** BBB, TBI  
+**Entities:** BBB, TBI, autophagy  
 **Abstract:** Acute central nervous system (CNS) injuries, including ischemic stroke, traumatic brain injury (TBI), spinal cord injury (SCI) and subarachnoid hemorrhage (SAH), are the most common cause of death and...
 
 ### MicroRNA-31 inhibits traumatic brain injury-triggered neuronal cell apoptosis by regulating hypoxia-inducible factor-1A/vascular endothelial growth factor A axis.
 **Authors:** Qian Y, Li X, Fan R, Li Q, Zhang Y et al.  
 **Journal:** Neuroreport (2022)  
 **PMID:** 34874324  **DOI:** 10.1097/WNR.0000000000001741
-**Entities:** TBI  
+**Entities:** TBI, mTOR  
 **Abstract:** MicroRNAs are dysregulated in traumatic brain injury and are involved in neuronal cell behaviors. Previous studies identified miR-31 as a spinal cord injury-related microRNA, while its role in traumat...
 
 ### Systematic Review of the Diagnostic and Clinical Utility of Salivary microRNAs in Traumatic Brain Injury (TBI).
@@ -8510,7 +8678,7 @@
 **Authors:** Khan NA, Asim M, El-Menyar A, Biswas KH, Rizoli S et al.  
 **Journal:** Frontiers in aging neuroscience (2022)  
 **PMID:** 36275010  **DOI:** 10.3389/fnagi.2022.933434
-**Entities:** neuroinflammation, BBB, TBI  
+**Entities:** neuroinflammation, BBB, TBI, microparticles  
 **Abstract:** Developing effective disease-modifying therapies for neurodegenerative diseases (NDs) requires reliable diagnostic, disease activity, and progression indicators. While desirable, identifying biomarker...
 
 ### Micro-RNA levels and symptom profile after mild traumatic brain injury: A longitudinal cohort study.
@@ -8538,7 +8706,7 @@
 **Authors:** Zhao J, Wang Y, Wang D, Yan W, Zhang S et al.  
 **Journal:** Histology and histopathology (2022)  
 **PMID:** 34897628  **DOI:** 10.14670/HH-18-406
-**Entities:** BBB, TBI, chloroquine  
+**Entities:** BBB, TBI, chloroquine, autophagy, LC3  
 **Abstract:** Traumatic brain injury (TBI) can cause the pathological disruption of the blood-brain barrier (BBB) and associated neurological injury. Reducing the severity of such barrier disruption following TBI c...
 
 ### Remote blast-related mild traumatic brain injury is associated with differential expression of exosomal microRNAs identified in neurodegenerative and immunological processes.
@@ -8636,14 +8804,14 @@
 **Authors:** Chai M, Su G, Gao J, Chen W, Wu Q et al.  
 **Journal:** Neurochemical research (2022)  
 **PMID:** 36222957  **DOI:** 10.1007/s11064-022-03760-4
-**Entities:** BBB, TBI, Alzheimer  
+**Entities:** BBB, TBI, Alzheimer, autophagy, neurogenesis  
 **Abstract:** Microglia, as innate immune cells in the brain, closely monitor changes in the internal environment and participate in the maintenance of homeostasis in the central nervous system (CNS). Microglia can...
 
 ### lncRNA NEAT1-let 7b-P21 axis mediates the proliferation of neural stem cells cultured in vitro promoted by radial extracorporeal shock wave.
 **Authors:** Han K, Kang N, Yu X, Lu J, Ma Y  
 **Journal:** Regenerative therapy (2022)  
 **PMID:** 35844294  **DOI:** 10.1016/j.reth.2022.06.006
-**Entities:** NEAT1  
+**Entities:** NEAT1, neurogenesis  
 **Abstract:** In previous studies, we found radial extracorporeal shock wave (rESW), can promote the proliferation of neural stem cells (NSCs). Emerging evidence suggests that lncRNA NEAT1 can regulate NSCs prolife...
 
 ### A preliminary model of football-related neural stress that integrates metabolomics with transcriptomics and virtual reality.
@@ -8666,6 +8834,13 @@
 **PMID:** 35784838  **DOI:** 10.3389/fnins.2022.892022
 **Entities:** TBI  
 **Abstract:** OBJECTIVE: To investigate the potential pathogenic mechanism of temporal lobe epilepsy with hippocampal sclerosis (TLE+HS) by analyzing the expression profiles of microRNA/ mRNA/ lncRNA/ DNA methylati...
+
+### Promising candidate cerebrospinal fluid biomarkers of seizure disorder, infection, inflammation, tumor, and traumatic brain injury in pediatric patients.
+**Authors:** Kim SH, Chae SA  
+**Journal:** Clinical and experimental pediatrics (2022)  
+**PMID:** 34425669  **DOI:** 10.3345/cep.2021.00241
+**Entities:** TBI  
+**Abstract:** Cerebrospinal fluid (CSF) is a dynamic metabolically active body fluid that has many important roles and is commonly analyzed in pediatric patients, mainly to diagnose central nervous system infection...
 
 ### Biomarkers for posttraumatic epilepsy.
 **Authors:** Pitkänen A, Paananen T, Kyyriäinen J, Das Gupta S, Heiskanen M et al.  
@@ -8727,7 +8902,7 @@
 **Authors:** Matyasova K, Csicsatkova N, Filipcik P, Jurisica I, Cente M  
 **Journal:** General physiology and biophysics (2021)  
 **PMID:** 34897024  **DOI:** 10.4149/gpb_2021038
-**Entities:** mTBI, TBI, Alzheimer  
+**Entities:** mTBI, TBI, Alzheimer, TLR  
 **Abstract:** Discovering novel diagnostic biomarkers and signatures for traumatic brain injury (TBI) represents a major challenge in the brain trauma research. Detailed analysis of post-concussive molecular pathwa...
 
 ### The role of exosomal microRNAs in central nervous system diseases.
@@ -8846,14 +9021,14 @@
 **Authors:** Cheng S, Zhang Y, Chen S, Zhou Y  
 **Journal:** Journal of molecular neuroscience : MN (2021)  
 **PMID:** 32602030  **DOI:** 10.1007/s12031-020-01623-7
-**Entities:** Iba1, neuroinflammation, TBI  
+**Entities:** Iba1, neuroinflammation, TBI, LPS, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) is one of the leading causes of death worldwide. Long non-coding RNAs (LncRNAs) have been reported to be closely associated with various diseases, but their roles in TBI h...
 
 ### Real-Time Noninvasive Bioluminescence, Ultrasound and Photoacoustic Imaging in NFκB-RE-Luc Transgenic Mice Reveal Glia Maturation Factor-Mediated Immediate and Sustained Spatio-Temporal Activation of NFκB Signaling Post-Traumatic Brain Injury in a Gender-Specific Manner.
 **Authors:** Raikwar SP, Thangavel R, Ahmed ME, Selvakumar GP, Kempuraj D et al.  
 **Journal:** Cellular and molecular neurobiology (2021)  
 **PMID:** 32785863  **DOI:** 10.1007/s10571-020-00937-9
-**Entities:** neuroinflammation, TBI, Alzheimer  
+**Entities:** neuroinflammation, TBI, Alzheimer, NF-kB  
 **Abstract:** Neurotrauma especially traumatic brain injury (TBI) is the leading cause of death and disability worldwide. To improve upon the early diagnosis and develop precision-targeted therapies for TBI, it is ...
 
 ### Decreases in Dorsal Cervical Spinal Cord White Matter Tract Integrity Are Associated with Elevated Levels of Serum MicroRNA Biomarkers in NCAA Division I Collegiate Football Players.
@@ -8867,7 +9042,7 @@
 **Authors:** Rogers CJ, Kyubwa EM, Lukaszewicz AI, Starbird MA, Nguyen M et al.  
 **Journal:** Radiation research (2021)  
 **PMID:** 34525208  **DOI:** 10.1667/RADE-21-00043.1
-**Entities:** TBI  
+**Entities:** TBI, ubiquitin  
 **Abstract:** A radiological/nuclear (RAD-NUC) incident, especially in an urban setting, results in diverse radiation-induced injuries due to heterogeneities in dose, the extent of partial-body shielding, human bio...
 
 ### Serum miRNA-based signature indicates radiation exposure and dose in humans: a multicenter diagnostic biomarker study
@@ -8881,7 +9056,7 @@
 **Authors:** Xiao X, Hou Y, Yu W, Qi S  
 **Journal:** Journal of immunology research (2021)  
 **PMID:** 34423051  **DOI:** 10.1155/2021/3101146
-**Entities:** TBI  
+**Entities:** TBI, LPS  
 **Abstract:** BACKGROUND: Propofol is a widely used intravenous anesthetic drug with potential neuroprotective effect in diverse diseases of neuronal injuries such as traumatic brain injury and ischemic stroke. How...
 
 ### Author Response: Exosomal Neurofilament Light: A Prognostic Biomarker for Remote Symptoms After Mild Traumatic Brain Injury?
@@ -8919,11 +9094,18 @@
 **Entities:** neuroinflammation  
 **Abstract:** Contact sports affect measures at multiple scales such as transcriptomics, metabolomics, brain function, and behavior, but studies have not yet studied the statistical structure of how they are integr...
 
+### Differential normal skin transcriptomic response in total body irradiated mice exposed to scattered versus scanned proton beams.
+**Authors:** Leduc A, Chaouni S, Pouzoulet F, De Marzi L, Megnin-Chanet F et al.  
+**Journal:** Scientific reports (2021)  
+**PMID:** 33712719  **DOI:** 10.1038/s41598-021-85394-0
+**Entities:** TBI  
+**Abstract:** Proton therapy allows to avoid excess radiation dose on normal tissues. However, there are some limitations. Indeed, passive delivery of proton beams results in an increase in the lateral dose upstrea...
+
 ### Astrocyte-derived exosomes enriched with miR-873a-5p inhibit neuroinflammation via microglia phenotype modulation after traumatic brain injury.
 **Authors:** Long X, Yao X, Jiang Q, Yang Y, He X et al.  
 **Journal:** Journal of neuroinflammation (2020)  
 **PMID:** 32192523  **DOI:** 10.1186/s12974-020-01761-0
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** BACKGROUND: The interaction between astrocytes and microglia plays a vital role in the damage and repair of brain lesions due to traumatic brain injury (TBI). Recent studies have shown that exosomes a...
 
 ### MicroRNA-195 prevents hippocampal microglial/macrophage polarization towards the M1 phenotype induced by chronic brain hypoperfusion through regulating CX3CL1/CX3CR1 signaling.
@@ -9077,7 +9259,7 @@
 **Authors:** Qi R, Wang X  
 **Journal:** International immunopharmacology (2020)  
 **PMID:** 31896511  **DOI:** 10.1016/j.intimp.2019.106091
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, LPS  
 **Abstract:** BACKGROUND: Neuroinflammation is a common therapeutic target for traumatic brain injury (TBI) due to its contribution to delayed secondary cell death and has the potential to occur for years after the...
 
 ### Time-dependent cytokine and chemokine changes in mouse cerebral cortex following a mild traumatic brain injury.
@@ -9098,7 +9280,7 @@
 **Authors:** Williams AM, Higgins GA, Bhatti UF, Biesterveld BE, Dekker SE et al.  
 **Journal:** The journal of trauma and acute care surgery (2020)  
 **PMID:** 32658440  **DOI:** 10.1097/TA.0000000000002815
-**Entities:** neuroinflammation, BBB, TBI  
+**Entities:** neuroinflammation, BBB, TBI, neurogenesis  
 **Abstract:** BACKGROUND: We have shown that administration of mesenchymal stem cell-derived exosomes (single dose given within 1 hour) in models of traumatic brain injury (TBI) and hemorrhagic shock is neuroprotec...
 
 ### A modern era of personalized medicine in the diagnosis, prognosis, and treatment of prostate cancer.
@@ -9154,7 +9336,7 @@
 **Authors:** Xu H, Jia Z, Ma K, Zhang J, Dai C et al.  
 **Journal:** Medical science monitor : international medical journal of experimental and clinical research (2020)  
 **PMID:** 32150531  **DOI:** 10.12659/MSM.920855
-**Entities:** BDNF, TBI  
+**Entities:** BDNF, TBI, neurogenesis  
 **Abstract:** BACKGROUND Transplantation of exosomes derived from mesenchymal stem cells (MSCs-Exo) can improve the recovery of neurological function in rats after traumatic brain injury (TBI). We tested a new hypo...
 
 ### Integrated Bioinformatics Analysis for the Identification of Key Molecules and Pathways in the Hippocampus of Rats After Traumatic Brain Injury.
@@ -9206,6 +9388,13 @@
 **Entities:** TBI  
 **Abstract:** OBJECTIVE: Glioblastoma (GBM) is the most common primary malignant neoplasm of the central nervous system (CNS). Despite the progress in therapeutic strategies such as surgical techniques, radiotherap...
 
+### Early single-dose exosome treatment improves neurologic outcomes in a 7-day swine model of traumatic brain injury and hemorrhagic shock.
+**Authors:** Williams AM, Wu Z, Bhatti UF, Biesterveld BE, Kemp MT et al.  
+**Journal:** The journal of trauma and acute care surgery (2020)  
+**PMID:** 32218019  **DOI:** 10.1097/TA.0000000000002698
+**Entities:** BDNF, IL-6, BBB, TBI  
+**Abstract:** BACKGROUND: Early single-dose treatment with human mesenchymal stem cell-derived exosomes promotes neuroprotection and promotes blood-brain barrier integrity in models of traumatic brain injury (TBI) ...
+
 ### Mesenchymal stem cell-derived exosomes as a nanotherapeutic agent for amelioration of inflammation-induced astrocyte alterations in mice.
 **Authors:** Xian P, Hei Y, Wang R, Wang T, Yang J et al.  
 **Journal:** Theranostics (2019)  
@@ -9224,7 +9413,7 @@
 **Authors:** Karnati HK, Garcia JH, Tweedie D, Becker RE, Kapogiannis D et al.  
 **Journal:** Journal of neurotrauma (2019)  
 **PMID:** 30039737  **DOI:** 10.1089/neu.2018.5898
-**Entities:** TBI  
+**Entities:** TBI, microparticles  
 **Abstract:** Traumatic brain injury (TBI) is a major cause of injury-related death throughout the world and lacks effective treatment. Surviving TBI patients often develop neuropsychiatric symptoms, and the molecu...
 
 ### The role of long noncoding RNA in traumatic brain injury.
@@ -9371,7 +9560,7 @@
 **Authors:** Yang Y, Ye Y, Kong C, Su X, Zhang X et al.  
 **Journal:** Neurochemical research (2019)  
 **PMID:** 30628018  **DOI:** 10.1007/s11064-018-02714-z
-**Entities:** TBI  
+**Entities:** TBI, TLR, neurogenesis  
 **Abstract:** MicroRNA-124 (miR-124) is a brain specific miRNA that is highly expressed in microglia. The upregulation of miR-124 contributes to M2 polarization of microglia, which is beneficial to neurogenesis. Ex...
 
 ### Plasma Tau and Amyloid Are Not Reliably Related to Injury Characteristics, Neuropsychological Performance, or White Matter Integrity in Service Members with a History of Traumatic Brain Injury.
@@ -9413,7 +9602,7 @@
 **Authors:** Liu X, Yu X, He Y, Wang L  
 **Journal:** Journal of cellular physiology (2019)  
 **PMID:** 30747445  **DOI:** 10.1002/jcp.28302
-**Entities:** NEAT1, TBI  
+**Entities:** NEAT1, TBI, neurogenesis  
 **Abstract:** The proliferation and migration of Schwann cells contribute to axonal outgrowth and functional recovery after peripheral nerve injury. Studies have found that long noncoding RNAs (lncRNAs) were abnorm...
 
 ### Intranasally Administered Human MSC-Derived Extracellular Vesicles Pervasively Incorporate into Neurons and Microglia in both Intact and Status Epilepticus Injured Forebrain.
@@ -9434,7 +9623,7 @@
 **Authors:** Sun P, Liu DZ, Jickling GC, Sharp FR, Yin KJ  
 **Journal:** Journal of cerebral blood flow and metabolism : official journal of the International Society of Cerebral Blood Flow and Metabolism (2018)  
 **PMID:** 29708005  **DOI:** 10.1177/0271678X18773871
-**Entities:** ROS, oxidative stress, BBB, TBI  
+**Entities:** ROS, oxidative stress, BBB, TBI, neurogenesis  
 **Abstract:** Central nervous system (CNS) injuries, such as stroke, traumatic brain injury (TBI) and spinal cord injury (SCI), are important causes of death and long-term disability worldwide. MicroRNA (miRNA), sm...
 
 ### Extracellular vesicles: pathogenetic, diagnostic and therapeutic value in traumatic brain injury.
@@ -9462,7 +9651,7 @@
 **Authors:** Yuan M, Liu N, Wang X, Tian C, Ren X et al.  
 **Journal:** Current pharmaceutical design (2018)  
 **PMID:** 30179121  **DOI:** 10.2174/1381612824666180903113136
-**Entities:** BBB, TBI, Alzheimer  
+**Entities:** BBB, TBI, Alzheimer, microparticles, neurogenesis  
 **Abstract:** Exosomes are extracellular microparticles (≈30-100 nm in diameter) secreted from nearly all types of cells, containing a whole set of biological information including proteins, ribonucleic acid (RNA) ...
 
 ### Long non-coding RNA AFAP1-AS1 accelerates invasion and predicts poor prognosis of glioma.
@@ -9504,7 +9693,7 @@
 **Authors:** Patel DB, Santoro M, Born LJ, Fisher JP, Jay SM  
 **Journal:** Biotechnology advances (2018)  
 **PMID:** 30218694  **DOI:** 10.1016/j.biotechadv.2018.09.001
-**Entities:** TBI  
+**Entities:** TBI, microparticles  
 **Abstract:** Extracellular vesicles (EVs), including exosomes, microvesicles, and others, have emerged as potential therapeutics for a variety of applications. Pre-clinical reports of EV efficacy in treatment of n...
 
 ### Salivary MicroRNAs: Diagnostic Markers of Mild Traumatic Brain Injury in Contact-Sport.
@@ -9539,7 +9728,7 @@
 **Authors:** Manek R, Moghieb A, Yang Z, Kumar D, Kobessiy F et al.  
 **Journal:** Molecular neurobiology (2018)  
 **PMID:** 29188495  **DOI:** 10.1007/s12035-017-0821-y
-**Entities:** TBI  
+**Entities:** TBI, microparticles  
 **Abstract:** Recently, there have been emerging interests in the area of microvesicles and exosome (MV/E) released from brain cells in relation to neurodegenerative diseases. However, only limited studies focused ...
 
 ### Exosomes in Acquired Neurological Disorders: New Insights into Pathophysiology and Treatment.
@@ -9567,7 +9756,7 @@
 **Authors:** Manek R, Moghieb A, Yang Z, Kumar D, Kobeissy F et al.  
 **Journal:** Molecular neurobiology (2018)  
 **PMID:** 29344927  **DOI:** 10.1007/s12035-018-0909-z
-**Entities:** TBI  
+**Entities:** TBI, microparticles  
 **Abstract:** The original version of this article unfortunately contained a typographical error on Author's name "Firas Kobessiy". This should be corrected as "Firas Kobeissy".
 
 ### Rapid Decrease in KRT14 and TP53 mRNA Expression in the Buccal Mucosa of Patients Receiving Total-Body Irradiation for Allogeneic Stem Cell Transplantation.
@@ -9597,6 +9786,20 @@
 **PMID:** 30478124  **DOI:** 10.1136/bmjopen-2018-024245
 **Entities:** mTBI, TBI  
 **Abstract:** INTRODUCTION: The diagnosis of mild traumatic brain injury or sports-related concussion is a challenge for all clinicians, players, coaches and parents involved in contact sports. Currently, there is ...
+
+### Long noncoding RNA MALAT1 in exosomes drives regenerative function and modulates inflammation-linked networks following traumatic brain injury.
+**Authors:** Patel NA, Moss LD, Lee JY, Tajiri N, Acosta S et al.  
+**Journal:** Journal of neuroinflammation (2018)  
+**PMID:** 30001722  **DOI:** 10.1186/s12974-018-1240-3
+**Entities:** MALAT1, neuroinflammation, TBI  
+**Abstract:** BACKGROUND: Neuroinflammation is a common therapeutic target for traumatic brain injury (TBI) due to its contribution to delayed secondary cell death and has the potential to occur for years after the...
+
+### Circular RNA expression profiles are significantly altered in mice bone marrow stromal cells after total body irradiation.
+**Authors:** Zhang J, Jiang J, Huang R, Wang Y, Nie X et al.  
+**Journal:** Leukemia research (2018)  
+**PMID:** 29886398  **DOI:** 10.1016/j.leukres.2018.05.010
+**Entities:** TBI  
+**Abstract:** The development of circular RNA (circRNA) microarrays has facilitated studies on the role of circRNAs in regulating gene expression through a circRNA-miRNA-mRNA network. In our study, a microarray was...
 
 ### MicroRNAs in Neurodegenerative Diseases.
 **Authors:** Quinlan S, Kenny A, Medina M, Engel T, Jimenez-Mateos EM  
@@ -9665,7 +9868,7 @@
 **Authors:** Puhakka N, Bot AM, Vuokila N, Debski KJ, Lukasiuk K et al.  
 **Journal:** PloS one (2017)  
 **PMID:** 28273100  **DOI:** 10.1371/journal.pone.0172521
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) can result in several dentate gyrus-regulated disabilities. Almost nothing is known about the chronic molecular changes after TBI, and their potential as treatment targets...
 
 ### Differential protein expression in exosomal samples taken from trauma patients.
@@ -9679,7 +9882,7 @@
 **Authors:** Sun L, Zhao M, Wang Y, Liu A, Lv M et al.  
 **Journal:** Biochemical and biophysical research communications (2017)  
 **PMID:** 27919684  **DOI:** 10.1016/j.bbrc.2016.12.001
-**Entities:** TBI  
+**Entities:** TBI, autophagy  
 **Abstract:** MicroRNA-27a (miR-27a) has been reported to be a brain-specific miRNA and aberrantly expressed in the brain suffered from traumatic brain injury (TBI). The present study is designed to investigate the...
 
 ### MicroRNAs as Novel Biomarkers for the Diagnosis and Prognosis of Mild and Severe Traumatic Brain Injury.
@@ -9710,11 +9913,18 @@
 **Entities:** IL-6, IL-1β, miR-21, TBI  
 **Abstract:** BACKGROUND: MicroRNAs (miRNAs) are small stable RNAs that regulate translational degradation or repression of genes involved in brain trauma-mediated inflammation. More recently, miRNAs have emerged a...
 
+### Urinary miRNAs as Biomarkers for Noninvasive Evaluation of Radiation-Induced Renal Tubular Injury.
+**Authors:** Bhayana S, Song F, Jacob J, Fadda P, Denko NC et al.  
+**Journal:** Radiation research (2017)  
+**PMID:** 28977780  **DOI:** 10.1667/RR14828.1
+**Entities:** —  
+**Abstract:** Radiation nephropathy is one of the common late effects in cancer survivors who received radiotherapy as well as in victims of radiation accidents. The clinical manifestations of radiation nephropathy...
+
 ### Current status of fluid biomarkers in mild traumatic brain injury.
 **Authors:** Kulbe JR, Geddes JW  
 **Journal:** Experimental neurology (2016)  
 **PMID:** 25981889  **DOI:** 10.1016/j.expneurol.2015.05.004
-**Entities:** mTBI, TBI, CTE  
+**Entities:** mTBI, TBI, CTE, anti-dsDNA  
 **Abstract:** Mild traumatic brain injury (mTBI) affects millions of people annually and is difficult to diagnose. Mild injury is insensitive to conventional imaging techniques and diagnoses are often made using su...
 
 ### Epigenetic changes following traumatic brain injury and their implications for outcome, recovery and therapy.
@@ -9791,7 +10001,7 @@
 **Authors:** Andrews AM, Lutton EM, Merkel SF, Razmpour R, Ramirez SH  
 **Journal:** Frontiers in cellular neuroscience (2016)  
 **PMID:** 26973460  **DOI:** 10.3389/fncel.2016.00043
-**Entities:** neuroinflammation, BBB, TBI  
+**Entities:** neuroinflammation, BBB, TBI, microparticles  
 **Abstract:** It is well established that the endothelium responds to mechanical forces induced by changes in shear stress and strain. However, our understanding of vascular remodeling following traumatic brain inj...
 
 ### A Panel of Serum MiRNA Biomarkers for the Diagnosis of Severe to Mild Traumatic Brain Injury in Humans.
@@ -9812,14 +10022,14 @@
 **Authors:** Werner JK, Stevens RD  
 **Journal:** Current opinion in neurology (2015)  
 **PMID:** 26544030  **DOI:** 10.1097/WCO.0000000000000265
-**Entities:** TBI  
+**Entities:** TBI, serotonin  
 **Abstract:** PURPOSE OF REVIEW: There is an urgent need for effective therapies to restore neurologic function and decrease disability following traumatic brain injury (TBI). Here, emerging findings on the mechani...
 
 ### Thymosin β4 as a restorative/regenerative therapy for neurological injury and neurodegenerative diseases.
 **Authors:** Chopp M, Zhang ZG  
 **Journal:** Expert opinion on biological therapy (2015)  
 **PMID:** 25613458  **DOI:** 10.1517/14712598.2015.1005596
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Thymosin β4 (Tβ4) promotes CNS and peripheral nervous system (PNS) plasticity and neurovascular remodeling leading to neurological recovery in a range of neurological diseases. Treatment of neural inj...
 
 ### MiR-21 alleviates secondary blood-brain barrier damage after traumatic brain injury in rats.
@@ -9861,7 +10071,7 @@
 **Authors:** Taylor DD, Gercel-Taylor C  
 **Journal:** Philosophical transactions of the Royal Society of London. Series B, Biological sciences (2014)  
 **PMID:** 25135964  **DOI:** 10.1098/rstb.2013.0503
-**Entities:** TBI  
+**Entities:** TBI, microparticles  
 **Abstract:** We have previously demonstrated the release of membranous structures by cells into their extracellular environment, which are termed exosomes, microvesicles or extracellular vesicles depending on spec...
 
 ### Traumatic brain injury dysregulates microRNAs to modulate cell signaling in rat hippocampus.
@@ -9952,7 +10162,7 @@
 **Authors:** Redell JB, Liu Y, Dash PK  
 **Journal:** Journal of neuroscience research (2009)  
 **PMID:** 19021292  **DOI:** 10.1002/jnr.21945
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** Multiple cellular, molecular, and biochemical changes contribute to outcome after traumatic brain injury (TBI). MicroRNAs (miRNAs) are known to influence many important cellular processes, including p...
 
 ### Microarray based analysis of microRNA expression in rat cerebral cortex after traumatic brain injury.
@@ -9990,7 +10200,7 @@
 **Authors:** Roberts NB, Xie T, Falk H, Bapuraj J, Demski D et al.  
 **Journal:** Annals of emergency medicine (2026)  
 **PMID:** 41071136  **DOI:** 10.1016/j.annemergmed.2025.09.012
-**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI  
+**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI, ubiquitin  
 **Abstract:** STUDY OBJECTIVE: To determine the diagnostic accuracy of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) for detecting clinically significant acute traumatic intr...
 
 ### [Diagnostic significance of ubiquitin C-terminal hydrolase L1 in patients with mine-blast traumatic brain injury].
@@ -10011,7 +10221,7 @@
 **Authors:** Osmić-Husni A, Jadrić R  
 **Journal:** Biochemia medica (2026)  
 **PMID:** 41710251  **DOI:** 10.11613/BM.2026.010707
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, microparticles  
 **Abstract:** INTRODUCTION: Glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) are increasingly used biomarkers in the evaluation of mild traumatic brain injury (mTBI), primarily ...
 
 ### Predicting Traumatic Brain Injury Post-Trauma Using Temporal Attention on Sleep-Wake Data.
@@ -10032,7 +10242,7 @@
 **Authors:** Campagna D, Cucuzza F, Martines GF, Amico L, Pennisi M et al.  
 **Journal:** Internal and emergency medicine (2026)  
 **PMID:** 40465052  **DOI:** 10.1007/s11739-025-04000-7
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** The management of the Emergency Department (ED) of patients with mild traumatic brain injury (mTBI) is currently challenging due to its clinical heterogeneity. The most rapid method to assess brain da...
 
 ### A patent review on traumatic brain injuries (2020-2025).
@@ -10074,7 +10284,7 @@
 **Authors:** Wetmore GC, Becker ER, Baucom MR, Price AD, Shondel RC et al.  
 **Journal:** The Journal of surgical research (2026)  
 **PMID:** 41456471  **DOI:** 10.1016/j.jss.2025.12.003
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Ubiquitin carboxyl-terminal hydrolase L1 (UCHL1) is used as a biomarker of traumatic brain injury (TBI). However, there is limited data on the use in critically injured or polytrauma pat...
 
 ### Apoptosis and Glial Marker Profiles in Hippocampus and Amygdala of Medically Intractable Temporal Lobe Epilepsy.
@@ -10116,14 +10326,14 @@
 **Authors:** Stacey MJ, Barden A, Snape D, Wainwright B, Parsons I et al.  
 **Journal:** Scientific reports (2026)  
 **PMID:** 41667605  **DOI:** 10.1038/s41598-026-38768-1
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Neurobiomarkers measured in peripheral blood can supplement management strategies following traumatic brain injury (TBI). Dual-assay of glial fibrillary acid protein (GFAP) and ubiquitin carboxyl-term...
 
 ### Neuroworsening from a normal Glasgow Coma Scale Motor Score in the emergency department is an early predictor of neurosurgical intervention, hospital outcomes, and longitudinal disability in traumatic brain injury: A TRACK-TBI Study.
 **Authors:** Yue JK, Fu AY, Elguindy MM, van Essen TA, Eagle SR et al.  
 **Journal:** Injury (2026)  
 **PMID:** 41672813  **DOI:** 10.1016/j.injury.2026.113089
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** OBJECTIVE: Neuroworsening portends poor outcomes after traumatic brain injury (TBI) and is protocolized in intensive care unit (ICU) settings. The utility of neuroworsening assessments in non-ICU sett...
 
 ### GFAP Degradation in TBI: Linking Novel Modified Products to Astrocyte Pathology and Patient Outcome
@@ -10158,7 +10368,7 @@
 **Authors:** Espinar-Barranco C, Álvarez-Corral G, Rio-Rico MD, Manjón MIR, Gutiérrez E et al.  
 **Journal:** International journal of molecular sciences (2026)  
 **PMID:** 42278473  **DOI:** 10.3390/ijms27114944
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Blood-based biomarkers such as glial fibrillary acidic protein (GFAP) and ubiquitin carboxy-terminal hydrolase L1 (UCH-L1) are increasingly used to rule out intracranial injury in patients with mild t...
 
 ### Development of a monoclonal antibody-based time-resolved fluorescence immunochromatographic assay strip for rapid and quantitative determination of ubiquitin C-terminal hydrolase L1 in serum.
@@ -10186,14 +10396,14 @@
 **Authors:** Lagares A, Maldonado M, Baciu A, Tosi L, Loynaz C et al.  
 **Journal:** BMJ open (2026)  
 **PMID:** 42315262  **DOI:** 10.1136/bmjopen-2026-120021
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Glial fibrillar acidic protein (GFAP) and ubiquitin carboxy-terminal hydrolase L1 (UCH-L1) have been shown to rule out CT-detectable intracranial lesions in patients with mild traumatic ...
 
 ### Capillary UCH-L1 protein blood measurement is affected by sample hemolysis.
 **Authors:** Bouthors B, Puravet A, Chabanne R, Durif J, Bouvier D et al.  
 **Journal:** Clinical chemistry and laboratory medicine (2026)  
 **PMID:** 42316320  **DOI:** 10.1515/cclm-2026-0471
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVES: Glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) are internationally validated blood biomarkers for the management of mild traumatic brain injury (mTBI...
 
 ### Surface enhanced Raman spectroscopy-based biosensor using nano-sculptured thin film to detect glial fibrillary acidic protein (GFAP) in blast-exposed moderately injured rat serum.
@@ -10207,7 +10417,7 @@
 **Authors:** Maegele M, Breidenbach L, Kaufmann J, Keles Y, Uhl E et al.  
 **Journal:** European journal of trauma and emergency surgery : official publication of the European Trauma Society (2026)  
 **PMID:** 42340459  **DOI:** 10.1007/s00068-026-03244-y
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Mild traumatic brain injuries (mTBI) affect millions of people worldwide every year as one of the most common clinical presentations in the emergency department. Diagnosis is mainly base...
 
 ### Temporal Biomarker Profiles Following Non-Surgical Spinal Cord Concussion.
@@ -10242,7 +10452,7 @@
 **Authors:** Kuan WS, Veerasarn K, Joseph M, Musikatavorn K, Chung K et al.  
 **Journal:** International journal of emergency medicine (2026)  
 **PMID:** 42399783  **DOI:** 10.1186/s12245-026-01292-0
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Timely and accurate diagnosis of mild traumatic brain injury (mTBI) remains challenging in acute care. In the Asia-Pacific (APAC) region, marked heterogeneity in healthcare infrastructure,...
 
 ### Diagnostic Value of Neurofilament Light Chain and Glial Fibrillary Acidic Protein in Differentiating Primary From Serious Secondary Headache.
@@ -10270,7 +10480,7 @@
 **Authors:** Laovanantaphun K, Musikatavorn K, Bunyaratavej K  
 **Journal:** Asian journal of neurosurgery (2026)  
 **PMID:** 42535238  **DOI:** 10.1055/s-0046-1815951
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVES: Mild traumatic brain injury (mTBI) is among the most prevalent neurological conditions worldwide. Its diagnosis predominantly depends on computed tomography (CT) imaging, despite the major...
 
 ### Diagnostic accuracy of blood biomarkers for excluding head CT abnormalities after mild traumatic brain injury in adults: a systematic review and meta-analysis.
@@ -10319,7 +10529,7 @@
 **Authors:** Ferreira F, Lopes A, Freitas C, Domingues C, Silva H et al.  
 **Journal:** Acta medica portuguesa (2026)  
 **PMID:** 42475131  **DOI:** 10.20344/amp.24437
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Mild traumatic brain injury accounts for approximately 80% of cranial trauma worldwide. Despite its apparent benign nature, it is associated with high costs and sequelae. The evaluation of victims sho...
 
 ### Serum biomarker trajectory clusters predict functional outcome and quality of life for traumatic brain injury.
@@ -10343,11 +10553,39 @@
 **Entities:** GFAP, UCH-L1, S100B, NfL, TBI  
 **Abstract:** Traumatic brain injury (TBI) affects an estimated 69 million people each year and remains difficult to diagnose rapidly because conventional assessment relies heavily on neurological examination and c...
 
+### Whole-blood point-of-care glial fibrillary acidic protein and ubiquitin C-terminal hydrolase L1 biomarkers after traumatic brain injury in the US: a prospective diagnostic prediction of intracranial injury on head CT.
+**Authors:** Puccio AM, McCrea MA, Okonkwo DO, Pradhan-Bhatt S, Curley K et al.  
+**Journal:** Lancet regional health. Americas (2026)  
+**PMID:** 42746312  **DOI:** 10.1016/j.lana.2026.101539
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
+**Abstract:** BACKGROUND: Biomarkers like glial fibrillary acidic protein (GFAP) and ubiquitin carboxy-terminal hydrolase L1 (UCH-L1) are being globally recommended as a valuable component in the evaluation of acut...
+
+### Research Progress of Traumatic Brain Injury and Its Related Markers.
+**Authors:** Zhou Y, Lu X, Bu Z, Wang K, Yang P et al.  
+**Journal:** Clinical laboratory (2026)  
+**PMID:** 42733982  **DOI:** 10.7754/Clin.Lab.2025.250960
+**Entities:** GFAP, UCH-L1, NfL, tau, TBI  
+**Abstract:** BACKGROUND: Traumatic brain injury (TBI) represents a leading global cause of mortality and disability, imposing substantial economic burdens on societies worldwide. Recent advances in molecular biolo...
+
+### Clinical Utility of Structural Blood-Based Biomarkers in Pediatric Traumatic Brain Injury: A Focused Review of Glial Fibrillary Acidic Protein, Ubiquitin C-Terminal Hydrolase L1, and S100 Calcium-Binding Protein B.
+**Authors:** Fu AY, Elguindy MM, Tang-Tan A, Caldwell DJ, Letchuman V et al.  
+**Journal:** Pediatric neurology (2026)  
+**PMID:** 42822098  **DOI:** 10.1016/j.pediatrneurol.2026.09.002
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
+**Abstract:** BACKGROUND: Blood-based biomarkers are becoming increasingly relevant for the diagnosis of acute traumatic brain injury (TBI) in adults, but they remain underutilized in children. There exists the nee...
+
+### Post-traumatic cognitive decline and neurodegenerative disease: a narrative review and proposed framework for etiologic assessment.
+**Authors:** Park JJ, Chung SY, Kim SM, Yoo HD  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 42903416  **DOI:** 10.3389/fneur.2026.1844523
+**Entities:** GFAP, NfL, tau, neuroinflammation, TBI  
+**Abstract:** BACKGROUND: When a patient with a history of traumatic brain injury (TBI) develops progressive cognitive decline months to years after injury, clinicians must consider injury sequelae, an independent ...
+
 ### Update on traumatic brain injury in the ICU.
 **Authors:** Slot RER, Helbok R, van der Jagt M  
 **Journal:** Current opinion in anaesthesiology (2025)  
 **PMID:** 39936885  **DOI:** 10.1097/ACO.0000000000001468
-**Entities:** GFAP, NfL, TBI  
+**Entities:** GFAP, NfL, TBI, ubiquitin  
 **Abstract:** PURPOSE OF REVIEW: This review aims to summarize recent developments for the management of severe traumatic brain injury (TBI) in the ICU. Recent advancements in TBI ICU management emphasize a progres...
 
 ### High-dimensional proteomic analysis for pathophysiological classification of traumatic brain injury.
@@ -10396,7 +10634,7 @@
 **Authors:** Harris M, Yue JK, Jain S, Sun X, Puccio AM et al.  
 **Journal:** Academic emergency medicine : official journal of the Society for Academic Emergency Medicine (2025)  
 **PMID:** 39967286  **DOI:** 10.1111/acem.15109
-**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI  
+**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI, ubiquitin  
 **Abstract:** BACKGROUND: Acute intoxication is common in patients evaluated for traumatic brain injury (TBI). However, the effect of elevated blood alcohol levels (BALs) on the diagnostic accuracy of FDA-cleared b...
 
 ### Brain injury biomarkers and applications in neurological diseases.
@@ -10431,7 +10669,7 @@
 **Authors:** Jalali R, Bałuch M, Malinowska J, Zwiernik J, Kern A et al.  
 **Journal:** Medical science monitor : international medical journal of experimental and clinical research (2025)  
 **PMID:** 40498681  **DOI:** 10.12659/MSM.948353
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND Traumatic brain injury (TBI) is a major cause of mortality and disability in Western countries. The diagnosis of TBI mainly involves computed tomography (CT), and Glasgow Coma Scale assessm...
 
 ### Prediction of functional outcome after traumatic brain injury: a narrative review.
@@ -10459,7 +10697,7 @@
 **Authors:** Curran JM, Onions K, Watts J, Rana A, Hughes E et al.  
 **Journal:** Annals of clinical biochemistry (2025)  
 **PMID:** 40022482  **DOI:** 10.1177/00045632251326483
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, ubiquitin  
 **Abstract:** 
 
 ### Exploiting blood-based biomarkers to align preclinical models with human traumatic brain injury.
@@ -10515,7 +10753,7 @@
 **Authors:** Lapić I, Rogić D, Bingula M, Miklić L, Gornik I  
 **Journal:** Diagnostics (Basel, Switzerland) (2025)  
 **PMID:** 40361911  **DOI:** 10.3390/diagnostics15091093
-**Entities:** GFAP, mTBI, TBI  
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
 **Abstract:** 
 
 ### Blood biomarkers for brain injury in chronic subdural hematomas: postoperative dynamics and relation to long-term outcome.
@@ -10564,7 +10802,7 @@
 **Authors:** Cheong S, Gupta R, Kadaba Sridhar S, Hall AJ, Frankel M et al.  
 **Journal:** Critical care explorations (2025)  
 **PMID:** 40911759  **DOI:** 10.1097/CCE.0000000000001306
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** OBJECTIVE: This post hoc study of the Progesterone for Traumatic Brain Injury, Experimental Clinical Treatment (ProTECT) III trial investigates whether improving traumatic brain injury (TBI) classific...
 
 ### Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery.
@@ -10641,7 +10879,7 @@
 **Authors:** Bilgin Y, Sari FM, Gunay M, Hayme S, Kantar Y et al.  
 **Journal:** BMC emergency medicine (2025)  
 **PMID:** 41257604  **DOI:** 10.1186/s12873-025-01398-3
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Early and accurate identification of intracranial hemorrhage (ICH) following traumatic brain injury (TBI) is crucial, yet conventional imaging techniques like CT have limitations including...
 
 ### Blood Biomarkers as Optimization Tools for Computed Tomography in Mild Traumatic Brain Injury Management in Emergency Departments: A Systematic Review.
@@ -10711,7 +10949,7 @@
 **Authors:** Goldsworthy, S.; Fertan, E.; Dyal, P.; Domoney, S.; Livesey, F.; Klenerman, D.; Patani, R.; Hung, C.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.05.27.656416  **DOI:** 10.1101/2025.05.27.656416
-**Entities:** —  
+**Entities:** lysosome  
 **Abstract:** Astrocytes are essential for brain homeostasis and are involved in amyloid-{beta} (A{beta}) clearance, but whether they can produce and release A{beta} aggregates remains unclear. Using human iPSC-der...
 
 ### Molecular and cellular signatures differentiate Parkinson's disease from Parkinson's disease with dementia
@@ -10798,6 +11036,13 @@
 **Entities:** ROS, GFAP, S100B, IL-6, neuroinflammation  
 **Abstract:** Background Traumatic brain injury (TBI) is a leading cause of neurological morbidity and mortality worldwide. Secondary injury mechanisms such as neuroinflammation and oxidative stress play a pivotal ...
 
+### The Australian Traumatic Brain Injury Initiative: Systematic Review of Predictive Value of Biological Markers for People With Moderate-Severe Traumatic Brain Injury.
+**Authors:** Bagg MK, Hellewell SC, Keeves J, Antonic-Baker A, McKimmie A et al.  
+**Journal:** Journal of neurotrauma (2025)  
+**PMID:** 38115587  **DOI:** 10.1089/neu.2023.0464
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
+**Abstract:** The Australian Traumatic Brain Injury Initiative (AUS-TBI) aims to co-design a data resource to predict outcomes for people with moderate-severe traumatic brain injury (TBI) across Australia. Fundamen...
+
 ### Prediction of clinical progression in nervous system diseases: plasma glial fibrillary acidic protein (GFAP).
 **Authors:** Zheng X, Yang J, Hou Y, Shi X, Liu K  
 **Journal:** European journal of medical research (2024)  
@@ -10823,7 +11068,7 @@
 **Authors:** Lorton F, Lagares A, de la Cruz J, Méjan O, Pavlov V et al.  
 **Journal:** BMJ open (2024)  
 **PMID:** 38754888  **DOI:** 10.1136/bmjopen-2023-083531
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: In light of the burden of traumatic brain injury (TBI) in children and the excessive number of unnecessary CT scans still being performed, new strategies are needed to limit their use wh...
 
 ### Plasma biomarkers in chronic single moderate-severe traumatic brain injury.
@@ -10844,14 +11089,14 @@
 **Authors:** Lapić I, Rogić D, Lončar Vrančić A, Gornik I  
 **Journal:** Laboratory medicine (2024)  
 **PMID:** 38363974  **DOI:** 10.1093/labmed/lmad116
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Diagnostic accuracy of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) in identification of intracranial abnormalities detected by computed tomography...
 
 ### Screening Performance of S100 Calcium-Binding Protein B, Glial Fibrillary Acidic Protein, and Ubiquitin C-Terminal Hydrolase L1 for Intracranial Injury Within Six Hours of Injury and Beyond.
 **Authors:** Trivedi D, Forssten MP, Cao Y, Ismail AM, Czeiter E et al.  
 **Journal:** Journal of neurotrauma (2024)  
 **PMID:** 38115670  **DOI:** 10.1089/neu.2023.0322
-**Entities:** GFAP, UCH-L1, S100B, TBI  
+**Entities:** GFAP, UCH-L1, S100B, TBI, ubiquitin  
 **Abstract:** The Scandinavian NeuroTrauma Committee (SNC) guidelines recommend S100 calcium-binding protein B (S100B) as a screening tool for early detection of Traumatic brain injury (TBI) in patients presenting ...
 
 ### Innovative Insights into Traumatic Brain Injuries: Biomarkers and New Pharmacological Targets.
@@ -10893,7 +11138,7 @@
 **Authors:** Kobeissy F, Arja RD, Munoz JC, Shear DA, Gilsdorf J et al.  
 **Journal:** Expert review of molecular diagnostics (2024)  
 **PMID:** 38275158  **DOI:** 10.1080/14737159.2024.2306876
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Major organ-based in vitro diagnostic (IVD) tests like ALT/AST for the liver and cardiac troponins for the heart are established, but an approved IVD blood test for the brain has been mi...
 
 ### Clinical descriptors of disease trajectories in patients with traumatic brain injury in the intensive care unit (CENTER-TBI): a multicentre observational cohort study.
@@ -10935,14 +11180,14 @@
 **Authors:** Barton DJ, Coppler PJ, Talia NN, Charalambides A, Stancil B et al.  
 **Journal:** Prehospital emergency care (2024)  
 **PMID:** 36857200  **DOI:** 10.1080/10903127.2023.2185333
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Early recognition of traumatic brain injury (TBI) is important to facilitate time-sensitive care. Electroencephalography (EEG) can identify TBI, but feasibility of EEG has not been evaluate...
 
 ### Diagnostic Performance of GFAP, UCH-L1, and MAP-2 Within 30 and 60 Minutes of Traumatic Brain Injury.
 **Authors:** Papa L, McKinley WI, Valadka AB, Newman ZC, Nordgren RK et al.  
 **Journal:** JAMA network open (2024)  
 **PMID:** 39230905  **DOI:** 10.1001/jamanetworkopen.2024.31115
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** IMPORTANCE: Data on the performance of traumatic brain injury (TBI) biomarkers within minutes of injury are lacking. OBJECTIVES: To examine the performance of glial fibrillary acidic protein (GFAP), u...
 
 ### Prognostic and Diagnostic Utility of Serum Biomarkers in Pediatric Traumatic Brain Injury.
@@ -11033,7 +11278,7 @@
 **Authors:** Legramante JM, Minieri M, Belli M, Giovannelli A, Agnoli A et al.  
 **Journal:** International journal of emergency medicine (2024)  
 **PMID:** 39448905  **DOI:** 10.1186/s12245-024-00708-z
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Mild traumatic brain injury (mTBI) represents a major public health concern and affects millions of people worldwide every year. Diagnosis mainly relies on clinical criteria and computed...
 
 ### A Narrative Review of Existing and Developing Biomarkers in Acute Traumatic Brain Injury for Potential Military Deployed Use.
@@ -11096,7 +11341,7 @@
 **Authors:** Zhu G, Ozkara BB, Chen H, Zhou B, Jiang B et al.  
 **Journal:** The neuroradiology journal (2024)  
 **PMID:** 37921691  **DOI:** 10.1177/19714009231212364
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** PURPOSE: We aimed to use machine learning (ML) algorithms with clinical, lab, and imaging data as input to predict various outcomes in traumatic brain injury (TBI) patients. METHODS: In this retrospec...
 
 ### A systematic review and meta-analysis of major blood protein biomarkers that predict unfavorable outcomes in severe traumatic brain injury.
@@ -11124,7 +11369,7 @@
 **Authors:** Mathew D, Purohit P, Gadwal A, Anil A, Sharma RK et al.  
 **Journal:** International journal of legal medicine (2024)  
 **PMID:** 38977505  **DOI:** 10.1007/s00414-024-03287-z
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** OBJECTIVES: This study aimed to explore the potential of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase-L1 (UCH-L1) as biomarkers for diagnosis and prognosis in mild and sev...
 
 ### Blood Markers in Relation to a History of Traumatic Brain Injury Across Stages of Cognitive Impairment in a Diverse Cohort.
@@ -11159,7 +11404,7 @@
 **Authors:** Menacho Román M, Penedo Alonso JR, Morales Rodríguez A, Pecharromán de Las Heras I, Vicente Bartulos A et al.  
 **Journal:** International journal of technology assessment in health care (2024)  
 **PMID:** 39653609  **DOI:** 10.1017/S026646232400477X
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: The assessment of technology in hospital settings is a crucial step towards ensuring the delivery of efficient, effective, and safe healthcare. OBJECTIVE: This study conducts a Hospital-Ba...
 
 ### Identification of novel blood-based extracellular vesicles biomarker candidates with potential specificity for traumatic brain injury in polytrauma patients.
@@ -11194,14 +11439,14 @@
 **Authors:** Glushakov AV, Vittor AY, Lewis L, House S, Bartlett ML, Glushakova OY, Urbine D, Smith DR, Hayes RL.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.05.02.24306477  **DOI:** 10.1101/2024.05.02.24306477
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Employing assays approved by the U.S. Food and Drug Administration (FDA) to assist in detection of brain injury in mild traumatic brain injury (TBI) patients, this study demonstrated that the astrogli...
 
 ### Retrospective Analysis of Blood Biomarkers of Neurological Injury in Human Cases of Viral Infection and Bacterial Sepsis
 **Authors:** Bartlett ML, Goux H, Johnson L, Schully KL, Gregory M, Brandsma J, Chenoweth JG, Clark DV, Rivera LF, Lezcano-Coba C, Vittor AY, Hayes R, Galué J, Carrera J, Smith DR.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.01.05.24300906  **DOI:** 10.1101/2024.01.05.24300906
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** <h4>Background</h4> Blood biomarkers of neurological injury could provide a rapid diagnosis of central nervous system (CNS) injury caused by infections. An FDA-approved assay for mild traumatic brain ...
 
 ### Neurodegenerative fluid biomarkers are enriched in human cervical lymph nodes
@@ -11264,7 +11509,7 @@
 **Authors:** Singh AK, Asif S, Pandey DK, Chaudhary A, Kapoor V et al.  
 **Journal:** Cureus (2024)  
 **PMID:** 39050316  **DOI:** 10.7759/cureus.63020
-**Entities:** GFAP, tau, TBI, Alzheimer  
+**Entities:** GFAP, tau, TBI, Alzheimer, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) stands as a significant contributor to traumatic death and disability worldwide. In recent years, researchers have identified biomarkers to gauge useful outcomes in TBI pa...
 
 ### Quantification of neurofilament light and glial fibrillary acidic protein in finger-prick blood.
@@ -11295,6 +11540,13 @@
 **Entities:** GFAP, TBI  
 **Abstract:** Isolated traumatic subarachnoid hemorrhage (tSAH) after traumatic brain injury (TBI) on head computed tomography (CT) scan is often regarded as a "mild" injury, with reduced need for additional workup...
 
+### TXA does not affect levels of TBI-related biomarkers in blunt TBI with ICH: A secondary analysis of the prehospital TXA for TBI trial.
+**Authors:** Hoefer LE, Benjamin AJ, Polcari AM, Schreiber MA, Zakrison TL et al.  
+**Journal:** The journal of trauma and acute care surgery (2024)  
+**PMID:** 37807179  **DOI:** 10.1097/TA.0000000000004130
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
+**Abstract:** BACKGROUND: Brain specific biomarkers such as glial fibrillary acidic protein (GFAP), ubiquitin C-terminal hydrolase L1 (UCH-L1), and microtubule-associated protein-2 (MAP-2) have been identified as t...
+
 ### Serum Tau, Neurofilament Light Chain, Glial Fibrillary Acidic Protein, and Ubiquitin Carboxyl-Terminal Hydrolase L1 Are Associated with the Chronic Deterioration of Neurobehavioral Symptoms after Traumatic Brain Injury.
 **Authors:** Lange RT, Lippa S, Brickell TA, Gill J, French LM  
 **Journal:** Journal of neurotrauma (2023)  
@@ -11313,7 +11565,7 @@
 **Authors:** Lagares A, Payen JF, Biberthaler P, Poca MA, Méjan O et al.  
 **Journal:** BMJ open (2023)  
 **PMID:** 37460257  **DOI:** 10.1136/bmjopen-2022-071467
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Two blood brain-derived biomarkers, glial fibrillar acidic protein (GFAP) and ubiquitin carboxy-terminal hydrolase L1 (UCH-L1), can rule out intracranial lesions in patients with mild tr...
 
 ### Nanoporous Carbon Immunosensor for Highly Accurate and Sensitive Clinical Detection of Glial Fibrillary Acidic Protein in Traumatic Brain Injury, Stroke, and Spinal Cord Injury.
@@ -11355,14 +11607,14 @@
 **Authors:** Papa L, Brophy GM, Alvarez W, Hirschl R, Cress M et al.  
 **Journal:** Scientific reports (2023)  
 **PMID:** 37481589  **DOI:** 10.1038/s41598-023-38804-4
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Glial Fibrillary Acidic Protein (GFAP) and Ubiquitin C-terminal hydrolase (UCH-L1) have been FDA-approved for clinical use in mild and moderate traumatic brain injury (TBI). Understanding sex differen...
 
 ### Plasma ubiquitin C-terminal hydrolase-L1 (UCH-L1) level as a blood biomarker of neurological damage after allogeneic hematopoietic cell transplantation.
 **Authors:** Okada Y, Nakasone H, Yoshimura K, Tamaki M, Kusuda M et al.  
 **Journal:** International journal of hematology (2023)  
 **PMID:** 37480445  **DOI:** 10.1007/s12185-023-03642-7
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Several biofluid-based biomarkers for traumatic brain injury show promise for use in diagnosis and outcome prediction. In contrast, few studies have investigated biomarkers for non-traumatic brain inj...
 
 ### Biomedical research brings mTBI biomarkers a step closer to the bedside - implementation in clinical practice.
@@ -11502,21 +11754,21 @@
 **Authors:** Abdelhak A, Foschi M, Abu-Rumeileh S, Yue JK, D'Anna L et al.  
 **Journal:** Nature reviews. Neurology (2022)  
 **PMID:** 35115728  **DOI:** 10.1038/s41582-021-00616-3
-**Entities:** GFAP, mTBI, TBI  
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
 **Abstract:** Blood-derived biomarkers for brain and spinal cord diseases are urgently needed. The introduction of highly sensitive immunoassays led to a rapid increase in the number of potential blood-derived biom...
 
 ### Prognostic value of day-of-injury plasma GFAP and UCH-L1 concentrations for predicting functional recovery after traumatic brain injury in patients from the US TRACK-TBI cohort: an observational cohort study.
 **Authors:** Korley FK, Jain S, Sun X, Puccio AM, Yue JK et al.  
 **Journal:** The Lancet. Neurology (2022)  
 **PMID:** 35963263  **DOI:** 10.1016/S1474-4422(22)00256-3
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** BACKGROUND: The prognostic value of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) as day-of-injury predictors of functional outcome after traumatic brain injury...
 
 ### Advances in Traumatic Brain Injury Biomarkers.
 **Authors:** Nishimura K, Cordeiro JG, Ahmed AI, Yokobori S, Gajavelli S  
 **Journal:** Cureus (2022)  
 **PMID:** 35392277  **DOI:** 10.7759/cureus.23804
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) is increasingly a major cause of disability across the globe. The current methods of diagnosis are inadequate at classifying patients and prognosis. TBI is a diagnostic an...
 
 ### Highlights mild traumatic brain injury 2021.
@@ -11551,7 +11803,7 @@
 **Authors:** Zhang M, Chen MY, Wang SL, Ding XM, Yang R et al.  
 **Journal:** European review for medical and pharmacological sciences (2022)  
 **PMID:** 35647847  **DOI:** 10.26355/eurrev_202205_28861
-**Entities:** UCH-L1, TBI, Alzheimer  
+**Entities:** UCH-L1, TBI, Alzheimer, ubiquitin  
 **Abstract:** OBJECTIVE: In recent years, many researchers have taken serum ubiquitin c-terminal hydrolase (Uch-L1) as an indicator of post-traumatic brain injury and associated it with cognitive impairment. Alzhei...
 
 ### S100B, GFAP, UCH-L1 and NSE as predictors of abnormalities on CT imaging following mild traumatic brain injury: a systematic review and meta-analysis of diagnostic test accuracy.
@@ -11586,7 +11838,7 @@
 **Authors:** Tokic D, Mikacic M, Kumric M, Ticinovic Kurir T, Rancic I et al.  
 **Journal:** Microorganisms (2022)  
 **PMID:** 36363686  **DOI:** 10.3390/microorganisms10112095
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Accumulating data suggest that various neurologic manifestations are reported in critically-ill COVID-19 patients. Although low testosterone levels were associated with poor outcomes, the relationship...
 
 ### Plasmon-enhanced near-infrared fluorescence detection of traumatic brain injury biomarker glial fibrillary acidic protein in blood plasma.
@@ -11656,7 +11908,7 @@
 **Authors:** Lee J, Kane BJ, Khanwalker M, Sode K  
 **Journal:** Biosensors & bioelectronics (2022)  
 **PMID:** 35390718  **DOI:** 10.1016/j.bios.2022.114232
-**Entities:** UCH-L1, mTBI, TBI  
+**Entities:** UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Year over year, the incidence of traumatic brain injury (TBI) in the population is dramatically increasing; thus, timely diagnosis is crucial for improving patient outcomes in the clinic. Ubiquitin C-...
 
 ### Heterogeneity in Blood Biomarker Trajectories After Mild TBI Revealed by Unsupervised Learning.
@@ -11705,7 +11957,7 @@
 **Authors:** Supraja P, Tripathy S, Krishna Vanjari SR, Singh SG  
 **Journal:** Biosensors & bioelectronics (2022)  
 **PMID:** 35973277  **DOI:** 10.1016/j.bios.2022.114631
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Traumatic Brain Injury (TBI), a major cause of mortality and neurological disability affecting people of all ages worldwide, remains a diagnostic and therapeutic challenge to date. Rapid, ultra-sensit...
 
 ### Neurochemical Monitoring of Traumatic Brain Injury by the Combined Analysis of Plasma Beta-Synuclein, NfL, and GFAP in Polytraumatized Patients.
@@ -11719,7 +11971,7 @@
 **Authors:** Papa L, Ladde JG, O'Brien JF, Thundiyil JG, Tesar J et al.  
 **Journal:** JAMA network open (2022)  
 **PMID:** 35285924  **DOI:** 10.1001/jamanetworkopen.2022.1302
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** IMPORTANCE: In 2018, the combination of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase (UCH-L1) levels became the first US Food and Drug Administration-approved blood test t...
 
 ### An Activity-Based Nanosensor for Minimally-Invasive Measurement of Protease Activity in Traumatic Brain Injury
@@ -11768,7 +12020,7 @@
 **Authors:** Svingos AM, Robicsek SA, Hayes RL, Wang KK, Robertson CS et al.  
 **Journal:** Neurocritical care (2022)  
 **PMID:** 35229233  **DOI:** 10.1007/s12028-022-01461-y
-**Entities:** UCH-L1, TBI, GOS-E  
+**Entities:** UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** BACKGROUND: Severe traumatic brain injury (TBI) is a major contributor to disability and mortality in the industrialized world. Outcomes of severe TBI are profoundly heterogeneous, complicating outcom...
 
 ### Chronic traumatic encephalopathy: Diagnostic updates and advances.
@@ -11820,6 +12072,13 @@
 **Entities:** GFAP, UCH-L1, S100B, NfL, Aβ42  
 **Abstract:** PURPOSE: The aim of this planned study is to evaluate the ability of a cranial microwave scanner in conjunction with nine brain biomarkers (Aβ40, Aβ42, GFAP, H-FABP, S100B, NF-L, NSE, UCH-L1 and IL-10...
 
+### Incremental prognostic value of acute serum biomarkers for functional outcome after traumatic brain injury (CENTER-TBI): an observational cohort study.
+**Authors:** Helmrich IRAR, Czeiter E, Amrein K, Büki A, Lingsma HF et al.  
+**Journal:** The Lancet. Neurology (2022)  
+**PMID:** 35963262  **DOI:** 10.1016/S1474-4422(22)00218-6
+**Entities:** GFAP, UCH-L1, tau, TBI, NSE  
+**Abstract:** BACKGROUND: Several studies have reported an association between serum biomarker values and functional outcome following traumatic brain injury. We aimed to examine the incremental (added) prognostic ...
+
 ### Systematic review and cumulative meta-analysis of the diagnostic accuracy of glial fibrillary acidic protein vs. S100 calcium binding protein B as blood biomarkers in observational studies of patients with mild or moderate acute traumatic brain injury.
 **Authors:** Mastandrea P, Mengozzi S, Bernardini S  
 **Journal:** Diagnosis (Berlin, Germany) (2021)  
@@ -11831,7 +12090,7 @@
 **Authors:** Wang KKW, Kobeissy FH, Shakkour Z, Tyndall JA  
 **Journal:** Acute medicine & surgery (2021)  
 **PMID:** 33510896  **DOI:** 10.1002/ams2.622
-**Entities:** GFAP, mTBI, TBI  
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) is a major cause of mortality and morbidity affecting all ages. It remains to be a diagnostic and therapeutic challenge, in which, to date, there is no Food and Drug Admin...
 
 ### Blood biomarkers of mild traumatic brain injury: State of art.
@@ -11859,7 +12118,7 @@
 **Authors:** Bazarian JJ, Welch RD, Caudle K, Jeffrey CA, Chen JY et al.  
 **Journal:** Academic emergency medicine : official journal of the Society for Academic Emergency Medicine (2021)  
 **PMID:** 34358399  **DOI:** 10.1111/acem.14366
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: The objective was to determine the accuracy of a new, rapid blood test combining measurements of both glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UC...
 
 ### Blood Biomarkers for Detection of Brain Injury in COVID-19 Patients.
@@ -11894,7 +12153,7 @@
 **Authors:** Stukas S, Gill J, Cooper J, Belanger L, Ritchie L et al.  
 **Journal:** Journal of neurotrauma (2021)  
 **PMID:** 33504255  **DOI:** 10.1089/neu.2020.7352
-**Entities:** UCH-L1, TBI, Simoa, Quanterix  
+**Entities:** UCH-L1, TBI, Simoa, Quanterix, ubiquitin  
 **Abstract:** A major obstacle for translational research in acute spinal cord injury (SCI) is the lack of biomarkers that can objectively stratify injury severity and predict outcome. Ubiquitin C-terminal hydrolas...
 
 ### Development of a novel, sensitive translational immunoassay to detect plasma glial fibrillary acidic protein (GFAP) after murine traumatic brain injury.
@@ -11908,7 +12167,7 @@
 **Authors:** Bramblett GT, Harris JN, Scott LL, Holt AW  
 **Journal:** Journal of neurotrauma (2021)  
 **PMID:** 33096971  **DOI:** 10.1089/neu.2020.7039
-**Entities:** GFAP, UCH-L1, NfL, TBI  
+**Entities:** GFAP, UCH-L1, NfL, TBI, ubiquitin  
 **Abstract:** A diagnosis of traumatic brain injury (TBI) is typically based on patient medical history, a clinical examination, and imaging tests. Elevated plasma levels of glial fibrillary acidic protein (GFAP), ...
 
 ### Assessing Protein Biomarkers to Detect Lethal Acute Traumatic Brain Injuries in Cerebrospinal Fluid.
@@ -12013,7 +12272,7 @@
 **Authors:** Osier ND, Bramlett HM, Shear DA, Mondello S, Carlson SW et al.  
 **Journal:** Journal of neurotrauma (2021)  
 **PMID:** 33843262  **DOI:** 10.1089/neu.2021.0089
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Loss of plasmalemmal integrity may mediate cell death after traumatic brain injury (TBI). Prior studies in controlled cortical impact (CCI) indicated that the membrane resealing agent Kollidon VA64 im...
 
 ### S100 Calcium-Binding Protein B and Glial Fibrillary Acidic Protein in Patients with Mild Traumatic Brain Injury.
@@ -12027,7 +12286,7 @@
 **Authors:** Reece JT, Milone M, Wang P, Herman D, Petrov D et al.  
 **Journal:** The journal of applied laboratory medicine (2020)  
 **PMID:** 32445345  **DOI:** 10.1093/jalm.2019.031187
-**Entities:** GFAP, mTBI, TBI  
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Traumatic brain injury (TBI) is a significant cause of morbidity, mortality, and disability in the US, with >2.8 million patients presenting to the emergency department (ED) annually. Howe...
 
 ### Acute Effects of Sport-Related Concussion on Serum Glial Fibrillary Acidic Protein, Ubiquitin C-Terminal Hydrolase L1, Total Tau, and Neurofilament Light Measured by a Multiplex Assay.
@@ -12062,7 +12321,7 @@
 **Authors:** Ward MD, Weber A, Merrill VD, Welch RD, Bazarian JJ et al.  
 **Journal:** The journal of applied laboratory medicine (2020)  
 **PMID:** 32445344  **DOI:** 10.1093/jalm.2019.031393
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Serum glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal esterase L1 (UCH-L1) have recently received US Food and Drug Administration approval for prediction of abnormal...
 
 ### Current Trends in Biomarkers for Traumatic Brain Injury.
@@ -12090,14 +12349,14 @@
 **Authors:** Dolmans RGF, Hulsbergen AFC, Gormley WB, Broekman MLD  
 **Journal:** World neurosurgery (2020)  
 **PMID:** 31655234  **DOI:** 10.1016/j.wneu.2019.10.086
-**Entities:** GFAP, tau, TBI  
+**Entities:** GFAP, tau, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Outcome prediction in severe traumatic brain injury (sTBI) has been studied using clinical and radiographic measurements and by using biomarkers such as glial fibrillary acidic protein, ubi...
 
 ### Biomarkers May Predict Unfavorable Neurological Outcome after Mild Traumatic Brain Injury.
 **Authors:** Lewis LM, Papa L, Bazarian JJ, Weber A, Howard R et al.  
 **Journal:** Journal of neurotrauma (2020)  
 **PMID:** 32821007  **DOI:** 10.1089/neu.2020.7071
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** The objective of this study was to determine if initial or repeat measurements of serum concentrations of glial fibrillary acidic protein (GFAP) or ubiquitin C-terminal hydrolase L1 (UCH-L1) are predi...
 
 ### Plasma osteopontin may predict neuroinflammation and the severity of pediatric traumatic brain injury.
@@ -12118,7 +12377,7 @@
 **Authors:** Tschiffely AE, Statz JK, Edwards KA, Goforth C, Ahlers ST et al.  
 **Journal:** Journal of neurotrauma (2020)  
 **PMID:** 31642374  **DOI:** 10.1089/neu.2019.6512
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Mild traumatic brain injury (mTBI) is a risk for military personnel due to blast overpressures, which may result from a variety of sources, including artillery and improvised explosive devices. Much r...
 
 ### Immunohistochemical analysis for acetylcholinesterase and choline acetyltransferase in mouse cerebral cortex after traumatic brain injury.
@@ -12146,7 +12405,7 @@
 **Authors:** Eonta SE, Kamimori GH, Wang KKW, Carr W, LaValle CR et al.  
 **Journal:** Military medicine (2020)  
 **PMID:** 31429467  **DOI:** 10.1093/milmed/usz185
-**Entities:** GFAP, mTBI, TBI  
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
 **Abstract:** We report a case study on a single military member who received moderate blast overpressure (OP) exposure during routine breacher training. We extend previous research on blast exposure during trainin...
 
 ### Blood biomarkers on admission in acute traumatic brain injury: Relations to severity, CT findings and care path in the CENTER-TBI study.
@@ -12174,7 +12433,7 @@
 **Authors:** Mahan MY, Thorpe M, Ahmadi A, Abdallah T, Casey H et al.  
 **Journal:** World neurosurgery (2019)  
 **PMID:** 31051301  **DOI:** 10.1016/j.wneu.2019.04.170
-**Entities:** GFAP, UCH-L1, S100B, TBI  
+**Entities:** GFAP, UCH-L1, S100B, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Traumatic brain injuries (TBIs) are largely underdiagnosed and may have persistent refractory consequences. Current assessments for acute TBI are limited to physical examination and imaging...
 
 ### Cost-Effectiveness of Biomarker Screening for Traumatic Brain Injury.
@@ -12195,21 +12454,21 @@
 **Authors:** Rezaii PG, Grant GA, Zeineh MM, Richardson KJ, Coburn ML et al.  
 **Journal:** Journal of neurotrauma (2019)  
 **PMID:** 30968744  **DOI:** 10.1089/neu.2018.6053
-**Entities:** GFAP, UCH-L1, S100B, TBI  
+**Entities:** GFAP, UCH-L1, S100B, TBI, ubiquitin  
 **Abstract:** Blood biomarker tests were recently approved for clinical diagnosis of traumatic brain injury (TBI), yet there are still fundamental questions that need attention. One such question is the stability o...
 
 ### UCH-L1 is a Poor Serum Biomarker of Murine Traumatic Brain Injury After Polytrauma.
 **Authors:** Morris MC, Bercz A, Niziolek GM, Kassam F, Veile R et al.  
 **Journal:** The Journal of surgical research (2019)  
 **PMID:** 31279265  **DOI:** 10.1016/j.jss.2019.06.023
-**Entities:** UCH-L1, mTBI, TBI, NSE  
+**Entities:** UCH-L1, mTBI, TBI, NSE, ubiquitin  
 **Abstract:** BACKGROUND: Several serum biomarkers have been studied to diagnose incidence and severity of traumatic brain injury (TBI), but a reliable biomarker in TBI has yet to be identified. Ubiquitin carboxy-t...
 
 ### The anatomy of concussion and chronic traumatic encephalopathy: A comprehensive review.
 **Authors:** Singla A, Leineweber B, Monteith S, Oskouian RJ, Tubbs RS  
 **Journal:** Clinical anatomy (New York, N.Y.) (2019)  
 **PMID:** 30421819  **DOI:** 10.1002/ca.23313
-**Entities:** NfL, mTBI, TBI, CTE  
+**Entities:** NfL, mTBI, TBI, CTE, ubiquitin  
 **Abstract:** Concussion is defined as a complex pathophysiological process that affects the brain as a result of traumatic biomechanical forces. Repeated unrecovered concussions can result in chronic brain injury ...
 
 ### Early Levels of Glial Fibrillary Acidic Protein and Neurofilament Light Protein in Predicting the Outcome of Mild Traumatic Brain Injury.
@@ -12230,7 +12489,7 @@
 **Authors:** Gorgoraptis N, Li LM, Whittington A, Zimmerman KA, Maclean LM et al.  
 **Journal:** Science translational medicine (2019)  
 **PMID:** 31484787  **DOI:** 10.1126/scitranslmed.aaw1993
-**Entities:** tau, p-tau, TBI, Alzheimer  
+**Entities:** tau, p-tau, TBI, Alzheimer, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) can trigger progressive neurodegeneration, with tau pathology seen years after a single moderate-severe TBI. Identifying this type of posttraumatic pathology in vivo might...
 
 ### Long-term cognitive impairment without diffuse axonal injury following repetitive mild traumatic brain injury in rats
@@ -12258,7 +12517,7 @@
 **Authors:** Mrozek S, Delamarre L, Capilla F, Al-Saati T, Fourcade O et al.  
 **Journal:** Biomarker insights (2019)  
 **PMID:** 31210728  **DOI:** 10.1177/1177271919851515
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Glial fibrillary acidic protein (GFAP), ubiquitin carboxy-terminal hydrolase-L1 (UCH-L1), and matrix metalloproteinase 9 (MMP-9) are potential biomarkers of traumatic brain injury (TBI) but also of se...
 
 ### An update on diagnostic and prognostic biomarkers for traumatic brain injury.
@@ -12272,7 +12531,7 @@
 **Authors:** Bazarian JJ, Biberthaler P, Welch RD, Lewis LM, Barzo P et al.  
 **Journal:** The Lancet. Neurology (2018)  
 **PMID:** 30054151  **DOI:** 10.1016/S1474-4422(18)30231-X
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: More than 50 million people worldwide sustain a traumatic brain injury (TBI) annually. Detection of intracranial injuries relies on head CT, which is overused and resource intensive. Blood...
 
 ### Blood and cerebrospinal fluid biomarkers.
@@ -12286,7 +12545,7 @@
 **Authors:** Shahjouei S, Sadeghi-Naini M, Yang Z, Kobeissy F, Rathore D et al.  
 **Journal:** Brain injury (2018)  
 **PMID:** 29087740  **DOI:** 10.1080/02699052.2017.1382717
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Traumatic brain injury (TBI) is a major health concern. The purpose of this study is to identify the diagnostic accuracy of ubiquitin C-terminal hydrolase-L1 (UCH-L1)-a protein biomarker-in comparison...
 
 ### Blood biomarkers in paediatric mild traumatic brain injury: a systematic review.
@@ -12342,7 +12601,7 @@
 **Authors:** Metzger RR, Sheng X, Niedzwecki CM, Bennett KS, Morita DC et al.  
 **Journal:** Journal of neurosurgery. Pediatrics (2018)  
 **PMID:** 29957142  **DOI:** 10.3171/2018.4.PEDS17593
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Traumatic brain injury (TBI) is the leading cause of acquired disability among children. Brain injury biomarkers may serve as useful diagnostic and prognostic indicators for TBI. Levels of ...
 
 ### Valproic Acid Treatment Decreases Serum Glial Fibrillary Acidic Protein and Neurofilament Light Chain Levels in Swine Subjected to Traumatic Brain Injury.
@@ -12356,7 +12615,7 @@
 **Authors:** Dickens AM, Posti JP, Takala RSK, Ala-Seppälä H, Mattila I et al.  
 **Journal:** Journal of neurotrauma (2018)  
 **PMID:** 29947291  **DOI:** 10.1089/neu.2017.5272
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, ubiquitin  
 **Abstract:** There is a need to rapidly detect patients with traumatic brain injury (TBI) who require head computed tomography (CT). Given the energy crisis in the brain following TBI, we hypothesized that serum m...
 
 ### Brain-originated peptides as possible biochemical markers of traumatic brain injury in cerebrospinal fluid post-mortem examination.
@@ -12377,7 +12636,7 @@
 **Authors:** Ramezani F, Bahrami-Amiri A, Babahajian A, Shahsavari Nia K, Yousefifard M  
 **Journal:** Emergency (Tehran, Iran) (2018)  
 **PMID:** 30788389  
-**Entities:** UCH-L1, mTBI, TBI  
+**Entities:** UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Ubiquitin C-terminal hydrolase-L1 (UCH-L1) is one of the promising candidates, with an acceptable diagnostic value for predicting head computed tomography (CT) scan findings. However, th...
 
 ### Clinical-pathological study on β-APP, IL-1β, GFAP, NFL, Spectrin II, 8OHdG, TUNEL, miR-21, miR-16, miR-92 expressions to verify DAI-diagnosis, grade and prognosis.
@@ -12398,7 +12657,7 @@
 **Authors:** Wang KK, Yang Z, Sarkis G, Torres I, Raghavan V  
 **Journal:** Expert opinion on therapeutic targets (2017)  
 **PMID:** 28434268  **DOI:** 10.1080/14728222.2017.1321635
-**Entities:** UCH-L1, TBI, Alzheimer  
+**Entities:** UCH-L1, TBI, Alzheimer, ubiquitin  
 **Abstract:** Since its discovery as a major CNS-abundant protein 25 years ago, Ubiquitin C-terminal hydrolase-L1 (UCH-L1) has emerged as an important enzyme in regulating brain protein metabolism, by coupling to t...
 
 ### [Pathophysiology of intracranial injuries].
@@ -12412,21 +12671,21 @@
 **Authors:** Posti JP, Hossain I, Takala RSK, Liedes H, Newcombe V et al.  
 **Journal:** Journal of neurotrauma (2017)  
 **PMID:** 27841729  **DOI:** 10.1089/neu.2016.4442
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase-L1 (UCH-L1) have been studied as potential biomarkers of mild traumatic brain injury (mTBI). We report the levels of GFAP and ...
 
 ### Modeling the Kinetics of Serum Glial Fibrillary Acidic Protein, Ubiquitin Carboxyl-Terminal Hydrolase-L1, and S100B Concentrations in Patients with Traumatic Brain Injury.
 **Authors:** Welch RD, Ellis M, Lewis LM, Ayaz SI, Mika VH et al.  
 **Journal:** Journal of neurotrauma (2017)  
 **PMID:** 28031000  **DOI:** 10.1089/neu.2016.4772
-**Entities:** GFAP, UCH-L1, S100B, TBI  
+**Entities:** GFAP, UCH-L1, S100B, TBI, ubiquitin  
 **Abstract:** Glial fibrillary acidic protein (GFAP), ubiquitin carboxyl-terminal hydrolase-L1 (UCH-L1), and S100B have been shown to be predictive of patients with brain injury. Kinetics of these biomarkers in inj...
 
 ### Neuronal Biomarker Ubiquitin C-Terminal Hydrolase Detects Traumatic Intracranial Lesions on Computed Tomography in Children and Youth with Mild Traumatic Brain Injury.
 **Authors:** Papa L, Mittal MK, Ramirez J, Silvestri S, Giordano P et al.  
 **Journal:** Journal of neurotrauma (2017)  
 **PMID:** 28158951  **DOI:** 10.1089/neu.2016.4806
-**Entities:** UCH-L1, mTBI, TBI  
+**Entities:** UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** This study examined the performance of serum ubiquitin C-terminal hydrolase (UCH-L1) in detecting traumatic intracranial lesions on computed tomography (CT) scan (+CT) in children and youth with mild ...
 
 ### New astroglial injury-defined biomarkers for neurotrauma assessment.
@@ -12440,7 +12699,7 @@
 **Authors:** Dey S, Gangadharan J, Deepika A, Kumar JK, Christopher R et al.  
 **Journal:** Neurology India (2017)  
 **PMID:** 28681747  **DOI:** 10.4103/neuroindia.NI_884_15
-**Entities:** UCH-L1, S100B, mTBI, TBI  
+**Entities:** UCH-L1, S100B, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: To study the acute phase serum biomarkers in patients with mild traumatic brain injury (mTBI) and to correlate them with short term cognitive deficits. MATERIALS AND METHODS: This is a pros...
 
 ### Increases of Plasma Levels of Glial Fibrillary Acidic Protein, Tau, and Amyloid β up to 90 Days after Traumatic Brain Injury.
@@ -12454,14 +12713,14 @@
 **Authors:** Lu H, Jiang R, Tao X, Duan C, Huang J et al.  
 **Journal:** Cellular and molecular neurobiology (2017)  
 **PMID:** 27873129  **DOI:** 10.1007/s10571-016-0446-0
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, LPS, neurogenesis  
 **Abstract:** DIX domain containing 1 (Dixdc1), a positive regulator of Wnt signaling pathway, is recently reported to play a role in the neurogenesis. However, the distribution and function of Dixdc1 in the centra...
 
 ### Brain-Derived Microparticles in Patients with Severe Isolated TBI.
 **Authors:** Nekludov M, Bellander BM, Gryth D, Wallen H, Mobarrez F  
 **Journal:** Brain injury (2017)  
 **PMID:** 28972406  **DOI:** 10.1080/02699052.2017.1358395
-**Entities:** GFAP, TBI, NSE  
+**Entities:** GFAP, TBI, NSE, microparticles  
 **Abstract:** PRIMARY OBJECTIVE: to investigate the presence of circulating microparticles (MPs) of brain tissue origin in the systemic and cerebrovenous blood of patients with severe traumatic brain injury (TBI). ...
 
 ### Prospective Assessment of Acute Blood Markers of Brain Injury in Sport-Related Concussion.
@@ -12475,7 +12734,7 @@
 **Authors:** Lewis LM, Schloemann DT, Papa L, Fucetola RP, Bazarian J et al.  
 **Journal:** Academic emergency medicine : official journal of the Society for Academic Emergency Medicine (2017)  
 **PMID:** 28170122  **DOI:** 10.1111/acem.13174
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: The objective was to compare test characteristics of a single serum concentration of glial fibrillary acidic protein (GFAP), S-100β, and ubiquitin carboxyl terminal hydrolase L1 (UCH-L1), o...
 
 ### Raising the Bar for Traumatic Brain Injury Biomarker Research: Methods Make a Difference.
@@ -12503,14 +12762,14 @@
 **Authors:** Papa L, Brophy GM, Welch RD, Lewis LM, Braga CF et al.  
 **Journal:** JAMA neurology (2016)  
 **PMID:** 27018834  **DOI:** 10.1001/jamaneurol.2016.0039
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** IMPORTANCE: Glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) have been widely studied and show promise for clinical usefulness in suspected traumatic brain injury ...
 
 ### Glial Fibrillary Acidic Protein and Ubiquitin C-Terminal Hydrolase-L1 as Outcome Predictors in Traumatic Brain Injury.
 **Authors:** Takala RS, Posti JP, Runtti H, Newcombe VF, Outtrim J et al.  
 **Journal:** World neurosurgery (2016)  
 **PMID:** 26547005  **DOI:** 10.1016/j.wneu.2015.10.066
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** OBJECTIVE: Biomarkers ubiquitin C-terminal hydrolase-L1 (UCH-L1) and glial fibrillary acidic protein (GFAP) may help detect brain injury, assess its severity, and improve outcome prediction. This stud...
 
 ### Biomarkers in traumatic brain injury: a review.
@@ -12531,7 +12790,7 @@
 **Authors:** Welch RD, Ayaz SI, Lewis LM, Unden J, Chen JY et al.  
 **Journal:** Journal of neurotrauma (2016)  
 **PMID:** 26467555  **DOI:** 10.1089/neu.2015.4149
-**Entities:** GFAP, UCH-L1, S100B, TBI  
+**Entities:** GFAP, UCH-L1, S100B, TBI, ubiquitin  
 **Abstract:** Head computed tomography (CT) imaging is still a commonly obtained diagnostic test for patients with minor head injury despite availability of clinical decision rules to guide imaging use and recommen...
 
 ### Serum Concentrations of Ubiquitin C-Terminal Hydrolase-L1 and Glial Fibrillary Acidic Protein after Pediatric Traumatic Brain Injury.
@@ -12552,7 +12811,7 @@
 **Authors:** Posti JP, Takala RS, Runtti H, Newcombe VF, Outtrim J et al.  
 **Journal:** Neurosurgery (2016)  
 **PMID:** 26963330  **DOI:** 10.1227/NEU.0000000000001226
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase-L1 (UCH-L1) are promising biomarkers of traumatic brain injury (TBI). OBJECTIVE: We investigated the relation of t...
 
 ### Sports-related brain injuries: connecting pathology to diagnosis.
@@ -12566,21 +12825,21 @@
 **Authors:** Dixon CE, Bramlett HM, Dietrich WD, Shear DA, Yan HQ et al.  
 **Journal:** Journal of neurotrauma (2016)  
 **PMID:** 26671075  **DOI:** 10.1089/neu.2015.4122
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Operation Brain Trauma Therapy (OBTT) is a consortium of investigators using multiple pre-clinical models of traumatic brain injury (TBI) to bring acute therapies to clinical trials. To screen therapi...
 
 ### Erythropoietin Treatment in Traumatic Brain Injury: Operation Brain Trauma Therapy.
 **Authors:** Bramlett HM, Dietrich WD, Dixon CE, Shear DA, Schmid KE et al.  
 **Journal:** Journal of neurotrauma (2016)  
 **PMID:** 26670694  **DOI:** 10.1089/neu.2015.4116
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin, neurogenesis  
 **Abstract:** Experimental studies targeting traumatic brain injury (TBI) have reported that erythropoietin (EPO) is an endogenous neuroprotectant in multiple models. In addition to its neuroprotective effects, it ...
 
 ### Levetiracetam Treatment in Traumatic Brain Injury: Operation Brain Trauma Therapy.
 **Authors:** Browning M, Shear DA, Bramlett HM, Dixon CE, Mondello S et al.  
 **Journal:** Journal of neurotrauma (2016)  
 **PMID:** 26671550  **DOI:** 10.1089/neu.2015.4131
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, ubiquitin  
 **Abstract:** Levetiracetam (LEV) is an antiepileptic agent targeting novel pathways. Coupled with a favorable safety profile and increasing empirical clinical use, it was the fifth drug tested by Operation Brain T...
 
 ### Simvastatin Treatment in Traumatic Brain Injury: Operation Brain Trauma Therapy.
@@ -12594,7 +12853,7 @@
 **Authors:** Shear DA, Dixon CE, Bramlett HM, Mondello S, Dietrich WD et al.  
 **Journal:** Journal of neurotrauma (2016)  
 **PMID:** 26670792  **DOI:** 10.1089/neu.2015.4115
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Nicotinamide (vitamin B3) was the first drug selected for cross-model testing by the Operation Brain Trauma Therapy (OBTT) consortium based on a compelling record of positive results in pre-clinical m...
 
 ### In Children and Youth with Mild and Moderate Traumatic Brain Injury, Glial Fibrillary Acidic Protein Out-Performs S100β in Detecting Traumatic Intracranial Lesions on Computed Tomography.
@@ -12608,7 +12867,7 @@
 **Authors:** Rhine T, Babcock L, Zhang N, Leach J, Wade SL  
 **Journal:** Brain injury (2016)  
 **PMID:** 27416022  **DOI:** 10.1080/02699052.2016.1178396
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVES: To compare serum biomarker levels between children with mild traumatic brain injury (mTBI) and orthopaedic injury (OI), acutely following injury. Secondarily, to explore the association be...
 
 ### Phage display for identification of serum biomarkers of traumatic brain injury.
@@ -12650,14 +12909,21 @@
 **Authors:** Yokobori S, Spurlock MS, Lee SW, Gajavelli S, Bullock RM  
 **Journal:** Methods in molecular biology (Clifton, N.J.) (2016)  
 **PMID:** 27604731  **DOI:** 10.1007/978-1-4939-3816-2_23
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Cerebral microdialysis (MD) is a fine laboratory technique which has been established for studying physiological, pharmacological, and pathological changes in the experimental studies of traumatic bra...
+
+### Effectiveness of GFAP in Determining Neuronal Damage in Rats with Induced Head Trauma.
+**Authors:** Cikriklar HI, Uysal O, Ekici MA, Ozbek Z, Cosan DT et al.  
+**Journal:** Turkish neurosurgery (2016)  
+**PMID:** 27509453  **DOI:** 10.5137/1019-5149.JTN.13946-15.2
+**Entities:** GFAP, TBI  
+**Abstract:** AIM: To determine whether the serum level of glial fibrillary acidic protein (GFAP), an important indicator of neuron damage, correlates with the extent of tissue damage in the rat with induced head t...
 
 ### Serum ubiquitin C-terminal hydrolase L1 as a biomarker for traumatic brain injury: a systematic review and meta-analysis.
 **Authors:** Li J, Yu C, Sun Y, Li Y  
 **Journal:** The American journal of emergency medicine (2015)  
 **PMID:** 26087705  **DOI:** 10.1016/j.ajem.2015.05.023
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Serum ubiquitin C-terminal hydrolase L1 (UCH-L1) has been proposed as a biomarker of traumatic brain injury (TBI). However, previous studies on levels of UCH-L1 in serum remain inconsistent...
 
 ### Glial fibrillary acidic protein as a biomarker in severe traumatic brain injury patients: a prospective cohort study.
@@ -12699,7 +12965,7 @@
 **Authors:** Huang XJ, Glushakova O, Mondello S, Van K, Hayes RL et al.  
 **Journal:** Journal of neurotrauma (2015)  
 **PMID:** 25763798  **DOI:** 10.1089/neu.2015.3873
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** A number of potential traumatic brain injury (TBI) biomarkers have been proposed and evaluated in the laboratory and clinic. This study investigated the temporal profile of circulating biomarkers of a...
 
 ### Brain injury biomarkers as outcome predictors in pediatric severe traumatic brain injury.
@@ -12720,7 +12986,7 @@
 **Authors:** Diaz-Arrastia R, Wang KK, Papa L, Sorani MD, Yue JK et al.  
 **Journal:** Journal of neurotrauma (2014)  
 **PMID:** 23865516  **DOI:** 10.1089/neu.2013.3040
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** Biomarkers are important for accurate diagnosis of complex disorders such as traumatic brain injury (TBI). For a complex and multifaceted condition such as TBI, it is likely that a single biomarker wi...
 
 ### Clinimetric measurement in traumatic brain injuries.
@@ -12741,14 +13007,14 @@
 **Authors:** Pang L, Wu Y, Dong N, Xu DH, Wang DW et al.  
 **Journal:** Clinical biochemistry (2014)  
 **PMID:** 24080464  **DOI:** 10.1016/j.clinbiochem.2013.09.015
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Ubiquitin C-terminal hydrolase-L1 (UCH-L1) has been established as a reliable and potential biomarker of neuronal damage after acute neurologic insults, such as ischemic stroke, subarachnoi...
 
 ### The expression of CAP1 after traumatic brain injury and its role in astrocyte proliferation.
 **Authors:** Zhang H, Liu Y, Li Y, Zhou Y, Chen D et al.  
 **Journal:** Journal of molecular neuroscience : MN (2014)  
 **PMID:** 25060335  **DOI:** 10.1007/s12031-014-0363-y
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, LPS  
 **Abstract:** Adenylate cyclase-associated protein 1 (CAP1), a member of cyclase-associated proteins involved in the regulation of actin filaments, was recently reported to play a role in the pathology of sciatic n...
 
 ### [Glial fibrillary acidic protein in patients with symptoms of acute stroke: diagnostic marker of cerebral hemorrhage].
@@ -12790,7 +13056,7 @@
 **Authors:** Li Y, Wang Z, Zhang B, Zhe X, Wang M et al.  
 **Journal:** Epilepsy research (2013)  
 **PMID:** 22920679  **DOI:** 10.1016/j.eplepsyres.2012.08.001
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Ubiquitin carboxy-terminal hydrolase (UCH-L1) has been established as a reliable and potential biomarker of neuronal damage after acute neurologic insults such as ischemic stroke, subarach...
 
 ### A murine model of mild traumatic brain injury exhibiting cognitive and motor deficits.
@@ -12839,14 +13105,14 @@
 **Authors:** Mondello S, Linnet A, Buki A, Robicsek S, Gabrielli A et al.  
 **Journal:** Neurosurgery (2012)  
 **PMID:** 21937927  **DOI:** 10.1227/NEU.0b013e318236a809
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Brain damage markers released in cerebrospinal fluid (CSF) and blood may provide valuable information about diagnosis and outcome prediction after traumatic brain injury (TBI). OBJECTIVE: ...
 
 ### Serum levels of ubiquitin C-terminal hydrolase distinguish mild traumatic brain injury from trauma controls and are elevated in mild and moderate traumatic brain injury patients with intracranial lesions and neurosurgical intervention.
 **Authors:** Papa L, Lewis LM, Silvestri S, Falk JL, Giordano P et al.  
 **Journal:** The journal of trauma and acute care surgery (2012)  
 **PMID:** 22673263  **DOI:** 10.1097/TA.0b013e3182491e3d
-**Entities:** UCH-L1, mTBI, TBI  
+**Entities:** UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: This study compared early serum levels of ubiquitin C-terminal hydrolase (UCH-L1) from patients with mild and moderate traumatic brain injury (TBI) with uninjured and injured controls and ...
 
 ### Multiple indicators model of long-term mortality in traumatic brain injury.
@@ -12874,14 +13140,14 @@
 **Authors:** Mondello S, Jeromin A, Buki A, Bullock R, Czeiter E et al.  
 **Journal:** Journal of neurotrauma (2012)  
 **PMID:** 22165978  **DOI:** 10.1089/neu.2011.2092
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Neurobiochemical marker levels in blood after traumatic brain injury (TBI) may reflect structural changes detected by neuroimaging. This study evaluates whether correlations between neuronal (ubiquiti...
 
 ### Brain injury biomarkers may improve the predictive power of the IMPACT outcome calculator.
 **Authors:** Czeiter E, Mondello S, Kovacs N, Sandor J, Gabrielli A et al.  
 **Journal:** Journal of neurotrauma (2012)  
 **PMID:** 22435839  **DOI:** 10.1089/neu.2011.2127
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** Outcome prediction following severe traumatic brain injury (sTBI) is a widely investigated field of research. A major breakthrough is represented by the IMPACT prognostic calculator based on admission...
 
 ### Characterization of Antibodies that Detect Human GFAP after Traumatic Brain Injury.
@@ -12890,6 +13156,13 @@
 **PMID:** 22798722  **DOI:** 10.4137/BMI.S9873
 **Entities:** GFAP, TBI  
 **Abstract:** After traumatic brain injury (TBI), glial fibrillary acidic protein (GFAP) and other brain-derived proteins and their breakdown products are released into biofluids such as CSF and blood. Recently, a ...
+
+### The usefulness of S100B, NSE, GFAP, NF-H, secretagogin and Hsp70 as a predictive biomarker of outcome in children with traumatic brain injury.
+**Authors:** Žurek J, Fedora M  
+**Journal:** Acta neurochirurgica (2012)  
+**PMID:** 21976236  **DOI:** 10.1007/s00701-011-1175-2
+**Entities:** GFAP, S100B, NfH, TBI, NSE  
+**Abstract:** BACKGROUND: Predicting the long-term outcome after traumatic brain injury (TBI) is an important component of treatment strategy. Despite dramatically improved emergency management of TBI and apparent ...
 
 ### Factors affecting blast traumatic brain injury.
 **Authors:** Kamnaksh A, Kovesdi E, Kwon SK, Wingo D, Ahmed F et al.  
@@ -12902,7 +13175,7 @@
 **Authors:** Brophy GM, Mondello S, Papa L, Robicsek SA, Gabrielli A et al.  
 **Journal:** Journal of neurotrauma (2011)  
 **PMID:** 21309726  **DOI:** 10.1089/neu.2010.1564
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Ubiquitin C-terminal hydrolase-L1 (UCH-L1) is a neuron-specific enzyme that has been identified as a potential biomarker of traumatic brain injury (TBI). The study objectives were to determine UCH-L1 ...
 
 ### Neuron-specific enolase, S100B, and glial fibrillary acidic protein levels as outcome predictors in patients with severe traumatic brain injury.
@@ -12930,14 +13203,14 @@
 **Authors:** Liu MC, Akinyi L, Scharf D, Mo J, Larner SF et al.  
 **Journal:** The European journal of neuroscience (2010)  
 **PMID:** 20384815  **DOI:** 10.1111/j.1460-9568.2010.07097.x
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Ubiquitin C-terminal hydrolase-L1 (UCH-L1), also called neuronal-specific protein gene product 9.5, is a highly abundant protein in the neuronal cell body and has been identified as a possible biomark...
 
 ### Ubiquitin C-terminal hydrolase is a novel biomarker in humans for severe traumatic brain injury.
 **Authors:** Papa L, Akinyi L, Liu MC, Pineda JA, Tepas JJ et al.  
 **Journal:** Critical care medicine (2010)  
 **PMID:** 19726976  **DOI:** 10.1097/CCM.0b013e3181b788ab
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Ubiquitin C-terminal hydrolase (UCH-L1), also called neuronal-specific protein gene product (PGP 9.3), is highly abundant in neurons. To assess the reliability of UCH-L1 as a potential biom...
 
 ### Serum glial fibrillary acidic protein is a highly specific biomarker for traumatic brain injury in humans compared with S-100B and neuron-specific enolase.
@@ -12958,8 +13231,15 @@
 **Authors:** Douglas-Escobar M, Yang C, Bennett J, Shuster J, Theriaque D et al.  
 **Journal:** Pediatric research (2010)  
 **PMID:** 20736881  **DOI:** 10.1203/PDR.0b013e3181f85a03
-**Entities:** UCH-L1, NfH, TBI  
+**Entities:** UCH-L1, NfH, TBI, ubiquitin  
 **Abstract:** Severe hypoxic-ischemic encephalopathy (HIE) is a devastating condition that can lead to mortality and long-term disabilities in term newborns. No rapid and reliable laboratory test exists to assess t...
+
+### Changes in calcium-binding protein expression in human cortical contusion tissue.
+**Authors:** Buriticá E, Villamil L, Guzmán F, Escobar MI, García-Cairasco N et al.  
+**Journal:** Journal of neurotrauma (2009)  
+**PMID:** 19645526  **DOI:** 10.1089/neu.2009.0894
+**Entities:** GFAP, TBI  
+**Abstract:** Traumatic brain injury (TBI) produces several cellular changes, such as gliosis, axonal and dendritic plasticity, and inhibition-excitation imbalance, as well as cell death, which can initiate epilept...
 
 ### Glial fibrillary acidic protein is highly correlated with brain injury.
 **Authors:** Lumpkins KM, Bochicchio GV, Keledjian K, Simard JM, McCunn M et al.  
@@ -13000,14 +13280,14 @@
 **Authors:** Itoh T, Satou T, Nishida S, Hashimoto S, Ito H  
 **Journal:** Neurological research (2007)  
 **PMID:** 18183647  
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, DCX  
 **Abstract:** OBJECTIVES: Glial scars around a damaged area after brain injury inhibit neurite elongation from surviving neurons and axonal plasticity, and thus prevent neural network regeneration. However, the gen...
 
 ### Alterations in hippocampal neurogenesis following traumatic brain injury in mice.
 **Authors:** Rola R, Mizumatsu S, Otsuka S, Morhardt DR, Noble-Haeusslein LJ et al.  
 **Journal:** Experimental neurology (2006)  
 **PMID:** 16876159  
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, DCX, neurogenesis  
 **Abstract:** Clinical and experimental data show that traumatic brain injury (TBI)-induced cognitive changes are often manifest as deficits in hippocampal-dependent functions of spatial information processing. The...
 
 ### Glial fibrillary acidic protein in serum after traumatic brain injury and multiple trauma.
@@ -13053,6 +13333,4317 @@
 **Abstract:** OBJECTIVE: Blood-based biomarkers have received considerable attention for their diagnostic and prognostic value in the acute and postacute period following traumatic brain injury (TBI). The purpose o...
 
 
+## Cluster: histone_serotonylation
+
+### Inhibition of TGM2 enhances cisplatin sensitivity in MSH2-deficient bladder cancer.
+**Authors:** Wei W, Xiao X, Ren C, Zhang H, Sun J et al.  
+**Journal:** Cell death discovery (2026)  
+**PMID:** 42209463  **DOI:** 10.1038/s41420-026-03182-z
+**Entities:** TGM2  
+**Abstract:** MSH2 (mutS homolog 2) gene, a key component of the DNA mismatch repair system, garners significant attention for its influence on cancer progression and prognosis. Loss of MSH2 protein decreases the c...
+
+### Serotonin Modulates Lineage Plasticity in Neuroendocrine Prostate Cancer via Epigenetic Reprogramming.
+**Authors:** Ji Y, Ju CW, Chen L, Shen K, Su R et al.  
+**Journal:** Cancer discovery (2026)  
+**PMID:** 41416996  **DOI:** 10.1158/2159-8290.CD-25-0974
+**Entities:** serotonylation, H3Q5ser, serotonin, H3K4me3  
+**Abstract:** UNLABELLED: Neuroendocrine prostate cancer (NEPC) is an aggressive, therapy-resistant subtype of prostate cancer characterized by lineage plasticity. Although metabolic and signaling molecules are inc...
+
+### Transglutaminase 2 drives histone monoaminylation as an epigenetic mechanism in health and disease.
+**Authors:** Leaman AA, Lin Z, Zheng Q  
+**Journal:** Trends in biochemical sciences (2026)  
+**PMID:** 42009586  **DOI:** 10.1016/j.tibs.2026.04.003
+**Entities:** dopamine, serotonylation, TGM2, dopaminylation, H3Q5ser  
+**Abstract:** Transglutaminases (TGs) were originally discovered to catalyze protein-protein crosslinking by forming isopeptide bonds between the side chains of lysine and glutamine. Recently, TGs have been found t...
+
+### Dopamine drives persistent remodelling of the maternal brain.
+**Authors:** O'Chan JC, Di Salvo G, Cunningham AM, Dutta S, Brindley E et al.  
+**Journal:** Nature (2026)  
+**PMID:** 42162419  **DOI:** 10.1038/s41586-026-10509-4
+**Entities:** dopamine  
+**Abstract:** Pregnancy and postpartum experiences represent transformative physiological states that impose lasting demands on the maternal body and brain, resulting in lifelong neural adaptations
+
+### H3 dopaminylation and CaMKII modulate diffuse midline glioma response to CDK9 inhibition.
+**Authors:** Murdaugh RL, Eberl BR, Richard RU, Campos-Hensley EI, Nnyagu AN et al.  
+**Journal:** bioRxiv : the preprint server for biology (2026)  
+**PMID:** 41993356  **DOI:** 10.64898/2026.04.07.714507
+**Entities:** dopamine, CaMKII, dopaminylation, H3Q5dop, serotonin  
+**Abstract:** Aberrant neurotransmitter signaling and transcriptional dysregulation are hallmarks of gliomagenesis and represent potential therapeutic targets. Monoamine neurotransmitters such as dopamine and serot...
+
+### 5-HT reuptake blockade induces pyroptosis in BRAFV600E-mutated melanomas via remodeling histone serotonylation.
+**Authors:** Li A, Xu S, Fan J, Liu J, Song X et al.  
+**Journal:** Cell reports. Medicine (2026)  
+**PMID:** 41494533  **DOI:** 10.1016/j.xcrm.2025.102537
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** The dual challenges of limited therapeutic options due to de novo or acquired resistance and psychological distress in patients with melanoma necessitate innovative treatment strategies. Here, we iden...
+
+### Chemoproteomic profiling reveals histone H4 dopaminylation inhibiting cell growth.
+**Authors:** Zhang Y, Yang Y, Wu W, Zhang M, Rao J et al.  
+**Journal:** Nature chemical biology (2026)  
+**PMID:** 42104010  **DOI:** 10.1038/s41589-026-02225-x
+**Entities:** dopamine, dopaminylation, H3Q5dop  
+**Abstract:** Dopaminylation, the covalent attachment of dopamine to the side chain of glutamine in proteins, represents a newly characterized class of posttranslational modifications. Because of the limited identi...
+
+### Beyond neurotransmission: the roles of serotonylation in physiological and pathological processes.
+**Authors:** Wang JM, Zhang FH, Chen YR, Chen DN, Wang X et al.  
+**Journal:** Cellular & molecular biology letters (2026)  
+**PMID:** 42087096  **DOI:** 10.1186/s11658-026-00909-9
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Serotonin, also known as 5-HT, is a classical neurotransmitter produced both in the nervous system and in non-nervous system. Its involvement in various fundamental physiological processes and pathoge...
+
+### Orchestrating tumor-immune epigenetics via SERT-H3Q5ser axis.
+**Authors:** Cao C  
+**Journal:** Trends in cancer (2026)  
+**PMID:** 41339183  **DOI:** 10.1016/j.trecan.2025.11.004
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** The serotonin transporter (SERT) and histone H3 serotonylation (H3Q5ser) integrate extracellular neurotransmitter signals to chromatin regulation in cancer. Here, we discuss how the SERT-H3Q5ser axis ...
+
+### SLC22A3/OCT3 drives serotonin-mediated stemness in pancreatic cancer.
+**Authors:** Krishna Kumar N, Varadharaj V, Gayen N, Kaur AB, Arikath K et al.  
+**Journal:** Cell reports (2026)  
+**PMID:** 42250222  **DOI:** 10.1016/j.celrep.2026.117387
+**Entities:** serotonin  
+**Abstract:** Pancreatic cancer (PC) is a highly aggressive malignancy, with cancer stem cells (CSCs) playing a critical role in metastasis, therapy resistance, and recurrence, thereby presenting significant treatm...
+
+### KMT2E recruitment by H3 serotonylation regulates neurodevelopmental chromatin dynamics.
+**Authors:** O'Chan JC, Weekley BH, Yang C, Chen M, Cunningham AM et al.  
+**Journal:** bioRxiv : the preprint server for biology (2026)  
+**PMID:** 42818218  **DOI:** 10.64898/2026.09.20.752984
+**Entities:** serotonylation, H3Q5ser, KMT2E  
+**Abstract:** Histone H3 Gln 5 serotonylation (H3Q5ser) is a recently identified epigenetic modification in brain that modulates
+
+### Monoaminylation in Human Health and Disease: State of the Field, Challenges, and Emerging Directions.
+**Authors:** Zhao Y, Zhang H, Yang Y, Chen WD, Wang YD  
+**Journal:** Advanced science (Weinheim, Baden-Wurttemberg, Germany) (2026)  
+**PMID:** 41662496  **DOI:** 10.1002/advs.202520653
+**Entities:** serotonylation, dopaminylation, H3Q5ser, H3Q5dop, H3Q5his  
+**Abstract:** Parallel to their roles in regulating receptor activation, mounting evidence suggests that monoamines are involved in protein post-translational modification, which regulates the physiological functio...
+
+### Interaction of serotonin transporter and TGFB1 facilitates histone serotonylation-mediated synaptic plasticity following environmental enrichment in stressed mouse Mus booduga.
+**Authors:** Sowndharya S, Rajan KE  
+**Journal:** Epigenetics & chromatin (2026)  
+**PMID:** 41486372  **DOI:** 10.1186/s13072-025-00653-y
+**Entities:** BDNF, serotonylation, TGM2, H3Q5ser, H3K4me3Q5ser  
+**Abstract:** BACKGROUND: Environmental enrichment (EE) has been used as a non-pharmacological intervention to facilitate neurotransmission and improve neurobehaviour. In this study, we examined whether EE improves...
+
+### FBXO6 ubiquitinates MAOA to promote monoamine neurotransmitter accumulation and tumor growth in HCC.
+**Authors:** Li C, Zhang Y, Lin XT, Zhang J, Zhang LD et al.  
+**Journal:** Journal of molecular cell biology (2026)  
+**PMID:** 42606390  **DOI:** 10.1093/jmcb/mjag029
+**Entities:** dopamine, mTOR, ubiquitin, serotonylation, TGM2  
+**Abstract:** Monoamine neurotransmitters dopamine and 5-hydroxytryptamine (serotonin, 5-HT), traditionally implicated in the central nervous system, are increasingly recognized as contributors to hepatocellular ca...
+
+### Serotonin (5-HT): ancient signaling molecule reshaped by serotonylation in cancer.
+**Authors:** Li DX, Abudujilile D, Shi WT, Hong YX, Zhang XL et al.  
+**Journal:** Current opinion in cell biology (2026)  
+**PMID:** 41855939  **DOI:** 10.1016/j.ceb.2026.102631
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Serotonin (5-HT), a conserved monoamine derived from tryptophan metabolism, has emerged as a multifaceted regulator in cancer biology. Beyond receptor signaling, serotonylation allows transglutaminase...
+
+### Platelet-derived serotonin epigenetically programs macrophage alternative activation to orchestrate type 2 airway inflammation.
+**Authors:** Tang R, Xia G, Zhu Y, Shen J, Liu Z et al.  
+**Journal:** Cellular & molecular immunology (2026)  
+**PMID:** 42533042  **DOI:** 10.1038/s41423-026-01455-2
+**Entities:** TGM2, serotonin  
+**Abstract:** Type 2 inflammation (T2I) drives chronic airway diseases such as eosinophilic chronic rhinosinusitis (eCRS) and asthma, which are frequently accompanied by coagulation activation and platelet recruitm...
+
+### UHRF1-mediated DNA 5-mC modification drives super-enhancer redistribution and impedes osteogenesis via TGM2-regulated autophagic flux in senile osteoporosis.
+**Authors:** Pang P, Chen J, Li Q, Su Z, Lin J et al.  
+**Journal:** Journal of advanced research (2026)  
+**PMID:** 42002028  **DOI:** 10.1016/j.jare.2026.04.042
+**Entities:** aging, autophagy, ubiquitin, TGM2  
+**Abstract:** INTRODUCTION: Senile osteoporosis (SOP) is an age-related skeletal disorder characterized by progressive bone mineral density loss and deteriorated bone microarchitecture, imposing significant burdens...
+
+### Chemical Proteomic Profiling of the Histaminylation Proteome in Cancer Cells Unveils Uncharted Epigenetic Marks on Core Histones.
+**Authors:** Ma X, Leaman AA, Lin Z, Li H, Cai Z et al.  
+**Journal:** Journal of the American Chemical Society (2026)  
+**PMID:** 42584645  **DOI:** 10.1021/jacs.6c11677
+**Entities:** TGM2, H3Q5his  
+**Abstract:** Histamine is a key signaling molecule in pathophysiology that can exhibit significant regulatory roles in diverse health and disease states. Besides the well-studied noncovalent interactions between h...
+
+### Butyrate enhances tumor immune evasion by increasing PD-L1 abundance.
+**Authors:** Sun X, Gao Y, Li J, Ma Y, Li H et al.  
+**Journal:** International journal of biological sciences (2026)  
+**PMID:** 42524384  **DOI:** 10.7150/ijbs.131184
+**Entities:** —  
+**Abstract:** As a short-chain fatty acid and histone deacetylase (HDAC) inhibitor, butyrate possesses extensive immunomodulatory properties. Here, we uncover a novel mechanism wherein butyrate markedly upregulates...
+
+### Histone Modifications in Psychiatry: From Canonical Marks to Neurotransmitter-Mediated Epigenetic Signatures.
+**Authors:** Wang W, Wang W, Wang X, Liu Z, Fang Y et al.  
+**Journal:** Alpha psychiatry (2026)  
+**PMID:** 42416196  **DOI:** 10.31083/AP45381
+**Entities:** serotonylation, dopaminylation, H3Q5ser, H3Q5dop, H3Q5his  
+**Abstract:** Histone modifications have emerged as critical epigenetic regulators in the development and progression of mental disorders. This review synthesizes recent advances in the field, highlighting both can...
+
+### Mating-Induced Behavioral Changes in Female Drosophila Are Modulated by Serotonin.
+**Authors:** Guerra-Ayala S, Cortés-Henott A, Amado-Hinojosa P, González-Teuber M, Gajardo I et al.  
+**Journal:** International journal of molecular sciences (2026)  
+**PMID:** 42653077  **DOI:** 10.3390/ijms27167070
+**Entities:** serotonin  
+**Abstract:** Mating influences the physiology of female animals and induces changes in behaviors associated with securing resources for their offspring. Modulatory neurotransmitters are known to adjust behavioral ...
+
+### Melatonin Suppresses Colorectal Cancer Alongside Coordinated Changes in H3K4me3Q5ser and m6A Modifications.
+**Authors:** Zhang W, Yuan L, Yu D, Qi S, Liu C et al.  
+**Journal:** Journal of pineal research (2026)  
+**PMID:** 42864905  **DOI:** 10.1111/jpi.70192
+**Entities:** melatonin, serotonylation, TGM2, H3Q5ser, H3K4me3Q5ser  
+**Abstract:** Melatonin has demonstrated antitumor activity in various cancer models, but its effects may depend on the therapeutic dose and cellular environment. We found that melatonin at millimolar concentration...
+
+### SLC22A3 regulates ferroptosis in the mesenchymal subtype of triple-negative breast cancer by modulating histone H3K4 serotonylation.
+**Authors:** Zhai D, Li W, Chen G, Zhang W, Hu Y et al.  
+**Journal:** Cell death & disease (2026)  
+**PMID:** 42425937  **DOI:** 10.1038/s41419-026-09057-6
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Triple-negative breast cancer (TNBC) remains a challenging and clinically aggressive subtype due to its heterogeneity and high mortality rate. Recent molecular subtyping has identified distinct TNBC s...
+
+### Compensatory Serotonin Synthesis and Histone H3 Serotonylation in Preimplantation Embryos Exposed to Maternal Fluoxetine or Monoamine Oxidase Blockade.
+**Authors:** Frolova VS, Nikishin DA  
+**Journal:** Journal of developmental biology (2026)  
+**PMID:** 42029545  **DOI:** 10.3390/jdb14020015
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Serotonin is a critical morphogen in early development, yet the mechanisms regulating its homeostasis in the preimplantation embryo remain unclear, particularly under conditions of maternal antidepres...
+
+### Chemical Proteomic Profiling of the Histaminylation Proteome in Cancer Cells Unveils Uncharted Epigenetic Marks on Core Histones.
+**Authors:** Ma X, Leaman AA, Lin Z, Li H, Cai Z et al.  
+**Journal:** bioRxiv : the preprint server for biology (2026)  
+**PMID:** 41959267  **DOI:** 10.64898/2026.03.07.710331
+**Entities:** TGM2, H3Q5his  
+**Abstract:** Histamine is a key signaling molecule in pathophysiology that can exhibit significant regulatory roles in diverse health and disease status. Besides the well-studied noncovalent interactions between h...
+
+### Chromatin chronicles: Unlocking the therapeutic potential of histone modifiers in hepatocellular carcinoma.
+**Authors:** Sulaiman M, Chen Z, Nie Y, Hani UE, Raza F et al.  
+**Journal:** Medical oncology (Northwood, London, England) (2026)  
+**PMID:** 42360649  **DOI:** 10.1007/s12032-026-03301-x
+**Entities:** serotonylation, TGM2, H3Q5ser  
+**Abstract:** Hepatocellular carcinoma (HCC) represents the primary liver cancer among adults with diverse tissue appearance, high disease severity, and negative treatment expectancy. The molecular heterogeneity, e...
+
+### Epigenetic Repression of the Serotonergic Neuron Phenotype Following Adolescent Binge Drinking Is Restored through Inhibition of Proinflammatory Signaling by Exercise and Glycyrrhizic Acid.
+**Authors:** de Castro ST, Petrouski AG, Castillo JE, Crews FT, Vetreno RP  
+**Journal:** The Journal of neuroscience : the official journal of the Society for Neuroscience (2026)  
+**PMID:** 41839571  **DOI:** 10.1523/JNEUROSCI.2004-25.2026
+**Entities:** TLR, H3K4me3Q5ser, serotonin  
+**Abstract:** The serotonergic system regulates diverse social and emotional processes, including formation of social networks that continue to mature throughout adolescence. In adolescent intermittent ethanol (AIE...
+
+### "Lys-Leu" Motif Empowers Expedient OaAEP1-Catalyzed Generation of N‑Terminal Cysteine Recombinant Proteins for Bioconjugation and Semisynthesis.
+**Authors:** Cui T, Liu N, Sun J, Li J, Chu GC et al.  
+**Journal:** JACS Au (2026)  
+**PMID:** 41755832  **DOI:** 10.1021/jacsau.5c01395
+**Entities:** —  
+**Abstract:** Site-specific protein modification enables precise functionalization for applications ranging from live-cell imaging to therapeutic development. Although N-terminal cysteine (N-Cys)-based modification...
+
+### Transglutaminase 3 is a Histone Monoaminylation Writer.
+**Authors:** Ritsema Y, Li H, Ma X, Leaman AA, Zheng Q  
+**Journal:** bioRxiv : the preprint server for biology (2026)  
+**PMID:** 42996063  **DOI:** 10.64898/2026.10.20.760504
+**Entities:** serotonylation, dopaminylation, H3Q5ser, H3Q5dop, H3Q5his  
+**Abstract:** Histone monoaminylation, including serotonylation, dopaminylation, and histaminylation, is an emerging class of epigenetic modifications that regulates gene transcription in diverse physiological and ...
+
+### Tissue stiffening induces histone serotonylation and primes migratory cell states in vivo.
+**Authors:** Saraiva JE, Wei X, Espina JA, Ribeiro M, Ramos AP et al.  
+**Journal:** Nature cell biology (2026)  
+**PMID:** 43099144  **DOI:** 10.1038/s41556-026-02117-1
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Collective cell migration (CCM) is pivotal in several biological contexts, and post-translational modifications of histones have been implicated in the onset of this process. Here we provide evidence ...
+
+### Epigenome, Microbiome, and Metabolites: Unraveling the Complex Pathogenesis of Celiac Disease.
+**Authors:** Atoom AM, Allela OQB, Nayak PP, Arora V, Singla S et al.  
+**Journal:** Cell biology international (2026)  
+**PMID:** 43006913  **DOI:** 10.1002/cbin.70231
+**Entities:** TGM2  
+**Abstract:** Celiac disease (CeD) is a chronic autoimmune disease triggered by gluten consumption in genetically susceptible individuals, primarily those with HLA-DQ2 or HLA-DQ8 haplotypes. Although these genetic ...
+
+### The serotonin axis in cancer: metabolism, epigenetics, and immune regulation.
+**Authors:** Zhu J, Bai J, An L, Zhang C  
+**Journal:** Molecular cancer (2026)  
+**PMID:** 42968083  **DOI:** 10.1186/s12943-026-02764-w
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** The serotonin axis, encompassing the biosynthesis, transport, receptor signaling and metabolism of serotonin, has emerged as a context-dependent regulatory network implicated in cancer biology. Beyond...
+
+### 5-HT orchestrates histone serotonylation and citrullination to drive neutrophil extracellular traps and liver metastasis.
+**Authors:** Liu K, Zhang Y, Du G, Chen X, Xiao L et al.  
+**Journal:** The Journal of clinical investigation (2025)  
+**PMID:** 39903533  **DOI:** 10.1172/JCI183544
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Serotonin (5-HT) is a neurotransmitter that has been linked to tumorigenesis. Whether and how 5-HT modulates cells in the microenvironment to regulate tumor metastasis is largely unknown. Here, we dem...
+
+### TGM2-mediated histone serotonylation promotes HCC progression via MYC signalling pathway.
+**Authors:** Dong R, Wang T, Dong W, Zhang H, Li Y et al.  
+**Journal:** Journal of hepatology (2025)  
+**PMID:** 39788430  **DOI:** 10.1016/j.jhep.2024.12.038
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** BACKGROUND & AIMS: Hepatocellular carcinoma (HCC) is an aggressive malignancy for which there are few effective treatment options. H3Q5ser, a serotonin-based histone modification mediated by transglut...
+
+### Bidirectional histone monoaminylation dynamics regulate neural rhythmicity.
+**Authors:** Zheng Q, Weekley BH, Vinson DA, Zhao S, Bastle RM et al.  
+**Journal:** Nature (2025)  
+**PMID:** 39779849  **DOI:** 10.1038/s41586-024-08371-3
+**Entities:** serotonylation, monoaminylation  
+**Abstract:** Histone H3 monoaminylations at Gln5 represent an important family of epigenetic marks in brain that have critical roles in permissive gene expression
+
+### Histone serotonylation promotes pancreatic cancer development via lipid metabolism remodeling.
+**Authors:** Lin S, Tan S, Peng Y, Tulamaiti A, Du W et al.  
+**Journal:** Nature communications (2025)  
+**PMID:** 40593695  **DOI:** 10.1038/s41467-025-61197-z
+**Entities:** serotonylation, TGM2, H3Q5ser, H3K4me3Q5ser, serotonin  
+**Abstract:** Neurotransmitter serotonin (5-hydroxytryptamine [5-HT]) has emerged to play parallel roles in both neurobiology and oncology. Apart from receptor-mediated signaling transduction pattern, serotonin can...
+
+### Neurooncology: 2025 update.
+**Authors:** Mittelbronn M  
+**Journal:** Free neuropathology (2025)  
+**PMID:** 40171544  **DOI:** 10.17879/freeneuropathology-2025-6316
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** This collection of studies highlights groundbreaking advancements in brain tumor research, particularly primary CNS tumors and brain metastasis. One major focus is the tumor microenvironment, where al...
+
+### Epigenetic modulation of RIPK3 by transglutaminase 2-dependent serotonylation of H3K4me3 affects necroptosis.
+**Authors:** Vecchio A, Colasuonno F, Occhigrossi L, Pitolli C, Bellanca V et al.  
+**Journal:** Cellular and molecular life sciences : CMLS (2025)  
+**PMID:** 40208325  **DOI:** 10.1007/s00018-025-05640-w
+**Entities:** serotonylation, TGM2, H3Q5ser, H3K4me3Q5ser, H3K4me3  
+**Abstract:** The receptor interacting protein kinase 3 (RIPK3) is the main player in the activation of necroptosis, a pro-inflammatory regulated cell death modality induced by many different stimuli. RIPK3 is epig...
+
+### Molecular determinants for recognition of serotonylated chromatin.
+**Authors:** Pulido-Cortés L, Gielingh H, Thijssen V, Liu M, Yoshisada R et al.  
+**Journal:** Nucleic acids research (2025)  
+**PMID:** 40637225  **DOI:** 10.1093/nar/gkaf612
+**Entities:** serotonylation, H3Q5ser, H3K4me3Q5ser, TAF3, H3K4me3  
+**Abstract:** Post-translational modifications of histone tails constitute a key epigenetic mechanism controlling chromatin environment and gene transcription. Serotonylation of histone H3Q5 (H3Q5ser) is a recently...
+
+### Mechanical control of histone serotonylation initiates neural crest migration in vivo.
+**Authors:** Saraiva JE, Korovesi AG, Wei X, Espina JA, Ribeiro M et al.  
+**Journal:** bioRxiv : the preprint server for biology (2025)  
+**PMID:** 41279510  **DOI:** 10.1101/2025.10.21.683626
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Collective cell migration (CCM) is pivotal in several biological contexts, and posttranslational modifications of histones are essential to initiate this process
+
+### Histone serotonylation in HCC: Decoding the impact of "happy" histones on liver cancer progression.
+**Authors:** Navarro-Corcuera A, Martínez-Chantar ML  
+**Journal:** Journal of hepatology (2025)  
+**PMID:** 40023196  **DOI:** 10.1016/j.jhep.2025.02.020
+**Entities:** —  
+**Abstract:** 
+
+### Regioselective rapid ene-type reaction (RRER) enables bioconjugation of histone serotonylation.
+**Authors:** Wu J, Li H, Lovato AR, Symasek A, Lin Z et al.  
+**Journal:** RSC chemical biology (2025)  
+**PMID:** 40704109  **DOI:** 10.1039/d5cb00159e
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Triazolinedione (TAD) derivatives have been commonly utilized as protection and labeling reagents for indole and phenol moieties
+
+### Mass spectrometry-based characterization of histone post-translational modification.
+**Authors:** Zhao W, Zhang J, Chen K, Yuan J, Zhai L et al.  
+**Journal:** Current opinion in chemical biology (2025)  
+**PMID:** 40712294  **DOI:** 10.1016/j.cbpa.2025.102622
+**Entities:** serotonylation, monoaminylation  
+**Abstract:** Histone post-translational modifications (PTMs) play critical roles in regulating chromatin dynamics and gene expression. Increasing evidence demonstrates that the dysregulation of histone PTMs is clo...
+
+### Serotonin promotes lip sensory recovery after inferior alveolar nerve transection via histone serotonylation.
+**Authors:** Mao S, Zhang G, Ma P, Ma Z, Li C et al.  
+**Journal:** Journal of dental sciences (2025)  
+**PMID:** 41040553  **DOI:** 10.1016/j.jds.2025.04.001
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** BACKGROUND/PURPOSE: Sensory impairment due to Inferior alveolar nerve injury in mandibular tumor ablation severely impairs the survivors' quality of life. This study explored the role of serotonin in ...
+
+### Epigenetic Reprogramming of Cell Identity in the Rat Primary Neuron-Glia Cultures Involves Histone Serotonylation.
+**Authors:** Borodinova AA, Leontovich YA, Beletskiy AP, Revishchin AV, Pavlova GV et al.  
+**Journal:** Cells (2025)  
+**PMID:** 40558532  **DOI:** 10.3390/cells14120905
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Epigenetic rearrangements can create a favorable environment for the intrinsic plasticity of brain cells, leading to cellular reprogramming into virtually any cell type through the induction of cell-s...
+
+### SETD2 drives METTL14-mediated m6A to suppress Piezo1 Attenuation and activate TGM2 to promote pulmonary hypertension.
+**Authors:** Zhao SS, Yuan C, Liu JL, Wu QC, Zhou XL  
+**Journal:** Cellular and molecular life sciences : CMLS (2025)  
+**PMID:** 40778995  **DOI:** 10.1007/s00018-025-05809-3
+**Entities:** TGM2  
+**Abstract:** BACKGROUND: Pulmonary arterial hypertension (PAH) is characterized by pathological vascular remodeling driven by pulmonary artery smooth muscle cell (PASMC) proliferation. While METTL14-mediated N6-me...
+
+### Persistent dopamine-dependent remodeling of the neural transcriptome in response to pregnancy and postpartum.
+**Authors:** Chan JC, Di Salvo G, Cunningham AM, Dutta S, Brindley E et al.  
+**Journal:** bioRxiv : the preprint server for biology (2025)  
+**PMID:** 40060435  **DOI:** 10.1101/2025.02.20.639313
+**Entities:** dopamine  
+**Abstract:** Pregnancy and postpartum experiences represent transformative physiological states that impose lasting demands on the maternal body and brain, resulting in lifelong neural adaptations
+
+### TGM2 regulated by transcription factor NR3C1 drives p38 MAPK-mediated tumor progression and immune evasion in lung squamous cell carcinoma.
+**Authors:** Lin C, Li S, Yi L, Zhou H, Xiao Z et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41050683  **DOI:** 10.3389/fimmu.2025.1595907
+**Entities:** TGM2  
+**Abstract:** BACKGROUND: Lung squamous cell carcinoma (LUSC) is highly malignant with limited therapeutic targets. Prior studies indicate transglutaminase 2 (TGM2) regulates the tumor microenvironment, but its mec...
+
+### CTCF Is Essential for the Development and Maintenance of CALM-AF10-Induced Leukemia.
+**Authors:** Kuroki Y, Yamagata K, Aikawa Y, Shima Y, Shioneri H et al.  
+**Journal:** Cancer science (2025)  
+**PMID:** 40875517  **DOI:** 10.1111/cas.70161
+**Entities:** TGM2, H3K4me3  
+**Abstract:** CALM (Clathrin Assembly Lymphoid Myeloid Leukemia)-AF10, a fusion gene commonly associated with acute myeloid leukemia (AML), arises from the t(10;11) translocation and is linked to poor prognosis. In...
+
+### Role of Serotonin on Gene Expression and Physiology in Human Cytotrophoblasts and Placenta.
+**Authors:** Morris NS, Guller S, Tang Z, Zhang YW, Siegman EC et al.  
+**Journal:** Endocrinology (2025)  
+**PMID:** 40898405  **DOI:** 10.1210/endocr/bqaf124
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Serotonin (5-hydroxytryptamine; 5-HT) is transported into the human placenta through the serotonin transporter (SERT/SLC6A4) on the surface of the syncytiotrophoblast. During this transit, a significa...
+
+### Histone monoaminylation is a novel epigenetic mechanism in psychiatric disorders.
+**Authors:** Peedicayil J, Santhosh S  
+**Journal:** Frontiers in molecular neuroscience (2025)  
+**PMID:** 40041043  **DOI:** 10.3389/fnmol.2025.1534569
+**Entities:** —  
+**Abstract:** 
+
+### Beyond gluten: the multifaceted regulation of MHC class II in celiac disease pathogenesis.
+**Authors:** Asri N, Mahmoudi Ghehsareh M, Assarin A, Miladi N, Houri H et al.  
+**Journal:** Gastroenterology and hepatology from bed to bench (2025)  
+**PMID:** 42137525  **DOI:** 10.22037/ghfbb.v18iSpecialIssue.3207
+**Entities:** —  
+**Abstract:** Celiac disease (CD) is a complex immune-mediated disorder influenced by genetic predispositio and environmental triggers, which human leukocyte antigen
+
+### Association of histone modification with the development of schizophrenia.
+**Authors:** Chen YZ, Zhu XM, Lv P, Hou XK, Pan Y et al.  
+**Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2024)  
+**PMID:** 38744217  **DOI:** 10.1016/j.biopha.2024.116747
+**Entities:** ubiquitin, serotonylation, dopaminylation, H3Q5ser, H3Q5dop  
+**Abstract:** Schizophrenia, influenced by genetic and environmental factors, may involve epigenetic alterations, notably histone modifications, in its pathogenesis. This review summarizes various histone modificat...
+
+### Histone serotonylation regulates ependymoma tumorigenesis.
+**Authors:** Chen HC, He P, McDonald M, Williamson MR, Varadharajan S et al.  
+**Journal:** Nature (2024)  
+**PMID:** 39085609  **DOI:** 10.1038/s41586-024-07751-z
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Bidirectional communication between tumours and neurons has emerged as a key facet of the tumour microenvironment that drives malignancy
+
+### Drug addiction and treatment: An epigenetic perspective.
+**Authors:** Koijam AS, Singh KD, Nameirakpam BS, Haobam R, Rajashekar Y  
+**Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2024)  
+**PMID:** 38043446  **DOI:** 10.1016/j.biopha.2023.115951
+**Entities:** dopaminylation, H3Q5dop  
+**Abstract:** Drug addiction is a complex disease affected by numerous genetic and environmental factors. Brain regions in reward pathway, neuronal adaptations, genetic and epigenetic interactions causing transcrip...
+
+### Tissue transglutaminase: a multifunctional and multisite regulator in health and disease.
+**Authors:** Yao Z, Fan Y, Lin L, Kellems RE, Xia Y  
+**Journal:** Physiological reviews (2024)  
+**PMID:** 37712623  **DOI:** 10.1152/physrev.00003.2023
+**Entities:** ubiquitin, TGM2, serotonin  
+**Abstract:** Tissue transglutaminase (TG2) is a widely distributed multifunctional protein involved in a broad range of cellular and metabolic functions carried out in a variety of cellular compartments. In additi...
+
+### Serotonylation in tumor-associated fibroblasts contributes to the tumor-promoting roles of serotonin in colorectal cancer.
+**Authors:** Ling T, Dai Z, Wang H, Kien TT, Cui R et al.  
+**Journal:** Cancer letters (2024)  
+**PMID:** 39097134  **DOI:** 10.1016/j.canlet.2024.217150
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** Accumulated studies have highlighted the diverse roles of 5-hydroxytryptamine (5-HT), or serotonin, in cancer biology, particularly in colorectal cancer (CRC). While 5-HT primarily exerts its effects ...
+
+### Transglutaminase 2-mediated histone monoaminylation and its role in cancer.
+**Authors:** Li H, Wu J, Zhang N, Zheng Q  
+**Journal:** Bioscience reports (2024)  
+**PMID:** 39115570  **DOI:** 10.1042/BSR20240493
+**Entities:** serotonylation, TGM2, monoaminylation  
+**Abstract:** Transglutaminase 2 (TGM2) has been known as a well-characterized factor regulating the progression of multiple types of cancer, due to its multifunctional activities and the ubiquitous signaling pathw...
+
+### Histone serotonylation in dorsal raphe nucleus contributes to stress- and antidepressant-mediated gene expression and behavior.
+**Authors:** Al-Kachak A, Di Salvo G, Fulton SL, Chan JC, Farrelly LA et al.  
+**Journal:** Nature communications (2024)  
+**PMID:** 38871707  **DOI:** 10.1038/s41467-024-49336-4
+**Entities:** Alzheimer, serotonylation, H3Q5ser, H3K4me3Q5ser, serotonin  
+**Abstract:** Mood disorders are an enigmatic class of debilitating illnesses that affect millions of individuals worldwide. While chronic stress clearly increases incidence levels of mood disorders, including majo...
+
+### Serotonin Transporter-dependent Histone Serotonylation in Placenta Contributes to the Neurodevelopmental Transcriptome.
+**Authors:** Chan JC, Alenina N, Cunningham AM, Ramakrishnan A, Shen L et al.  
+**Journal:** Journal of molecular biology (2024)  
+**PMID:** 38266980  **DOI:** 10.1016/j.jmb.2024.168454
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Brain development requires appropriate regulation of serotonin (5-HT) signaling from distinct tissue sources across embryogenesis. At the maternal-fetal interface, the placenta is thought to be an imp...
+
+### Bioorthogonal Labeling and Enrichment of Histone Monoaminylation Reveal Its Accumulation and Regulatory Function in Cancer Cell Chromatin.
+**Authors:** Zhang N, Wu J, Hossain F, Peng H, Li H et al.  
+**Journal:** Journal of the American Chemical Society (2024)  
+**PMID:** 38848464  **DOI:** 10.1021/jacs.4c04249
+**Entities:** serotonylation, monoaminylation  
+**Abstract:** Histone monoaminylation (
+
+### Hippocampal γCaMKII dopaminylation promotes synaptic-to-nuclear signaling and memory formation.
+**Authors:** Stewart AF, Fulton SL, Durand-de Cuttoli R, Thompson RE, Chen PJ et al.  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 39345578  **DOI:** 10.1101/2024.09.19.613951
+**Entities:** serotonylation, dopaminylation, H3Q5dop, monoaminylation  
+**Abstract:** Protein monoaminylation is a class of posttranslational modification (PTM) that contributes to transcription, physiology and behavior. While recent analyses have focused on histones as critical substr...
+
+### Chemical Proteomic Profiling of Protein Dopaminylation in Colorectal Cancer Cells.
+**Authors:** Zhang N, Gao S, Peng H, Wu J, Li H et al.  
+**Journal:** Journal of proteome research (2024)  
+**PMID:** 38838187  **DOI:** 10.1021/acs.jproteome.4c00379
+**Entities:** dopamine, TGM2, dopaminylation, H3Q5dop  
+**Abstract:** Histone dopaminylation is a newly identified epigenetic mark that plays a role in the regulation of gene transcription, where an isopeptide bond is formed between the fifth amino acid of H3 (i.e., glu...
+
+### Bioorthogonal labeling and enrichment of histone monoaminylation reveal its accumulation and regulatory function in cancer cell chromatin.
+**Authors:** Zhang N, Wu J, Hossain F, Peng H, Li H et al.  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 38562869  **DOI:** 10.1101/2024.03.20.586010
+**Entities:** serotonylation, monoaminylation  
+**Abstract:** Histone monoaminylation (
+
+### pH-Controlled Chemoselective Rapid Azo-Coupling Reaction (CRACR) Enables Global Profiling of Serotonylation Proteome in Cancer Cells.
+**Authors:** Zhang N, Wu J, Gao S, Peng H, Li H et al.  
+**Journal:** Journal of proteome research (2024)  
+**PMID:** 39208062  **DOI:** 10.1021/acs.jproteome.4c00409
+**Entities:** serotonylation, TGM2, H3Q5ser, monoaminylation, serotonin  
+**Abstract:** Serotonylation has been identified as a novel protein posttranslational modification for decades, where an isopeptide bond is formed between the glutamine residue and serotonin through transamination....
+
+### pH-Controlled chemoselective rapid azo-coupling reaction (CRACR) enables global profiling of serotonylation proteome in cancer cells.
+**Authors:** Zhang N, Wu J, Gao S, Peng H, Li H et al.  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 38766043  **DOI:** 10.1101/2024.05.10.593574
+**Entities:** serotonylation, TGM2, H3Q5ser, monoaminylation, serotonin  
+**Abstract:** Serotonylation has been identified as a novel protein post-translational modification for decades, where an isopeptide bond is formed between the glutamine residue and serotonin through transamination...
+
+### Chemical proteomic profiling of protein dopaminylation in colorectal cancer cells.
+**Authors:** Zhang N, Gao S, Peng H, Wu J, Li H et al.  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 38712070  **DOI:** 10.1101/2024.04.27.591460
+**Entities:** dopaminylation, H3Q5dop  
+**Abstract:** Histone dopaminylation is a newly identified epigenetic mark that plays a role in the regulation of gene transcription, where an isopeptide bond is formed between the fifth amino acid residue of H3 (
+
+### Navigating glioblastoma complexity: the interplay of neurotransmitters and chromatin.
+**Authors:** Romero-Reyes J, Vázquez-Martínez ER, Silva CC, Molina-Hernández A, Díaz NF et al.  
+**Journal:** Molecular biology reports (2024)  
+**PMID:** 39153092  **DOI:** 10.1007/s11033-024-09853-3
+**Entities:** dopamine, serotonin  
+**Abstract:** Glioblastoma is the most aggressive brain cancer with an unfavorable prognosis for patient survival. Glioma stem cells, a subpopulation of cancer cells, drive tumor initiation, self-renewal, and resis...
+
+### WDR5 Binding to Histone Serotonylation Is Driven by an Edge-Face Aromatic Interaction with Unexpected Electrostatic Effects.
+**Authors:** Travis CR, Henriksen HC, Wilkinson JR, Schomburg NK, Treacy JW et al.  
+**Journal:** Journal of the American Chemical Society (2024)  
+**PMID:** 39321462  **DOI:** 10.1021/jacs.4c07277
+**Entities:** serotonylation, H3Q5ser, WDR5, serotonin  
+**Abstract:** Histone serotonylation has emerged as a key post-translational modification. WDR5 preferentially binds to serotonylated histone 3 (H3), and this binding event has been associated with tumorigenesis. H...
+
+### HIF-2α-dependent TGFBI promotes ovarian cancer chemoresistance by activating PI3K/Akt pathway to inhibit apoptosis and facilitate DNA repair process.
+**Authors:** Ma S, Wang J, Cui Z, Yang X, Cui X et al.  
+**Journal:** Scientific reports (2024)  
+**PMID:** 38365849  **DOI:** 10.1038/s41598-024-53854-y
+**Entities:** TGM2  
+**Abstract:** Hypoxia-mediated chemoresistance plays a crucial role in the development of ovarian cancer (OC). However, the roles of hypoxia-related genes (HRGs) in chemoresistance and prognosis prediction and thei...
+
+### Pharmacological Inhibition of Astrocytic Transglutaminase 2 Facilitates the Expression of a Neurosupportive Astrocyte Reactive Phenotype in Association with Increased Histone Acetylation.
+**Authors:** Delgado T, Emerson J, Hong M, Keillor JW, Johnson GVW  
+**Journal:** Biomolecules (2024)  
+**PMID:** 39766301  **DOI:** 10.3390/biom14121594
+**Entities:** TGM2  
+**Abstract:** Astrocytes play critical roles in supporting structural and metabolic homeostasis in the central nervous system (CNS). CNS injury leads to the development of a range of reactive phenotypes in astrocyt...
+
+### Pharmacological inhibition of astrocytic transglutaminase 2 facilitates the expression of a neurosupportive astrocyte reactive phenotype in association with increased histone acetylation.
+**Authors:** Delgado T, Emerson J, Hong M, Keillor JW, Johnson GV  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 38659783  **DOI:** 10.1101/2024.04.15.589192
+**Entities:** TGM2  
+**Abstract:** Astrocytes play critical roles in supporting structural and metabolic homeostasis in the central nervous system (CNS). CNS injury leads to the development of a range of reactive phenotypes in astrocyt...
+
+### Pharmacological inhibition of astrocytic transglutaminase 2 facilitates the expression of a neurosupportive astrocyte reactive phenotype in association with increased histone acetylation.
+**Authors:** Delgado T, Emerson J, Hong M, Keillor JW, Johnson GV  
+**Journal:** bioRxiv : the preprint server for biology (2024)  
+**PMID:** 36798305  **DOI:** 10.1101/2023.02.06.527263
+**Entities:** TGM2  
+**Abstract:** Astrocytes play critical roles in supporting structural and metabolic homeostasis in the central nervous system (CNS). CNS injury leads to the development of a range of reactive phenotypes in astrocyt...
+
+### Induction of astrocytic Slc22a3 regulates sensory processing through histone serotonylation.
+**Authors:** Sardar D, Cheng YT, Woo J, Choi DJ, Lee ZF et al.  
+**Journal:** Science (New York, N.Y.) (2023)  
+**PMID:** 37319217  **DOI:** 10.1126/science.ade0027
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Neuronal activity drives alterations in gene expression within neurons, yet how it directs transcriptional and epigenomic changes in neighboring astrocytes in functioning circuits is unknown. We found...
+
+### Post-translational modifications of histone proteins by monoamine neurotransmitters.
+**Authors:** Al-Kachak A, Maze I  
+**Journal:** Current opinion in chemical biology (2023)  
+**PMID:** 37054563  **DOI:** 10.1016/j.cbpa.2023.102302
+**Entities:** dopamine, serotonylation, TGM2, monoaminylation, serotonin  
+**Abstract:** Protein monoaminylation is a biochemical process through which biogenic monoamines (e.g., serotonin, dopamine, histamine, etc.) are covalently bonded to certain protein substrates via Transglutaminase...
+
+### Histone H3 serotonylation dynamics in dorsal raphe nucleus contribute to stress- and antidepressant-mediated gene expression and behavior.
+**Authors:** Al-Kachak A, Fulton SL, Di Salvo G, Chan JC, Farrelly LA et al.  
+**Journal:** bioRxiv : the preprint server for biology (2023)  
+**PMID:** 37205414  **DOI:** 10.1101/2023.05.04.539464
+**Entities:** Alzheimer, serotonylation, H3Q5ser, H3K4me3Q5ser, serotonin  
+**Abstract:** BACKGROUND: Major depressive disorder (MDD), along with related mood disorders, is a debilitating illness that affects millions of individuals worldwide. While chronic stress increases incidence level...
+
+### Implications of Transglutaminase-Mediated Protein Serotonylation in the Epigenetic Landscape, Small Cell Lung Cancer, and Beyond.
+**Authors:** Lin J, Wu SC  
+**Journal:** Cancers (2023)  
+**PMID:** 36831672  **DOI:** 10.3390/cancers15041332
+**Entities:** serotonylation, TGM2, H3Q5ser  
+**Abstract:** In the case of small-cell lung carcinoma, the highly metastatic nature of the disease and the propensity for several chromatin modifiers to harbor mutations suggest that epigenetic manipulation may al...
+
+### Serotonin transporter-dependent histone serotonylation in placenta contributes to the neurodevelopmental transcriptome.
+**Authors:** Chan JC, Alenina N, Cunningham AM, Ramakrishnan A, Shen L et al.  
+**Journal:** bioRxiv : the preprint server for biology (2023)  
+**PMID:** 38014301  **DOI:** 10.1101/2023.11.14.567020
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Brain development requires appropriate regulation of serotonin (5-HT) signaling from distinct tissue sources across embryogenesis. At the maternal-fetal interface, the placenta is thought to be an imp...
+
+### Histone H3 dopaminylation in nucleus accumbens, but not medial prefrontal cortex, contributes to cocaine-seeking following prolonged abstinence.
+**Authors:** Stewart AF, Lepack AE, Fulton SL, Safovich P, Maze I  
+**Journal:** Molecular and cellular neurosciences (2023)  
+**PMID:** 36842545  **DOI:** 10.1016/j.mcn.2023.103824
+**Entities:** dopamine, dopaminylation, H3Q5dop  
+**Abstract:** Enduring patterns of epigenomic and transcriptional plasticity within the mesolimbic dopamine system contribute importantly to persistent behavioral adaptations that characterize substance use disorde...
+
+### Vital function of DRD4 in dapoxetine medicated premature ejaculation treatment.
+**Authors:** Gao P, Liu X, Zhu T, Gao R, Gao J et al.  
+**Journal:** Andrology (2023)  
+**PMID:** 36746766  **DOI:** 10.1111/andr.13390
+**Entities:** dopamine, serotonylation, H3Q5ser, H3K4me3Q5ser, serotonin  
+**Abstract:** BACKGROUND: Recently, dapoxetine has been widely accepted to treat premature ejaculation by fast-inhibiting 5-hydroxytryptamine reuptake. However, dapoxetine is not suitable for all premature ejaculat...
+
+### Tacedinaline (CI-994), a class I HDAC inhibitor, targets intrinsic tumor growth and leptomeningeal dissemination in MYC-driven medulloblastoma while making them susceptible to anti-CD47-induced macrophage phagocytosis via NF-kB-TGM2 driven tumor inflammation.
+**Authors:** Marquardt V, Theruvath J, Pauck D, Picard D, Qin N et al.  
+**Journal:** Journal for immunotherapy of cancer (2023)  
+**PMID:** 36639156  **DOI:** 10.1136/jitc-2022-005871
+**Entities:** NF-kB, TGM2  
+**Abstract:** BACKGROUND: While major advances have been made in improving the quality of life and survival of children with most forms of medulloblastoma (MB), those with MYC-driven tumors (Grp3-MB) still suffer s...
+
+### Novel function of transglutaminase 2 in extracellular histone-induced acute lung injury.
+**Authors:** Mizuno T, Nagano F, Ito Y, Tatsukawa H, Shinoda Y et al.  
+**Journal:** Biochemical and biophysical research communications (2023)  
+**PMID:** 37643535  **DOI:** 10.1016/j.bbrc.2023.08.051
+**Entities:** TGM2  
+**Abstract:** Extracellular histones induce endothelial damage, resulting in lung haemorrhage; however, the underlying mechanism remains unclear. Factor XIII, as a Ca
+
+### Protocol for semisynthesis of serotonylated histone H3 by rapid protein desulfurization in tandem with native chemical ligation.
+**Authors:** Sun Z, Wei T, Cao Y, Li X  
+**Journal:** STAR protocols (2023)  
+**PMID:** 36825812  **DOI:** 10.1016/j.xpro.2022.102042
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Here, we present a protocol of rapid protein desulfurization in tandem with native chemical ligation for facile syntheses of proteins with site-specific modifications. We describe using sodium tetraet...
+
+### Type 2 transglutaminase in the nucleus: the new epigenetic face of a cytoplasmic enzyme.
+**Authors:** Rossin F, Ciccosanti F, D'Eletto M, Occhigrossi L, Fimia GM et al.  
+**Journal:** Cellular and molecular life sciences : CMLS (2023)  
+**PMID:** 36695883  **DOI:** 10.1007/s00018-023-04698-8
+**Entities:** ubiquitin, serotonylation, dopaminylation, H3Q5ser, H3Q5dop  
+**Abstract:** One of the major mysteries in science is how it is possible to pack the cellular chromatin with a total length of over 1 m, into a small sphere with a diameter of 5 mm "the nucleus", and even more dif...
+
+### Early-life stressful social experience (SSE) alters ultrasound vocalizations and impairs novel odor preference: Influence of histone dopaminylation.
+**Authors:** Rajan KE, Karen C, Dhivakar S  
+**Journal:** Neuroscience letters (2023)  
+**PMID:** 37225119  **DOI:** 10.1016/j.neulet.2023.137304
+**Entities:** dopamine, dopaminylation, H3Q5dop, H3K4me3  
+**Abstract:** BACKGROUND AND AIM: Rat pups emit ultrasound vocalizations (USVs) in response to negative/positive stimuli, the acoustic features of USVs are altered during the stressful and threatening situation. We...
+
+### Activity-dependent induction of astrocytic Slc22a3 regulates sensory processing through histone serotonylation.
+**Authors:** Sardar D, Cheng YT, Woo J, Choi DJ, Lee ZF et al.  
+**Journal:** bioRxiv : the preprint server for biology (2023)  
+**PMID:** 36909526  **DOI:** 10.1101/2023.02.24.529904
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Neuronal activity drives global alterations in gene expression within neurons, yet how it directs transcriptional and epigenomic changes in neighboring astrocytes in functioning circuits is unknown. H...
+
+### The Role and Mechanism of Transglutaminase 2 in Regulating Hippocampal Neurogenesis after Traumatic Brain Injury.
+**Authors:** Shi et al.  
+**Journal:** Cells (2023)  
+**PMID:** 36831225  **DOI:** 10.3390/cells12040558
+**Entities:** TBI, TGM2, neurogenesis  
+**Abstract:** Traumatic brain injury usually results in neuronal loss and cognitive deficits. Promoting endogenous neurogenesis has been considered as a viable treatment option to improve functional recovery after ...
+
+### TGM2-mediated histone transglutamination is dictated by steric accessibility.
+**Authors:** Lukasak BJ, Mitchener MM, Kong L, Dul BE, Lazarus CD et al.  
+**Journal:** Proceedings of the National Academy of Sciences of the United States of America (2022)  
+**PMID:** 36256821  **DOI:** 10.1073/pnas.2208672119
+**Entities:** serotonylation, TGM2, H3Q5ser, monoaminylation  
+**Abstract:** Recent studies have identified serotonylation of glutamine-5 on histone H3 (H3Q5ser) as a novel posttranslational modification (PTM) associated with active transcription. While H3Q5ser is known to be ...
+
+### Histone H3 dopaminylation in ventral tegmental area underlies heroin-induced transcriptional and behavioral plasticity in male rats.
+**Authors:** Fulton SL, Mitra S, Lepack AE, Martin JA, Stewart AF et al.  
+**Journal:** Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology (2022)  
+**PMID:** 35094023  **DOI:** 10.1038/s41386-022-01279-4
+**Entities:** dopamine, dopaminylation, H3Q5dop  
+**Abstract:** Persistent transcriptional events in ventral tegmental area (VTA) and other reward relevant brain regions contribute to enduring behavioral adaptations that characterize substance use disorder. Recent...
+
+### Dopaminylation in Psychostimulant Use Disorder Protects Against Psychostimulant Seeking Behavior by Normalizing Nucleus Accumbens (NAc) Dopamine Expression.
+**Authors:** Blum K, Gold MS, Cadet JL, Baron D, Bowirrat A et al.  
+**Journal:** Current psychopharmacology (2022)  
+**PMID:** 36046837  **DOI:** 10.2174/2211556009666210108112737
+**Entities:** dopamine, dopaminylation, H3Q5dop  
+**Abstract:** BACKGROUND: Repeated cocaine administration changes histone acetylation and methylation on Lys residues and Deoxyribonucleic acid (DNA) within the nucleus accumbens (NAc). Recently Nestler's group exp...
+
+### Histone H3Q5 serotonylation stabilizes H3K4 methylation and potentiates its readout.
+**Authors:** Zhao S, Chuh KN, Zhang B, Dul BE, Thompson RE et al.  
+**Journal:** Proceedings of the National Academy of Sciences of the United States of America (2021)  
+**PMID:** 33526675  **DOI:** 10.1073/pnas.2016742118
+**Entities:** serotonylation, H3Q5ser, H3K4me3Q5ser, TAF3, serotonin  
+**Abstract:** Serotonylation of glutamine 5 on histone H3 (H3Q5ser) was recently identified as a permissive posttranslational modification that coexists with adjacent lysine 4 trimethylation (H3K4me3). While the re...
+
+### Structural insights into the recognition of histone H3Q5 serotonylation by WDR5.
+**Authors:** Zhao J, Chen W, Pan Y, Zhang Y, Sun H et al.  
+**Journal:** Science advances (2021)  
+**PMID:** 34144982  **DOI:** 10.1126/sciadv.abf4291
+**Entities:** serotonylation, H3Q5ser, H3K4me3Q5ser, WDR5, H3K4me3  
+**Abstract:** Serotonylation of histone H3Q5 (H3Q5ser) is a recently identified posttranslational modification of histones that acts as a permissive marker for gene activation in synergy with H3K4me3 during neurona...
+
+### The physiology, pathology and potential therapeutic application of serotonylation.
+**Authors:** Jiang SH, Wang YH, Hu LP, Wang X, Li J et al.  
+**Journal:** Journal of cell science (2021)  
+**PMID:** 34085694  **DOI:** 10.1242/jcs.257337
+**Entities:** serotonylation, TGM2, H3Q5ser, serotonin  
+**Abstract:** The classical neurotransmitter serotonin or 5-hydroxytryptamine (5-HT), synthesized from tryptophan, can be produced both centrally and peripherally. Through binding to functionally distinct receptors...
+
+### Transglutaminase 2 mediates transcriptional regulation through BAF250a polyamination.
+**Authors:** Kim HJ, Lee JH, Cho SY, Jeon JH, Kim IG  
+**Journal:** Genes & genomics (2021)  
+**PMID:** 33555506  **DOI:** 10.1007/s13258-021-01055-6
+**Entities:** serotonylation, TGM2, H3Q5ser  
+**Abstract:** BACKGROUND: Transglutaminase 2 (TG2) mediates protein modifications by crosslinking or by incorporating polyamine in response to oxidative or DNA-damaging stress, thereby regulating apoptosis, extrace...
+
+### Epigenetic Mechanisms in Memory and Cognitive Decline Associated with Aging and Alzheimer's Disease.
+**Authors:** Maity S, Farrell K, Navabpour S, Narayanan SN, Jarome TJ  
+**Journal:** International journal of molecular sciences (2021)  
+**PMID:** 34830163  **DOI:** 10.3390/ijms222212280
+**Entities:** Alzheimer, aging, ubiquitin, serotonylation, dopaminylation  
+**Abstract:** Epigenetic mechanisms, which include DNA methylation, a variety of post-translational modifications of histone proteins (acetylation, phosphorylation, methylation, ubiquitination, sumoylation, seroton...
+
+### Exploring the Ligand Preferences of the PHD1 Domain of Histone Demethylase KDM5A Reveals Tolerance for Modifications of the Q5 Residue of Histone 3.
+**Authors:** Anderson SE, Longbotham JE, O'Kane PT, Ugur FS, Fujimori DG et al.  
+**Journal:** ACS chemical biology (2021)  
+**PMID:** 33314922  **DOI:** 10.1021/acschembio.0c00891
+**Entities:** —  
+**Abstract:** Understanding the ligand preferences of epigenetic reader domains enables identification of modification states of chromatin with which these domains associate and can yield insight into recruitment a...
+
+### Central and peripheral stress-induced epigenetic mechanisms of resilience.
+**Authors:** Dudek KA, Kaufmann FN, Lavoie O, Menard C  
+**Journal:** Current opinion in psychiatry (2021)  
+**PMID:** 33141775  **DOI:** 10.1097/YCO.0000000000000664
+**Entities:** IL-6, serotonylation, dopaminylation, H3Q5ser, H3Q5dop  
+**Abstract:** PURPOSE OF REVIEW: Resilience is an adaptation process presented by an individual despite facing adversities. Epigenetic changes, such as histone acetylation/methylation and DNA methylation, have been...
+
+### Novel and atypical pathways for serotonin signaling.
+**Authors:** Bockaert J, Bécamel C, Chaumont-Dubel S, Claeysen S, Vandermoere F et al.  
+**Journal:** Faculty reviews (2021)  
+**PMID:** 34195691  **DOI:** 10.12703/r/10-52
+**Entities:** serotonylation, H3Q5ser, serotonin  
+**Abstract:** Serotonin (5-HT) appeared billions of years before 5-HT receptors and synapses. It is thus not surprising that 5-HT can control biological processes independently of its receptors. One example is sero...
+
+### CDKN2A Determines Mesothelioma Cell Fate to EZH2 Inhibition.
+**Authors:** Pinton G, Wang Z, Balzano C, Missaglia S, Tavian D et al.  
+**Journal:** Frontiers in oncology (2021)  
+**PMID:** 34277422  **DOI:** 10.3389/fonc.2021.678447
+**Entities:** —  
+**Abstract:** Malignant pleural mesothelioma is an aggressive cancer, heterogeneous in its presentation and behaviour. Despite an increasing knowledge about molecular markers and their diagnostic and prognostic val...
+
+### Emerging histone glutamine modifications mediated gene expression in cell differentiation and the VTA reward pathway.
+**Authors:** Patra SK  
+**Journal:** Gene (2021)  
+**PMID:** 33221535  **DOI:** 10.1016/j.gene.2020.145323
+**Entities:** dopamine, serotonylation, TGM2, dopaminylation, H3Q5ser  
+**Abstract:** Gene expression is the key to cellular functions and homeostasis. Histone modifications regulate chromatin dynamics and gene expression. Neuronal cell functions largely depend on fluxes of neurotransm...
+
+### AP-2α Regulates S-Phase and Is a Marker for Sensitivity to PI3K Inhibitor Buparlisib in Colon Cancer.
+**Authors:** Beck AC, Cho E, White JR, Paemka L, Li T et al.  
+**Journal:** Molecular cancer research : MCR (2021)  
+**PMID:** 33753551  **DOI:** 10.1158/1541-7786.MCR-20-0867
+**Entities:** —  
+**Abstract:** Activating protein 2 alpha (AP-2α; encoded by
+
+### Dopaminylation of histone H3 in ventral tegmental area regulates cocaine seeking.
+**Authors:** Lepack AE, Werner CT, Stewart AF, Fulton SL, Zhong P et al.  
+**Journal:** Science (New York, N.Y.) (2020)  
+**PMID:** 32273471  **DOI:** 10.1126/science.aaw8806
+**Entities:** dopamine, dopaminylation, H3Q5dop  
+**Abstract:** Vulnerability to relapse during periods of attempted abstinence from cocaine use is hypothesized to result from the rewiring of brain reward circuitries, particularly ventral tegmental area (VTA) dopa...
+
+### Nothing Is Yet Set in (Hi)stone: Novel Post-Translational Modifications Regulating Chromatin Function.
+**Authors:** Chan JC, Maze I  
+**Journal:** Trends in biochemical sciences (2020)  
+**PMID:** 32498971  **DOI:** 10.1016/j.tibs.2020.05.009
+**Entities:** serotonylation, monoaminylation  
+**Abstract:** Histone post-translational modifications (PTMs) have emerged as exciting mechanisms of biological regulation, impacting pathways related to cancer, immunity, brain function, and more. Over the past de...
+
+### Early Life Stress- and Drug-Induced Histone Modifications Within the Ventral Tegmental Area.
+**Authors:** Shepard RD, Nugent FS  
+**Journal:** Frontiers in cell and developmental biology (2020)  
+**PMID:** 33102491  **DOI:** 10.3389/fcell.2020.588476
+**Entities:** dopamine  
+**Abstract:** Psychiatric illnesses are a major public health concern due to their prevalence and heterogeneity of symptom presentation resulting from a lack of efficacious treatments. Although dysregulated dopamin...
+
+### Extended Recognition of the Histone H3 Tail by Histone Demethylase KDM5A.
+**Authors:** Petronikolou N, Longbotham JE, Fujimori DG  
+**Journal:** Biochemistry (2020)  
+**PMID:** 31985200  **DOI:** 10.1021/acs.biochem.9b01036
+**Entities:** serotonylation, H3K4me3  
+**Abstract:** Human lysine demethylase KDM5A is a chromatin-modifying enzyme associated with transcriptional regulation, because of its ability to catalyze removal of methyl groups from methylated lysine 4 of histo...
+
+### Advances in Nutritional Epigenetics-A Fresh Perspective for an Old Idea. Lessons Learned, Limitations, and Future Directions.
+**Authors:** Sedley L  
+**Journal:** Epigenetics insights (2020)  
+**PMID:** 33415317  **DOI:** 10.1177/2516865720981924
+**Entities:** ubiquitin, serotonylation, H3Q5ser  
+**Abstract:** Nutritional epigenetics is a rapidly expanding field of research, and the natural modulation of the genome is a non-invasive, sustainable, and personalized alternative to gene-editing for chronic dise...
+
+### Histone serotonylation is a permissive modification that enhances TFIID binding to H3K4me3.
+**Authors:** Farrelly LA, Thompson RE, Zhao S, Lepack AE, Lyu Y et al.  
+**Journal:** Nature (2019)  
+**PMID:** 30867594  **DOI:** 10.1038/s41586-019-1024-7
+**Entities:** serotonylation, H3Q5ser, TAF3, H3K4me3  
+**Abstract:** Chemical modifications of histones can mediate diverse DNA-templated processes, including gene transcription
+
+### Serotonylation: Serotonin Signaling and Epigenetics.
+**Authors:** Bader M  
+**Journal:** Frontiers in molecular neuroscience (2019)  
+**PMID:** 31824263  **DOI:** 10.3389/fnmol.2019.00288
+**Entities:** serotonylation, H3Q5ser, monoaminylation, serotonin  
+**Abstract:** Serotonylation, the covalent linkage of serotonin to proteins has been discovered more than 60 years ago but only recently the mechanisms and first functions have been elucidated. It has been found th...
+
+### Serotonylation: A novel histone H3 marker.
+**Authors:** Fu L, Zhang L  
+**Journal:** Signal transduction and targeted therapy (2019)  
+**PMID:** 31098305  **DOI:** 10.1038/s41392-019-0048-7
+**Entities:** —  
+**Abstract:** 
+
+### Histone Deacetylase Inhibitors as Multitarget Ligands: New Players in Alzheimer's Disease Drug Discovery?
+**Authors:** De Simone A, Milelli A  
+**Journal:** ChemMedChem (2019)  
+**PMID:** 30958639  **DOI:** 10.1002/cmdc.201900174
+**Entities:** Alzheimer  
+**Abstract:** Histone deacetylase inhibitors (HDACIs) are responsible for controlling gene expression by modulating the acetylation status of histone proteins. Furthermore, they modulate the activity of cytoplasmic...
+
+### Histone serotonylation boosts neuronal transcription.
+**Authors:** Zlotorynski E  
+**Journal:** Nature reviews. Molecular cell biology (2019)  
+**PMID:** 30944456  **DOI:** 10.1038/s41580-019-0124-4
+**Entities:** —  
+**Abstract:** 
+
+### Histone Serotonylation: Can the Brain Have "Happy" Chromatin?
+**Authors:** Anastas JN, Shi Y  
+**Journal:** Molecular cell (2019)  
+**PMID:** 31051139  **DOI:** 10.1016/j.molcel.2019.04.017
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Recent work from Farrelly et al. (2019) indicates that histone tails can be serotonylated, suggesting a previously unappreciated direct mechanism of potential crosstalk between bioactive amines and th...
+
+### Involvement of non-coding RNAs and transcription factors in the induction of Transglutaminase isoforms by ATRA.
+**Authors:** Franzese O, Minotti L, Aguiari G, Corrà F, Cervellati C et al.  
+**Journal:** Amino acids (2019)  
+**PMID:** 31440819  **DOI:** 10.1007/s00726-019-02766-7
+**Entities:** TGM2  
+**Abstract:** The multifunctional protein Transglutaminase type 2, is associated with cancer epithelial mesenchymal transition, invasiveness, stemness and drugs resistance. Several variant isoforms and non-coding R...
+
+### Identification and characterization of 'readers' for novel histone modifications.
+**Authors:** Zhao S, Yue Y, Li Y, Li H  
+**Journal:** Current opinion in chemical biology (2019)  
+**PMID:** 31082667  **DOI:** 10.1016/j.cbpa.2019.04.001
+**Entities:** serotonylation, H3Q5ser  
+**Abstract:** Histone readers recognize histone modifications and mediate downstream biological events. A series of strategies to identify new histone readers have been developed and improved recently. Asides from ...
+
+### Clusterin silencing restores myoblasts viability and down modulates the inflammatory process in osteoporotic disease.
+**Authors:** Pucci S, Greggi C, Polidoro C, Piro MC, Celi M et al.  
+**Journal:** Journal of translational medicine (2019)  
+**PMID:** 30967152  **DOI:** 10.1186/s12967-019-1868-5
+**Entities:** IL-6, Alzheimer, aging, TGM2  
+**Abstract:** BACKGROUND: Targeting new molecular pathways leading to Osteoporosis (OP) and Osteoarthritis (OA) is a hot topic for drug discovery. Clusterin (CLU) is a glycoprotein involved in inflammation, prolife...
+
+### Retinoic acid and arsenic trioxide induce lasting differentiation and demethylation of target genes in APL cells.
+**Authors:** Huynh TT, Sultan M, Vidovic D, Dean CA, Cruickshank BM et al.  
+**Journal:** Scientific reports (2019)  
+**PMID:** 31263158  **DOI:** 10.1038/s41598-019-45982-7
+**Entities:** TGM2  
+**Abstract:** Acute promyelocytic leukemia (APL) is characterized by arrested differentiation of promyelocytes. Patients treated with all-trans retinoic acid (ATRA) alone experience relapse, while patients treated ...
+
+### Identification of Betamethasone-Regulated Target Genes and Cell Pathways in Fetal Rat Lung Mesenchymal Fibroblasts.
+**Authors:** Seow BKL, McDougall ARA, Short KL, Wallace MJ, Hooper SB et al.  
+**Journal:** Endocrinology (2019)  
+**PMID:** 31107524  **DOI:** 10.1210/en.2018-01071
+**Entities:** TGM2  
+**Abstract:** Preterm birth is characterized by severe lung immaturity that is frequently treated antenatally or postnatally with the synthetic steroid betamethasone. The underlying cellular targets and pathways st...
+
+### Clinical Role of Epigenetics and Network Analysis in Eye Diseases: A Translational Science Review.
+**Authors:** Lanza M, Benincasa G, Costa D, Napoli C  
+**Journal:** Journal of ophthalmology (2019)  
+**PMID:** 31976085  **DOI:** 10.1155/2019/2424956
+**Entities:** —  
+**Abstract:** Network medicine is a molecular-bioinformatic approach analyzing gene-gene interactions that can perturb the human interactome. This review focuses on epigenetic changes involved in several ocular dis...
+
+### Heterozygous Variants in KMT2E Cause a Spectrum of Neurodevelopmental Disorders and Epilepsy.
+**Authors:** O'Donnell-Luria et al.  
+**Journal:** American journal of human genetics (2019)  
+**PMID:** 31079897  **DOI:** 10.1016/j.ajhg.2019.03.021
+**Entities:** KMT2E  
+**Abstract:** We delineate a KMT2E-related neurodevelopmental disorder on the basis of 38 individuals in 36 families. This study includes 31 distinct heterozygous variants in KMT2E (28 ascertained from Matchmaker E...
+
+### Tissue transglutaminase 2 expression is epigenetically regulated in human lung cancer cells and prevents reactive oxygen species-induced apoptosis.
+**Authors:** Lee MY, Wu MF, Cherng SH, Chiu LY, Yang TY et al.  
+**Journal:** Cancer management and research (2018)  
+**PMID:** 30197536  **DOI:** 10.2147/CMAR.S155582
+**Entities:** ROS, oxidative stress, SOD, TGM2  
+**Abstract:** PURPOSE: Tissue transglutaminase 2 (TG2) is a stress-regulated protein and associated with cancer cell survival. However, the effects of TG2 expression in human non-small-cell lung cancer (NSCLC) cell...
+
+### Designing Dual Transglutaminase 2/Histone Deacetylase Inhibitors Effective at Halting Neuronal Death.
+**Authors:** Basso M, Chen HH, Tripathy D, Conte M, Apperley KYP et al.  
+**Journal:** ChemMedChem (2018)  
+**PMID:** 29286587  **DOI:** 10.1002/cmdc.201700601
+**Entities:** —  
+**Abstract:** In recent years there has been a clear consensus that neurodegenerative conditions can be better treated through concurrent modulation of different targets. Herein we report that combined inhibition o...
+
+### High-throughput investigation of transglutaminase 2 kinase regulation using a novel cysteine-modified peptide array.
+**Authors:** Jung SH, Kwon MH, Lee SH, Han ET, Park WS et al.  
+**Journal:** Analytical biochemistry (2018)  
+**PMID:** 30165045  **DOI:** 10.1016/j.ab.2018.08.022
+**Entities:** TGM2  
+**Abstract:** Transglutaminase 2 (TGase2) kinase has emerged as an important regulator of apoptosis as well as chromatin structure and function; however, details about the pathophysiological functions of TGase2 kin...
+
+### Structure of the Arabidopsis JMJ14-H3K4me3 Complex Provides Insight into the Substrate Specificity of KDM5 Subfamily Histone Demethylases.
+**Authors:** Yang Z, Qiu Q, Chen W, Jia B, Chen X et al.  
+**Journal:** The Plant cell (2018)  
+**PMID:** 29233856  **DOI:** 10.1105/tpc.17.00666
+**Entities:** H3K4me3  
+**Abstract:** In chromatin, histone methylation affects the epigenetic regulation of multiple processes in animals and plants and is modulated by the activities of histone methyltransferases and histone demethylase...
+
+### Nuclear transglutaminase 2 directly regulates expression of cathepsin S in rat cortical neurons.
+**Authors:** Ji C, Tang M, Harrison J, Paciorkowski A, Johnson GVW  
+**Journal:** The European journal of neuroscience (2018)  
+**PMID:** 30239049  **DOI:** 10.1111/ejn.14159
+**Entities:** TGM2  
+**Abstract:** Transglutaminase 2 (TG2) is a protein that modulates neuronal survival processes. Although TG2 is primarily cytosolic, data have suggested the nuclear localization of TG2 is strongly associated with n...
+
+### The proinflammatory protein HMGB1 is a substrate of transglutaminase-2 and forms high-molecular weight complexes with autoantigens.
+**Authors:** Willis WL, Wang L, Wada TT, Gardner M, Abdouni O et al.  
+**Journal:** The Journal of biological chemistry (2018)  
+**PMID:** 29618516  **DOI:** 10.1074/jbc.RA117.001078
+**Entities:** SLE, LPS, TGM2  
+**Abstract:** High-mobility group box 1 (HMGB1) is a chromatin-associated protein that, in response to stress or injury, translocates from the nucleus to the extracellular milieu, where it functions as an alarmin. ...
+
+### Tissue transglutaminase (TG2) is involved in the resistance of cancer cells to the histone deacetylase (HDAC) inhibitor vorinostat.
+**Authors:** Carbone C, Di Gennaro E, Piro G, Milone MR, Pucci B et al.  
+**Journal:** Amino acids (2017)  
+**PMID:** 27761756  **DOI:** 10.1007/s00726-016-2338-5
+**Entities:** TGM2  
+**Abstract:** Vorinostat demonstrated preclinical and clinical efficacy in human cancers and is the first histone deacetylase inhibitor (HDACi) approved for cancer treatment. Tissue transglutaminase (TG2) is a mult...
+
+### Strong Clonal Relatedness between Serum and Gut IgA despite Different Plasma Cell Origins.
+**Authors:** Iversen R, Snir O, Stensland M, Kroll JE, Steinsbø Ø et al.  
+**Journal:** Cell reports (2017)  
+**PMID:** 28877470  **DOI:** 10.1016/j.celrep.2017.08.036
+**Entities:** PPCS, TGM2  
+**Abstract:** Mucosal antigens induce generation of lamina propria plasma cells (PCs) that secrete dimeric immunoglobulin A (IgA) destined for transport across the epithelium. In addition, blood contains monomeric ...
+
+### Role of tissue transglutaminase-2 (TG2)-mediated aminylation in biological processes.
+**Authors:** Lai TS, Lin CJ, Greenberg CS  
+**Journal:** Amino acids (2017)  
+**PMID:** 27270573  **DOI:** 10.1007/s00726-016-2270-8
+**Entities:** TGM2  
+**Abstract:** Post-translational modification (PTM) is an important mechanism in modulating a protein's structure and can lead to substantial diversity in biological function. Compared to other forms of PTMs such a...
+
+### Transcriptomic Profiling of MDA-MB-231 Cells Exposed to Boswellia Serrata and 3-O-Acetyl-B-Boswellic Acid; ER/UPR Mediated Programmed Cell Death.
+**Authors:** Mazzio EA, Lewis CA, Soliman KFA  
+**Journal:** Cancer genomics & proteomics (2017)  
+**PMID:** 29109091  
+**Entities:** glutathione, PERK, CHOP, mTOR, ubiquitin  
+**Abstract:** BACKGROUND/AIM: Triple-negative breast cancer (TNBC) is characterized by the absence of hormone receptors (estrogen, progesterone and human epidermal growth factor receptor-2) and a relatively poor pr...
+
+### Transcriptional control of transglutaminase 2 expression in mouse apoptotic thymocytes.
+**Authors:** Sándor K, Daniel B, Kiss B, Kovács F, Szondy Z  
+**Journal:** Biochimica et biophysica acta (2016)  
+**PMID:** 27262403  **DOI:** 10.1016/j.bbagrm.2016.05.011
+**Entities:** cAMP, TGM2, H3K4me3  
+**Abstract:** Transglutaminase 2 (TGM2) is a ubiquitously expressed multifunctional protein, which participates in various biological processes including thymocyte apoptosis. As a result, the transcriptional regula...
+
+### Identification of transglutaminase 2 kinase substrates using a novel on-chip activity assay.
+**Authors:** Jung SH, Kong DH, Jeon HY, Ji SH, Han ET et al.  
+**Journal:** Biosensors & bioelectronics (2016)  
+**PMID:** 27040940  **DOI:** 10.1016/j.bios.2016.03.064
+**Entities:** TGM2  
+**Abstract:** Transglutaminase 2 (TG2) is an enzyme that plays a critical role in a wide variety of cellular processes through its multifunctional activities. TG2 kinase has emerged as an important regulator of apo...
+
+### A1 adenosine receptor-induced phosphorylation and modulation of transglutaminase 2 activity in H9c2 cells: A role in cell survival.
+**Authors:** Vyas FS, Hargreaves AJ, Bonner PL, Boocock DJ, Coveney C et al.  
+**Journal:** Biochemical pharmacology (2016)  
+**PMID:** 27005940  **DOI:** 10.1016/j.bcp.2016.03.016
+**Entities:** TGM2  
+**Abstract:** The regulation of tissue transglutaminase (TG2) activity by the GPCR family is poorly understood. In this study, we investigated the modulation of TG2 activity by the A1 adenosine receptor in cardiomy...
+
+### Mesenchymal stromal cells derived from acute myeloid leukemia bone marrow exhibit aberrant cytogenetics and cytokine elaboration.
+**Authors:** Huang JC, Basu SK, Zhao X, Chien S, Fang M et al.  
+**Journal:** Blood cancer journal (2015)  
+**PMID:** 25860293  **DOI:** 10.1038/bcj.2015.17
+**Entities:** TNF-α, TGM2  
+**Abstract:** Bone marrow-derived mesenchymal stromal cells (BM-MSCs) play a fundamental role in the BM microenvironment (BME) and abnormalities of these cells may contribute to acute myeloid leukemia (AML) pathoge...
+
+### Uncovering protein polyamination by the spermine-specific antiserum and mass spectrometric analysis.
+**Authors:** Yu CH, Chou CC, Lee YJ, Khoo KH, Chang GD  
+**Journal:** Amino acids (2015)  
+**PMID:** 25471600  **DOI:** 10.1007/s00726-014-1879-8
+**Entities:** TGM2  
+**Abstract:** The polyamines spermidine and spermine, and their precursor putrescine, have been shown to play an important role in cell migration, proliferation, and differentiation. Because of their polycationic p...
+
+### The metastatic tumor antigen 1-transglutaminase-2 pathway is involved in self-limitation of monosodium urate crystal-induced inflammation by upregulating TGF-β1.
+**Authors:** Yen JH, Lin LC, Chen MC, Sarang Z, Leong PY et al.  
+**Journal:** Arthritis research & therapy (2015)  
+**PMID:** 25889736  **DOI:** 10.1186/s13075-015-0592-7
+**Entities:** TNF-α, IL-1β, TGM2  
+**Abstract:** INTRODUCTION: Transglutaminase 2 (TG2), a protein crosslinking enzyme with multiple biochemical functions, has been connected to various inflammatory processes. In this study, the involvement of TG2 i...
+
+### A possible role of transglutaminase 2 in the nucleus of INS-1E and of cells of human pancreatic islets.
+**Authors:** Sileno S, D'Oria V, Stucchi R, Alessio M, Petrini S et al.  
+**Journal:** Journal of proteomics (2014)  
+**PMID:** 24291354  **DOI:** 10.1016/j.jprot.2013.11.011
+**Entities:** TGM2  
+**Abstract:** UNLABELLED: Transglutaminase 2 (TG2) is a multifunctional protein with Ca(2+)-dependent transamidating and G protein activity. Previously we reported that the role of TG2 in insulin secretion may invo...
+
+### Human fibroblast matrices bio-assembled under macromolecular crowding support stable propagation of human embryonic stem cells.
+**Authors:** Peng Y, Bocker MT, Holm J, Toh WS, Hughes CS et al.  
+**Journal:** Journal of tissue engineering and regenerative medicine (2012)  
+**PMID:** 22761168  **DOI:** 10.1002/term.1560
+**Entities:** TGM2  
+**Abstract:** Stable pluripotent feeder-free propagation of human embryonic stem cells (hESCs) prior to their therapeutic applications remains a major challenge. Matrigel™ (BD Singapore) is a murine sarcoma-derived...
+
+### TANK-binding kinase 1 (TBK1) controls cell survival through PAI-2/serpinB2 and transglutaminase 2.
+**Authors:** Delhase M, Kim SY, Lee H, Naiki-Ito A, Chen Y et al.  
+**Journal:** Proceedings of the National Academy of Sciences of the United States of America (2012)  
+**PMID:** 22203995  **DOI:** 10.1073/pnas.1119296109
+**Entities:** TNF-α, NF-kB, TGM2  
+**Abstract:** The decision between survival and death in cells exposed to TNF relies on a highly regulated equilibrium between proapoptotic and antiapoptotic factors. The TNF-activated antiapoptotic response depend...
+
+### The transglutaminase 2 gene is aberrantly hypermethylated in glioma.
+**Authors:** Dyer LM, Schooler KP, Ai L, Klop C, Qiu J et al.  
+**Journal:** Journal of neuro-oncology (2011)  
+**PMID:** 20596752  **DOI:** 10.1007/s11060-010-0277-7
+**Entities:** TGM2  
+**Abstract:** Transglutaminase 2 (TG2) is a ubiquitously expressed protein that catalyzes protein/protein crosslinking. Because extracellular TG2 crosslinks components of the extracellular matrix, TG2 is thought to...
+
+### MTA1 coregulation of transglutaminase 2 expression and function during inflammatory response.
+**Authors:** Ghanta KS, Pakala SB, Reddy SD, Li DQ, Nair SS et al.  
+**Journal:** The Journal of biological chemistry (2011)  
+**PMID:** 21156794  **DOI:** 10.1074/jbc.M110.199273
+**Entities:** LPS, TGM2  
+**Abstract:** Although both metastatic tumor antigen 1 (MTA1), a master chromatin modifier, and transglutaminase 2 (TG2), a multifunctional enzyme, are known to be activated during inflammation, it remains unknown ...
+
+### New insights into the functions and localization of nuclear transglutaminase 2.
+**Authors:** Kuo TF, Tatsukawa H, Kojima S  
+**Journal:** The FEBS journal (2011)  
+**PMID:** 22051117  **DOI:** 10.1111/j.1742-4658.2011.08409.x
+**Entities:** TGM2  
+**Abstract:** Transglutaminase 2 (TG2; EC 2.3.2.13) is the most abundantly expressed member of the transglutaminase family and exerts opposing effects on cell growth, differentiation and apoptosis via multiple acti...
+
+### Inhibition of transglutaminase 2 mitigates transcriptional dysregulation in models of Huntington disease.
+**Authors:** McConoughey SJ, Basso M, Niatsetskaya ZV, Sleiman SF, Smirnova NA et al.  
+**Journal:** EMBO molecular medicine (2010)  
+**PMID:** 20665636  **DOI:** 10.1002/emmm.201000084
+**Entities:** Alzheimer, TGM2  
+**Abstract:** Caused by a polyglutamine expansion in the huntingtin protein, Huntington's disease leads to striatal degeneration via the transcriptional dysregulation of a number of genes, including those involved ...
+
+### Déjà vu with a twist: transglutaminases in bioenergetics and transcriptional dysfunction in Huntington's disease.
+**Authors:** Kazemi-Esfarjani P, La Spada AR  
+**Journal:** EMBO molecular medicine (2010)  
+**PMID:** 20730854  **DOI:** 10.1002/emmm.201000092
+**Entities:** Alzheimer, TGM2  
+**Abstract:** The article by McConoughey et al in the current issue of EMBO Molecular Medicine examines the contribution of transglutaminase 2 (TG2) to Huntington's disease (HD) pathogenesis. The authors find that ...
+
+### Tissue transglutaminase regulates matrix metalloproteinase-2 in ovarian cancer by modulating cAMP-response element-binding protein activity.
+**Authors:** Satpathy M, Shao M, Emerson R, Donner DB, Matei D  
+**Journal:** The Journal of biological chemistry (2009)  
+**PMID:** 19324884  **DOI:** 10.1074/jbc.M808331200
+**Entities:** cAMP, TGM2  
+**Abstract:** Tissue transglutaminase 2 (TG2) is overexpressed in epithelial ovarian cancer (EOC) and promotes intraperitoneal metastasis. How TG2 facilitates the spread of EOC is unknown. Here, we show that TG2 re...
+
+### Epigenetic profiling of multidrug-resistant human MCF-7 breast adenocarcinoma cells reveals novel hyper- and hypomethylated targets.
+**Authors:** Chekhun VF, Lukyanova NY, Kovalchuk O, Tryndyak VP, Pogribny IP  
+**Journal:** Molecular cancer therapeutics (2007)  
+**PMID:** 17363502  
+**Entities:** TGM2  
+**Abstract:** The successful treatment of cancer requires a clear understanding of multiple interacting factors involved in the development of drug resistance. Presently, two hypotheses, genetic and epigenetic, hav...
+
+### The La autoantigen is a malignancy-associated cell death target that is induced by DNA-damaging drugs.
+**Authors:** Al-Ejeh F, Darby JM, Brown MP  
+**Journal:** Clinical cancer research : an official journal of the American Association for Cancer Research (2007)  
+**PMID:** 17875783  
+**Entities:** TGM2  
+**Abstract:** PURPOSE: To evaluate the La autoantigen as a target for specific monoclonal antibody (mAb) binding in dead cancer cells after use of DNA-damaging chemotherapy. EXPERIMENTAL DESIGN: In vitro studies of...
+
+### Phosphorylation of histones by tissue transglutaminase.
+**Authors:** Mishra S, Saleh A, Espino PS, Davie JR, Murphy LJ  
+**Journal:** The Journal of biological chemistry (2006)  
+**PMID:** 16407273  
+**Entities:** TGM2  
+**Abstract:** Tissue transglutaminase 2 (TG2) has recently been shown to have intrinsic serine/threonine kinase activity. Since histones are known to be cross-linked by TG2, we investigated whether histones are als...
+
+### Chip-on-beads: flow-cytometric evaluation of chromatin immunoprecipitation.
+**Authors:** Székvölgyi L, Bálint BL, Imre L, Goda K, Szabó M et al.  
+**Journal:** Cytometry. Part A : the journal of the International Society for Analytical Cytology (2006)  
+**PMID:** 16998871  
+**Entities:** TGM2  
+**Abstract:** BACKGROUND: Chromatin immunoprecipitation (ChIP) is a widely used technique for the detection of in vivo DNA-protein interactions underlying epigenetic regulation. The standard readout of ChIP is base...
+
+### Identification of novel target genes by an epigenetic reactivation screen of renal cancer.
+**Authors:** Ibanez de Caceres I, Dulaimi E, Hoffman AM, Al-Saleem T, Uzzo RG et al.  
+**Journal:** Cancer research (2006)  
+**PMID:** 16707423  
+**Entities:** TGM2  
+**Abstract:** Aberrant promoter hypermethylation is a common mechanism for inactivation of tumor suppressor genes in cancer cells. To generate a global profile of genes silenced by hypermethylation in renal cell ca...
+
+### Phage display selection of efficient glutamine-donor substrate peptides for transglutaminase 2.
+**Authors:** Keresztessy Z, Csosz E, Hársfalvi J, Csomós K, Gray J et al.  
+**Journal:** Protein science : a publication of the Protein Society (2006)  
+**PMID:** 17075129  
+**Entities:** Aβ42, catalase, TGM2  
+**Abstract:** Understanding substrate specificity and identification of natural targets of transglutaminase 2 (TG2), the ubiquitous multifunctional cross-linking enzyme, which forms isopeptide bonds between protein...
+
+### Identification and functional clustering of global gene expression differences between human age-related cataract and clear lenses.
+**Authors:** Hawse JR, Hejtmancik JF, Huang Q, Sheets NL, Hosack DA et al.  
+**Journal:** Molecular vision (2003)  
+**PMID:** 14551530  
+**Entities:** ROS, oxidative stress, TGM2  
+**Abstract:** PURPOSE: Age-related cataract is a multi-factorial disease with a poorly understood etiology. Numerous studies provide evidence that the human eye lens has evolved specific regulatory and protective s...
+
+### [Indices of mitotic cell division in sebaceous glands].
+**Authors:** Kinzhibulatova RZh  
+**Journal:** Tsitologiia (1975)  
+**PMID:** 1231098  
+**Entities:** —  
+**Abstract:** The main indices of mitotic cell division in rat sebaceous glands (external auditory meatus and tarsales gl.) were studied autoradiographically using H3-thymidine and with colchicine method. The durat...
+
+
+## Cluster: lupus_biomarkers
+
+### Molecular stratification and transcriptome-guided therapeutics in systemic lupus erythematosus with insufficient treatment response.
+**Authors:** Beretta L, Chan CWS, Moysidou GS, Nöthling DM, Ainatzoglou A et al.  
+**Journal:** Journal of autoimmunity (2026)  
+**PMID:** 41570368  **DOI:** 10.1016/j.jaut.2026.103525
+**Entities:** SLE  
+**Abstract:** Insufficient treatment response is common in systemic lupus erythematosus (SLE) and may be associated with progressive organ damage, yet the molecular underpinnings of treatment resistance remain elus...
+
+### Longitudinal multiomic and spatial transcriptomic profiling of lupus nephritis progression in a murine model.
+**Authors:** Patino-Martinez E, Hajihosseini M, Hanata N, Jiang K, Oguz C et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2026)  
+**PMID:** 42152612  **DOI:** 10.1093/jimmun/vkag100
+**Entities:** ROS, oxidative stress, Nrf2, HO-1, SLE  
+**Abstract:** Lupus nephritis (LN), a severe manifestation of systemic lupus erythematosus, is characterized by progressive renal inflammation and tissue injury. To define molecular mechanisms underlying LN progres...
+
+### Mapping the plasma proteomic architecture of systemic lupus erythematosus.
+**Authors:** Leung GH, Bottomley C, Buang N, Maughan RT, Whittle BJ et al.  
+**Journal:** JCI insight (2026)  
+**PMID:** 42228421  **DOI:** 10.1172/jci.insight.206938
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a heterogeneous systemic autoimmune disease, yet the molecular basis underlying this variability remains incompletely understood. We profiled the plasma proteome ...
+
+### Identifying novel biomarkers for systemic lupus erythematosus associated with macrophage activation syndrome.
+**Authors:** Pei Y, Zhou Y, Yang F, Cao L, Yao R et al.  
+**Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2026)  
+**PMID:** 41689999  **DOI:** 10.1016/j.biopha.2026.119101
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Macrophage activation syndrome (MAS) represents a subtype of hemophagocytic lymphohistiocytosis (HLH) associated with autoimmune diseases. Systemic lupus erythematosus (SLE) is one of the m...
+
+### Machine learning reveals sex-biased platelet-associated molecular signatures in systemic lupus erythematosus.
+**Authors:** Li S, Ouyang H, Cui T, Lin J, Wu K et al.  
+**Journal:** Immunology letters (2026)  
+**PMID:** 41506349  **DOI:** 10.1016/j.imlet.2026.107136
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Autoimmune diseases (ADs) demonstrate a higher prevalence in women than men. Systemic Lupus Erythematosus (SLE) stands out among multiple ADs as an extreme case of the imbalanced sex ratio...
+
+### Single-cell sequencing-based analysis of CD4 + T-cell and B-cell heterogeneity in patients with lupus nephritis.
+**Authors:** Cheng LL, Tang ZF, Li M, Chen JJ, Shang SS et al.  
+**Journal:** BMC medical genomics (2026)  
+**PMID:** 41540405  **DOI:** 10.1186/s12920-025-02277-3
+**Entities:** MALAT1, SLE, interferon-alpha  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is a prevalent chronic autoimmune disorder that can affect various organs and tissues throughout the body, with the kidneys being the most commonly involv...
+
+### A stronger type I interferon signature distinguishes ANCA-associated vasculitis phenotypes and predicts kidney prognosis.
+**Authors:** Brilland B, Despré M, Khatri R, Quéméneur T, Vandenbussche C et al.  
+**Journal:** Kidney international (2026)  
+**PMID:** 40935134  **DOI:** 10.1016/j.kint.2025.07.034
+**Entities:** SLE, interferon-alpha  
+**Abstract:** INTRODUCTION: Anti-neutrophil cytoplasmic antibody (ANCA)-associated vasculitis (AAV) causes severe multisystemic organ damage. The main phenotypes, microscopic polyangiitis (MPA) and granulomatosis w...
+
+### Platelets as immune sensors: monitoring immune dynamics and diagnosing disease states across multiple disorders.
+**Authors:** Zheng L, Feng D, Wu Y, Liang W, Chen J et al.  
+**Journal:** EBioMedicine (2026)  
+**PMID:** 41719795  **DOI:** 10.1016/j.ebiom.2026.106174
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Beyond their classical roles in haemostasis and thrombosis, platelets have been recognised as active regulators of immune responses. However, whether platelets can function as immune senso...
+
+### Expression characteristics of C-reactive protein in autoimmune diseases and their complications.
+**Authors:** Yang Q, Luo Y, Luo Y, Zeng L, Sun L  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42199431  **DOI:** 10.3389/fimmu.2026.1831536
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Autoimmune diseases involve disruptions in immune tolerance, persistent systemic inflammation, and progressive multi-organ involvement, with increasing global prevalence. Accurate predicti...
+
+### Multi-Omic Profiling Reveals Immune Cell Priming Signature Linked to Lupus Prognosis.
+**Authors:** Smith MA, Sinibaldi D, Rahman S, Chiang CC, Hansen AM et al.  
+**Journal:** Arthritis & rheumatology (Hoboken, N.J.) (2026)  
+**PMID:** 41733120  **DOI:** 10.1002/art.70105
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is a multiorgan disease with widespread immune dysregulation and significant unmet clinical need. Blood-based gene expression studies have advanced our un...
+
+### CD163: a potential biomarker for lupus nephritis activity.
+**Authors:** Gürel E, Çinar S, Hürdogan Ö, Özlük Y, Kemeç G et al.  
+**Journal:** Lupus science & medicine (2026)  
+**PMID:** 42575521  **DOI:** 10.1136/lupus-2026-002166
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: CD163 is a macrophage-associated scavenger receptor shed during inflammatory activation, resulting in measurable soluble CD163 in serum (s) and urine (u). Elevated levels have been reporte...
+
+### Advancing lupus nephritis research through multi-omics and predictive modeling.
+**Authors:** Mou L, Lu Y, Wu Z, Pu Z  
+**Journal:** Innate immunity (2026)  
+**PMID:** 42041246  **DOI:** 10.1177/17534259261426818
+**Entities:** SLE  
+**Abstract:** IntroductionLupus nephritis (LN) is characterized by significant heterogeneity and a complex pathophysiology, which traditional methods struggle to fully resolve. Advanced multi-omics approaches are e...
+
+### Integrated bioinformatics reveals tubulointerstitial immune microenvironment signatures and machine learning-driven prognostication of clinical treatment response in lupus nephritis.
+**Authors:** Ke J, Gu G, Ni W, He J, Zeng Z et al.  
+**Journal:** Autoimmunity (2026)  
+**PMID:** 41928442  **DOI:** 10.1080/08916934.2026.2652037
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) represents the most severe renal manifestation of systemic lupus erythematosus (SLE), contributing to significant morbidity. While current assessments focus on glomerular patholog...
+
+### Frailty phenotype, genetic risk and long-term incident systemic lupus erythematosus risk: Insights from the UK Biobank study integrated with multi-omics analysis.
+**Authors:** Deng P, Yan S, Lu J  
+**Journal:** Clinical medicine (London, England) (2026)  
+**PMID:** 42242571  **DOI:** 10.1016/j.clinme.2026.100598
+**Entities:** aging, SLE  
+**Abstract:** BACKGROUND: Frailty, a marker of biological ageing and reduced physiological reserve, is linked to many chronic conditions, yet its role in the development of systemic lupus erythematosus (SLE) remain...
+
+### Whole blood transcriptome profiling in patients treated with deucravacitinib and novel mechanistic insights into TYK2 inhibition in lupus: results from a post hoc analysis of the PAISLEY SLE phase 2 trial.
+**Authors:** Vital E, Wu C, Kahlenberg JM, Arriens C, Crow MK et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 42115051  **DOI:** 10.1016/j.ard.2026.02.007
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To further understand the mechanism of action of deucravacitinib, an oral, selective tyrosine kinase 2 inhibitor, in patients with systemic lupus erythematosus (SLE) in the phase 2 PAISLEY...
+
+### Serum and Urine S100A8 as a New Biomarker of Lupus Nephritis.
+**Authors:** Sayed GK, Hussein AM, Muhammad DM, Salah L, Abdelhadi M  
+**Journal:** Annals of African medicine (2026)  
+**PMID:** 41439532  **DOI:** 10.4103/aam.aam_429_25
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a common manifestation of systemic lupus erythematosus (SLE) requiring reliable biomarkers for diagnosis and monitoring. This study set out to assess serum and urinary S100A8 a...
+
+### Single-cell RNA-seq reveals a persistent interferon signature in immune cells from systemic lupus erythematosus patients with high versus low polygenic risk scores despite antimalarial treatment.
+**Authors:** Sayadi A, Eloranta ML, Oparina N, Wallgren M, Skoglund E et al.  
+**Journal:** Journal of autoimmunity (2026)  
+**PMID:** 42119160  **DOI:** 10.1016/j.jaut.2026.103575
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Patients with Systemic lupus erythematosus (SLE) who carry a high genetic burden often experience more severe disease. To understand the molecular consequences of polygenic risk, we analyz...
+
+### Neutrophil transcriptomics in SLE reveals intrinsic disease signatures, shared ex vivo adaptation, and transcriptional reset after CAR T-cell therapy.
+**Authors:** Dehdashtian E, Hu G, Whiteman L, Islam MT, Gallucci S et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 41850942  **DOI:** 10.1016/j.ard.2026.02.013
+**Entities:** SLE, LPS  
+**Abstract:** OBJECTIVES: Systemic lupus erythematosus (SLE) is an autoimmune disease characterised by dysregulation of the adaptive and innate immunity. This study aimed to identify transcriptomic differences in n...
+
+### Type I interferon endotypes drive divergent clinical trajectories in childhood-onset SLE uncovered through a novel systems immunology approach.
+**Authors:** Cross H, Peng J, McDonnell T, Goulden B, Cheema F et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 41539892  **DOI:** 10.1016/j.ard.2025.12.011
+**Entities:** Simoa, Olink, SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Childhood-onset systemic lupus erythematosus (cSLE) is a severe autoimmune disease with significant morbidity and enhanced type I interferon (IFN-I) signalling, potentially contributing to...
+
+### Daratumumab monotherapy reverses the immune and pro-fibrotic profiles in refractory lupus nephritis patients: a pilot case study.
+**Authors:** Roccatello D, Barinotti A, Radin M, Cecchi I, Rubini E et al.  
+**Journal:** Journal of autoimmunity (2026)  
+**PMID:** 41477970  **DOI:** 10.1016/j.jaut.2025.103520
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Refractory lupus nephritis (LN) poses a significant clinical challenge in the management of systemic lupus erythematosus (SLE) due to its resistance to conventional immunosuppressive therapies. This s...
+
+### Bioinformatics analysis identifies biomarkers associated with T-cell depletion in systemic lupus erythematosus.
+**Authors:** Yang L, Gao W, Yang L, Liu X  
+**Journal:** Medicine (2026)  
+**PMID:** 42216358  **DOI:** 10.1097/MD.0000000000049016
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic autoimmune disease that affects multiple organ systems. In SLE, T-cell subsets are closely associated with autoimmunity and organ inflammation. Detectin...
+
+### Elevated type I interferon signature in patients with chronic granulomatous disease.
+**Authors:** Aggarwal R, Vignesh P, Dod A, Vinay K, Sharma S et al.  
+**Journal:** Clinical and experimental immunology (2026)  
+**PMID:** 41559882  **DOI:** 10.1093/cei/uxag003
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Chronic granulomatous disease (CGD) patients develop repeated infections and inflammatory complications. Underlying pathogenesis of hyperinflammation in CGD is not clearly characterized. To assess typ...
+
+### Deep profiling of lupus nephritis kidneys reveals dynamic changes in myeloid cells associated with disease progression.
+**Authors:** Hoover PJ, Eisenhaure TM, Hodgin J, Apruzzese W, Mears J et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 42055919  **DOI:** 10.1016/j.ard.2026.03.004
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Lupus nephritis (LN) is a common, potentially fatal manifestation of systemic lupus erythematosus. We aimed to gain new insights into the immune responses underlying LN and their relation ...
+
+### Progression from at-risk state to clinical and severe systemic lupus erythematosus involves molecular dysregulations potentially reversible by biologics: implications for early diagnosis and treatment.
+**Authors:** Papanikolaou S, Emmanouilidou E, Adamichou C, Kalogiannaki E, Nikolopoulos D et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 41792021  **DOI:** 10.1016/j.ard.2026.02.003
+**Entities:** SLE, TLR  
+**Abstract:** OBJECTIVES: Understanding the molecular events underlying systemic lupus erythematosus (SLE) onset and progression can facilitate early intervention strategies. We explored transcriptomic changes duri...
+
+### Cross-tissue integrative transcriptomic and multimodal analyses suggest shared immune signatures linking lupus nephritis and cutaneous lupus erythematosus.
+**Authors:** Li M, Song C, Wang Z, Yuan H, Zhang Z et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 41816342  **DOI:** 10.3389/fimmu.2026.1716516
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: Lupus nephritis (LN) and cutaneous lupus erythematosus (CLE) are major organ manifestations of systemic lupus erythematosus (SLE), imposing significant health and economic burdens due to t...
+
+### Integrated bioinformatics and clinical validation reveals PRDX6 as a mitochondrial hub gene in systemic lupus erythematosus.
+**Authors:** Liu X, Xiao Y, Deng Y, Chen J, Peng T et al.  
+**Journal:** Clinical rheumatology (2026)  
+**PMID:** 41495309  **DOI:** 10.1007/s10067-025-07860-8
+**Entities:** ROS, oxidative stress, SLE  
+**Abstract:** OBJECTIVES: Peroxiredoxin 6 (PRDX6), a potent antioxidant enzyme, has garnered considerable interest for its potential involvement in inflammatory diseases. However, the relationship between PRDX6 and...
+
+### Treatment nonresponders in lupus nephritis characteristically exhibit persistent type I interferon signalling in monocytes: a longitudinal single-cell transcriptomic analysis.
+**Authors:** Kim WJ, Lee HS, Bang SY, Joo YB, Kang BK et al.  
+**Journal:** Annals of the rheumatic diseases (2026)  
+**PMID:** 41484050  **DOI:** 10.1016/j.ard.2025.12.002
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: We aimed to characterise the dynamic transcriptional changes associated with treatment responses in lupus nephritis (LN) through longitudinal single-cell RNA sequencing analysis of periphe...
+
+### Elevated interleukin-6 levels predict short-term flare in systemic lupus erythematosus.
+**Authors:** Gracia Tello BDC, García-Bruñén JM, Corredor L, Allue Fantova N, Calvo Beguería EM et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42183268  **DOI:** 10.3389/fimmu.2026.1825342
+**Entities:** IL-6, SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is characterized by fluctuating activity and unpredictable flares that contribute to cumulative organ damage. Biomarkers capable of identifying patients ...
+
+### Single-cell sequencing in systemic lupus erythematosus.
+**Authors:** Yu A, Wu J, Zhu D, Lin X, Ren Y et al.  
+**Journal:** Lupus (2026)  
+**PMID:** 42234448  **DOI:** 10.1177/09612033261458583
+**Entities:** SLE  
+**Abstract:** BackgroundSystemic lupus erythematosus (SLE) is a complex autoimmune disease characterized by heterogeneous clinical manifestations and multi-organ involvement. Current understanding of SLE pathogenes...
+
+### Serum levels of APRIL, BAFF, and IL-10 in systemic lupus erythematosus have limited utility as biomarkers for disease activity or flare prediction.
+**Authors:** Rybka G, Dziedzic R, Węglarczyk K, Milewski M, Siwiec-Koźlik A et al.  
+**Journal:** Clinical rheumatology (2026)  
+**PMID:** 41243077  **DOI:** 10.1007/s10067-025-07779-0
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by dysregulated innate and adaptive immune responses. However, data on immunologic disturbances in SLE fl...
+
+### Unveiling the role of abnormal copper metabolism in systemic lupus erythematosus.
+**Authors:** Chen Z, Yan S, Deng C, Wang W, Guo Y et al.  
+**Journal:** Journal of autoimmunity (2026)  
+**PMID:** 42669218  **DOI:** 10.1016/j.jaut.2026.103614
+**Entities:** SLE, MRL/lpr  
+**Abstract:** OBJECTIVE: Metabolic dysregulation is increasingly implicated in systemic lupus erythematosus (SLE). Given the crucial role of copper (Cu) in immunity, its specific metabolic alterations in SLE remain...
+
+### Identification of key programmed cell death genes-necroptosis-related genes in systemic lupus erythematosus.
+**Authors:** Wang L, Li Y, Liu X, Song S, Han Y et al.  
+**Journal:** Clinical and experimental medicine (2026)  
+**PMID:** 42001335  **DOI:** 10.1007/s10238-026-02144-0
+**Entities:** IL-1β, SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a heterogeneous autoimmune disease with challenging early diagnosis. Aberrant programmed cell death (PCD) is critical in SLE pathogenesis. This study aimed to ide...
+
+### Serum RNASE1 as a biomarker for disease activity and lupus nephritis in systemic lupus erythematosus.
+**Authors:** Xiao J, Li H, Wang J, Wang R, Jin F et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 41993198  **DOI:** 10.3389/fimmu.2026.1790455
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is a heterogeneous autoimmune disease characterized by autoantibody production and immune complex-mediated organ damage, frequently involving the kidne...
+
+### The Multi-Omics Landscape of Enzymatic Alterations in Systemic Lupus Erythematosus.
+**Authors:** Zhou L, Zhang Q, Zhang W, Dai Y  
+**Journal:** Proteomics. Clinical applications (2026)  
+**PMID:** 42717737  **DOI:** 10.1002/prca.70056
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is an autoimmune disease closely associated with enzyme dysfunction, yet its underlying molecular mechanisms remain incompletely understood. This study ai...
+
+### T cell, M2 macrophage infiltration and collagen, fibronectin, VCAM-1 expression portend poor outcome in lupus nephritis.
+**Authors:** Tay SH, Louis Sam Titus ASC, Maruvada V, Lee BTK, Chan GC et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42656727  **DOI:** 10.3389/fimmu.2026.1802673
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Despite advances in lupus nephritis (LN) management, its heterogenous nature poses challenges in predicting treatment response. Multiplexed spatial proteomics offers a potential solution...
+
+### Plasma exosome lncRNA panel as a non-invasive biomarker for molecular diagnosis of systemic lupus erythematosus.
+**Authors:** Li Z, Wan S, Li X, Yang H, Lv K et al.  
+**Journal:** Clinical and experimental medicine (2026)  
+**PMID:** 42177684  **DOI:** 10.1007/s10238-026-02180-w
+**Entities:** SLE  
+**Abstract:** Exosome-derived long non-coding RNAs (lncRNAs) have emerged as promising diagnostic biomarkers in various diseases. However, their diagnostic potential in systemic lupus erythematosus (SLE) remains la...
+
+### Unraveling SLAN+/- monocytes transcriptomics in lupus and extracellular vesicles effects.
+**Authors:** Losada PX, Villatoro-García JA, Jaramillo J, Serrato L, Álvarez K et al.  
+**Journal:** Immunobiology (2026)  
+**PMID:** 41547194  **DOI:** 10.1016/j.imbio.2025.153153
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Lupus Nephritis (LN) is a common and serious complication in patients with Systemic Lupus Erythematosus (SLE), an immune complex-mediated disease. Extracellular Vesicles (EVs) can carry aut...
+
+### Circulating long non-coding RNAs as diagnostic markers of lupus nephritis and 5-year follow-up disease flares.
+**Authors:** Flores-Chova A, Martinez-Arroyo O, Mendez-Debaets M, Escriva L, Ortega A et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42614356  **DOI:** 10.3389/fimmu.2026.1716331
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Emerging evidence underscores the pivotal role of long non-coding RNAs (lncRNAs) as epigenetic regulators in the immunopathogenesis of systemic lupus erythematosus (SLE). There is a paucit...
+
+### Role of IFIT1 and IFIT3 in systemic lupus erythematosus: modeling a diagnosis and exploring immune regulation.
+**Authors:** Huang L, Shi J  
+**Journal:** Clinical and experimental medicine (2026)  
+**PMID:** 42678612  **DOI:** 10.1007/s10238-026-02265-6
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a complex autoimmune disorder characterized by multi-organ involvement and a protracted clinical course. Current diagnostic strategies, which rely heavily on clin...
+
+### A Staged Whole-Blood Transcriptomic Framework Identifies a Compact Myeloid-Lymphoid Activity Score in Systemic Lupus Erythematosus.
+**Authors:** Zhang C, Pang L, Zhu Z, Wang J, Huang C  
+**Journal:** Genes (2026)  
+**PMID:** 42353822  **DOI:** 10.3390/genes17060663
+**Entities:** SLE  
+**Abstract:** BACKGROUND/OBJECTIVES: Peripheral-blood transcriptomic profiling can capture molecular heterogeneity in systemic lupus erythematosus (SLE), but discovery-stage signatures often show limited transporta...
+
+### Integrative transcriptomic and systems biology analysis of public SLE datasets identifies immune regulatory pathways.
+**Authors:** Saleem K, Paracha RZ, Khalid L, Manzoor A, Nisar M et al.  
+**Journal:** Journal of computer-aided molecular design (2026)  
+**PMID:** 42295464  **DOI:** 10.1007/s10822-026-00837-y
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a multifactorial autoimmune disease characterised by loss of immune tolerance and chronic inflammation, but its molecular pathogenesis remains incompletely unders...
+
+### E2F2 and TFDP1 as novel systemic lupus erythematosus (SLE) diagnostic markers and therapeutic targets based on machine learning and experimental study.
+**Authors:** Pan Q, Yu X, Zhu J, Zheng X  
+**Journal:** Hereditas (2026)  
+**PMID:** 42108498  **DOI:** 10.1186/s41065-026-00687-6
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease influenced by multiple genetic and environmental factors.. This study used bioinformatics to identify new diagnostic biom...
+
+### Machine learning-driven discovery of STAT1 and TRIM22 as immune biomarkers for lupus nephritis: translational insights into diagnosis and pathogenesis.
+**Authors:** Deng J, Zhang Z, Lai Y, Chen J, Ma X et al.  
+**Journal:** Scientific reports (2026)  
+**PMID:** 41714378  **DOI:** 10.1038/s41598-026-41028-x
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a severe manifestation of systemic lupus erythematosus and a major cause of renal dysfunction, while reliable non-invasive biomarkers remain limited. Transcriptomic data from t...
+
+### Expression of VISTA on peripheral blood mononuclear cells in Systemic lupus erythematosus: association with disease activity and treatment status.
+**Authors:** Enteshari-Moghaddam A, Abolhasan R, Motevasseli M, Fouladi N, Eterafi M et al.  
+**Journal:** Clinical and experimental medicine (2026)  
+**PMID:** 42479216  **DOI:** 10.1007/s10238-026-02254-9
+**Entities:** chloroquine, SLE, hydroxychloroquine, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a heterogeneous autoimmune disease characterized by autoantibody production and multi-organ involvement due to dysregulated immune responses. Ongoing research aim...
+
+### Peripheral Blood Neutrophil-to-Lymphocyte Ratio Combined With Fibrinogen-to-Albumin Ratio Assists in Identifying Systemic Lupus Erythematosus Activity and Lupus Nephritis.
+**Authors:** Wang S, Xue Y, Zhou L  
+**Journal:** APMIS : acta pathologica, microbiologica, et immunologica Scandinavica (2026)  
+**PMID:** 42674558  **DOI:** 10.1111/apm.70247
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** This retrospective study explored the relationship of serum neutrophil-to-lymphocyte ratio (NLR) and fibrinogen-to-albumin ratio (FAR) with disease activity and lupus nephritis (LN) in systemic lupus ...
+
+### Natural killer cells as biomarkers for disease activity, lupus nephritis, and time to remission in treatment-naïve childhood-onset systemic lupus erythematosus: a cohort study.
+**Authors:** Luo T, Gao S, Zhang T, Li T, Peng S et al.  
+**Journal:** Pediatric rheumatology online journal (2026)  
+**PMID:** 41803873  **DOI:** 10.1186/s12969-026-01204-9
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: Adaptive immunity is well-established in lupus pathogenesis, yet the clinical significance of innate immune components, particularly natural killer (NK) cells, remains underexplored. This ...
+
+### Molecular endotyping in systemic lupus erythematosus: an integrative framework toward precision therapy.
+**Authors:** Terajima Y, Matsumoto Y, Nawachi S, Asano Y, Hayashi K et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42973874  **DOI:** 10.3389/fimmu.2026.1959612
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a clinically defined syndrome arising from heterogeneous and dynamically interacting molecular programs. Recent transcriptomic, single-cell, spatial, and function...
+
+### Subsets of Patients With Lupus Identified by Gene Expression Profiles Exhibit Differential Clinical Responsiveness to Baricitinib.
+**Authors:** Bachali P, Grammer A, Lipsky PE  
+**Journal:** Arthritis & rheumatology (Hoboken, N.J.) (2026)  
+**PMID:** 41870013  **DOI:** 10.1002/art.70130
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: Baricitinib is a JAK1 inhibitor that showed efficacy in patients with systemic lupus erythematosus (SLE) in a phase 2 study but failed to meet the primary endpoint in phase 3 trials. To und...
+
+### IDEAL-Age: an interpretable deep learning framework for single-cell resolution profiling of immunological aging.
+**Authors:** Xu Y, Luo Z, He K, Zhang F, Zhang Y et al.  
+**Journal:** Genome biology (2026)  
+**PMID:** 42503507  **DOI:** 10.1186/s13059-026-04188-7
+**Entities:** aging, SLE  
+**Abstract:** Immunosenescence increases susceptibility to infection and reduces vaccine responsiveness, yet bulk transcriptomic clocks obscure the cellular heterogeneity underlying this process. Here, we present I...
+
+### SLA and DDX60L as potential diagnostic biomarkers for subclinical atherosclerosis in systemic lupus erythematosus: a transcriptomic and clinical validation study.
+**Authors:** Huang Y, Liu W, Yang X, Wang H, Chen J et al.  
+**Journal:** Clinical rheumatology (2026)  
+**PMID:** 42154423  **DOI:** 10.1007/s10067-026-08163-2
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) patients face a 5-tenfold increased risk of atherosclerosis (AS), with subclinical lesions often progressing asymptomatically until life-threatening card...
+
+### Disease-activity-linked complement-coagulation interactions and persistent platelet activation in treatment-naïve systemic lupus erythematosus.
+**Authors:** Larsen ML, Demir F, Langkilde HZ, Linge P, Grenmyr E et al.  
+**Journal:** Journal of autoimmunity (2026)  
+**PMID:** 42715859  **DOI:** 10.1016/j.jaut.2026.103615
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Thrombosis is a major cause of morbidity and mortality in systemic lupus erythematosus (SLE). Although multiple prothrombotic pathways have been identified, most have been studied individu...
+
+### Predictive value of interferon regulatory factor 5 nuclear translocation in B cells for disease activity and flare in systemic lupus erythematosus: A prospective observational cohort study.
+**Authors:** Kanayama Y, Ban T, Sato GR, Arinuma Y, Matsueda Y et al.  
+**Journal:** Modern rheumatology (2026)  
+**PMID:** 41823707  **DOI:** 10.1093/mr/roag024
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: This study aimed to determine whether interferon regulatory factor 5 (IRF5) activation and its temporal dynamics in immune cells correlate with disease activity and flares in patients with...
+
+### DIA proteomics of FFPE renal biopsies reveals two molecular subtypes of lupus nephritis and identifies APOL1 as candidate biomarker for stratification.
+**Authors:** Wang L, Wang W, Hao Y, Chen L, Qi C et al.  
+**Journal:** Lupus science & medicine (2026)  
+**PMID:** 42629145  **DOI:** 10.1136/lupus-2026-002123
+**Entities:** SLE, lysosome  
+**Abstract:** INTRODUCTION: Lupus nephritis (LN) exhibits substantial clinical and pathological heterogeneity. We aimed to define proteomics-based molecular subtypes of LN and identify candidate biomarkers for subt...
+
+### Molecular characterisation of telitacicept response phenotypes in systemic lupus erythematosus: an exploratory integrated transcriptome and B-cell receptor repertoire profiling study.
+**Authors:** Chen M, Wang W, Cheng Y, Tang Y  
+**Journal:** Journal of translational medicine (2026)  
+**PMID:** 42316250  **DOI:** 10.1186/s12967-026-08467-6
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Telitacicept, a dual BAFF/APRIL inhibitor, has shown clinical efficacy in systemic lupus erythematosus (SLE), but the underlying molecular mechanisms remain incompletely understood. METHOD...
+
+### Mechanistic study of compound Muniziqi granule on lupus nephritis in MRL/lpr mice: insights from transcriptomics and experimental validation.
+**Authors:** Zhang J, Wang Y, Gong C, Tabushi N, Cui T et al.  
+**Journal:** Lupus science & medicine (2026)  
+**PMID:** 41775494  **DOI:** 10.1136/lupus-2025-001821
+**Entities:** TNF-α, SLE, MRL/lpr  
+**Abstract:** BACKGROUND: Lupus nephritis (LN) is a severe and prevalent complication of SLE. Compound Muniziqi granule (CMG), a traditional remedy, is commonly used to treat immune system-related disorders. Howeve...
+
+### Cannabinoid receptor expression profiling in lymphocyte subsets reveals clinically relevant immune patterns in SLE.
+**Authors:** Rosero AM, Rios-Serna LJ, Cañas CA  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42317352  **DOI:** 10.3389/fimmu.2026.1848747
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: This study aimed to determine the expression of cannabinoid receptors in lymphocytes from patients with systemic lupus erythematosus (SLE) compared with healthy controls, and to evaluate...
+
+### Assessing the translational relevance of specific molecular pathways in spontaneous lupus mouse models.
+**Authors:** Rivas-Torrubia M, Morell M, Makowska Z, Kageyama J, Bosshard A et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42212163  **DOI:** 10.3389/fimmu.2026.1823650
+**Entities:** SLE, TLR, anti-dsDNA, MRL/lpr  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a complex autoimmune disease characterized by loss of self-tolerance, causing inflammation and tissue damage in multiple organs. Although animal model...
+
+### Identifying Systemic Lupus Erythematosus From Serum Proteomic Profiles Using Machine Learning and Genetic Risk Stratification.
+**Authors:** Hocaoǧlu M, Das J, Sawalha AH  
+**Journal:** Arthritis & rheumatology (Hoboken, N.J.) (2026)  
+**PMID:** 41884878  **DOI:** 10.1002/art.70156
+**Entities:** SOD, SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVE: Proteome-wide risk models for lupus remain underexplored. We developed classification models to identify lupus from serum proteomic profiles. METHODS: Patients with lupus and individuals wi...
+
+### Type I interferon signature strength correlates with alloimmunization-associated transcriptomic programs in systemic lupus erythematosus: A multi-cohort analysis.
+**Authors:** Yoo J  
+**Journal:** PloS one (2026)  
+**PMID:** 42743348  **DOI:** 10.1371/journal.pone.0347443
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Red blood cell (RBC) alloimmunization is a clinically significant complication in transfused patients whose immunological determinants remain incompletely understood. Type I interferon (IFN-I) signali...
+
+### Exploring the NETosis-associated immune microenvironment in lupus nephritis: Identification of hub genes, molecular subtypes, and potential diagnostic biomarkers.
+**Authors:** Chen S, Wang L, Chen T, Pan P, Tang Y et al.  
+**Journal:** Biochemical and biophysical research communications (2026)  
+**PMID:** 43038752  **DOI:** 10.1016/j.bbrc.2026.154883
+**Entities:** ROS, SLE, TLR  
+**Abstract:** BACKGROUND: Neutrophil extracellular traps (NETs) have been implicated in immune dysregulation in lupus nephritis (LN). However, the expression patterns and potential regulatory roles of NETosis-assoc...
+
+### T Cell Plasticity in Systemic Lupus Erythematosus Revealed by Large-Scale T Cell Receptor Repertoire and Transcriptome Studies.
+**Authors:** Nagafuchi Y, Nakano M, Lagattuta KA, Ota M, Hatano H et al.  
+**Journal:** Arthritis & rheumatology (Hoboken, N.J.) (2026)  
+**PMID:** 42101025  **DOI:** 10.1002/art.70218
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: We aimed to characterize CD4+ T cell plasticity in human systemic lupus erythematosus (SLE) by leveraging T cell receptor (TCR) repertoire features as markers of prior lineage states, integ...
+
+### The limited clinical utility of neutrophil-to-lymphocyte ratio in systemic lupus erythematosus: A meta-analysis with external validation.
+**Authors:** Du J, Tu X, He M, Zuo Y, Chen L et al.  
+**Journal:** Human immunology (2026)  
+**PMID:** 41650750  **DOI:** 10.1016/j.humimm.2026.111683
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To evaluate the diagnostic and discriminative value of the neutrophil-to-lymphocyte ratio (NLR) in systemic lupus erythematosus (SLE). METHODS: A meta-analysis was conducted using literatur...
+
+### MX2 and IRF7 are Associated With Disease Activity and Renal Involvement in Systemic Lupus Erythematosus: An Exploratory Study.
+**Authors:** Zhang F, Huang Y, Liu H, Zhang Y, Li Z et al.  
+**Journal:** Journal of immunology research (2026)  
+**PMID:** 42504115  **DOI:** 10.1155/jimr/8603997
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) has multiple phenotypes, one of which is lupus nephritis (LN), a very serious complication with a high mortality rate. Patients with LN may require diffe...
+
+### ISG15 links type I interferon pathway to cardiovascular risk in systemic lupus erythematosus.
+**Authors:** Wang C, Liu X, Fu X, Yu X, Li M et al.  
+**Journal:** Clinical and experimental medicine (2026)  
+**PMID:** 42988976  **DOI:** 10.1007/s10238-026-02275-4
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Patients with systemic lupus erythematosus (SLE) have significantly increased cardiovascular risk, and atherosclerosis (AS) is a major cause of long-term mortality. However, whether SLE-specific immun...
+
+### Urine Afamin as a biomarker of lupus nephritis.
+**Authors:** Lin S, Du M, Wang J, Lai P, Yao G et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41394867  **DOI:** 10.3389/fimmu.2025.1696288
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: The association between various biomarkers and the risk of lupus nephritis (LN) has been extensively investigated. However, a dearth of readily available, specific, and sensitive diagnostic...
+
+### Enhanced B cell and complement cascade gene signatures in patients with neuropsychiatric systemic lupus erythematosus.
+**Authors:** Nikolopoulos D, Sentis G, Kitsios I, Garantziotis P, Kapsala N et al.  
+**Journal:** Annals of the rheumatic diseases (2025)  
+**PMID:** 40348638  **DOI:** 10.1016/j.ard.2025.04.006
+**Entities:** IL-6, SLE, CNS lupus, autophagy  
+**Abstract:** OBJECTIVES: The management of neuropsychiatric systemic lupus erythematosus (NPSLE) remains challenging because of clinical heterogeneity and the complexity of pathophysiologic mechanisms involved. We...
+
+### Responsiveness of systemic lupus erythematosus subjects to iberdomide based on molecular endotypes.
+**Authors:** Bachali P, Daamen A, Korish S, Hu Y, Schafer P et al.  
+**Journal:** Annals of the rheumatic diseases (2025)  
+**PMID:** 40021405  **DOI:** 10.1016/j.ard.2025.01.044
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Iberdomide is a cereblon E3-ligase modulator that promotes proteasomal degradation of the transcription factors Ikaros (IKZF1) and Aiolos (IKZF3) and was shown to be efficacious among subj...
+
+### Exploring differential gene expression and biomarker potential in systemic lupus erythematosus: a retrospective study.
+**Authors:** Xiao J, Luo Y, Duan L, Mao X, Jin L et al.  
+**Journal:** PeerJ (2025)  
+**PMID:** 40949741  **DOI:** 10.7717/peerj.19891
+**Entities:** IL-6, TNF-α, SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by inflammation and immune-mediated multi-organ system damage, accompanied by clinical manifestations such ...
+
+### Deciphering the transcriptomic landscape of systemic lupus erythematosus-associated pulmonary arterial hypertension.
+**Authors:** Li Y, Qian J, Deng X, Ma L, Yuan Q et al.  
+**Journal:** Respiratory research (2025)  
+**PMID:** 40102939  **DOI:** 10.1186/s12931-025-03169-x
+**Entities:** IL-6, SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune disease that involves multi-organ damage. Pulmonary arterial hypertension (PAH) is one of the life-threatening complications of SLE. The...
+
+### Dried blood spot proteome identifies subclinical interferon signature in neonates with type I interferonopathy.
+**Authors:** Nihira H, Nakajima D, Izawa K, Kawashima Y, Shibata H et al.  
+**Journal:** The Journal of allergy and clinical immunology (2025)  
+**PMID:** 40319946  **DOI:** 10.1016/j.jaci.2025.04.025
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: Type I interferonopathy is characterized by aberrant upregulation of type I interferon signaling. The mRNA interferon signature is a useful marker for activation of the interferon pathway ...
+
+### Single-cell transcriptomic analysis reveals T cell heterogeneity and metabolic reprogramming in human immune-mediated glomerulonephritis.
+**Authors:** Qing J, Zhao Y, Cheungpasitporn W, Miao J, Thongprayoon C et al.  
+**Journal:** Autoimmunity (2025)  
+**PMID:** 41241792  **DOI:** 10.1080/08916934.2025.2582720
+**Entities:** SLE  
+**Abstract:** Immune-mediated glomerulonephritis (IMGN) is a major cause of kidney failure worldwide, yet the precise roles of T cells in its pathogenesis remain poorly understood. However, existing studies lack a ...
+
+### The novel diagnostic markers for systemic lupus erythematosus and periodontal disease.
+**Authors:** Cheng X, Zhang J, Hou J, Han X, Han B et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40766309  **DOI:** 10.3389/fimmu.2025.1614044
+**Entities:** SLE  
+**Abstract:** BACKGROUND AND AIMS: Systemic lupus erythematosus (SLE) is one of the most prevalent systemic autoimmune diseases, characterized by aberrant activation of the immune system that leads to diverse clini...
+
+### Urine proteins reveal distinct coagulation and complement cascades underlying acute versus chronic lupus nephritis.
+**Authors:** Zhang T, Castillo J, Louis Sam Titus ASC, Vanarsa K, Sharma V et al.  
+**Journal:** The Journal of clinical investigation (2025)  
+**PMID:** 41031884  **DOI:** 10.1172/JCI186143
+**Entities:** SLE  
+**Abstract:** The current gold standard for assessing renal pathology in lupus nephritis (LN) is invasive and cannot be serially repeated. To assess if urine can serve as a liquid biopsy for underlying renal pathol...
+
+### The sex-biased chromatin modifier SMC1A promotes autoimmunity by shaping inflammatory pathways in patients with SLE.
+**Authors:** Kosmara D, Papanikolaou S, Stathopoulou C, Papamatheakis D, Vatsellas G et al.  
+**Journal:** Nature communications (2025)  
+**PMID:** 41285778  **DOI:** 10.1038/s41467-025-65309-7
+**Entities:** IL-6, SLE  
+**Abstract:** A strong female bias is characteristic of systemic lupus erythematosus (SLE), the prototypic systemic autoimmune disease. Here, through an unbiased transcriptome analysis, we report a pronounced femal...
+
+### A human-mouse atlas of intrarenal myeloid cells identifies conserved disease-associated macrophages in lupus nephritis.
+**Authors:** Hoover PJ, Raparia C, Lieb DJ, Tzur Y, Kang J et al.  
+**Journal:** The Journal of experimental medicine (2025)  
+**PMID:** 40900124  **DOI:** 10.1084/jem.20241873
+**Entities:** SLE  
+**Abstract:** Monocytes and macrophages in patients with lupus nephritis exhibit altered behavior compared with healthy kidneys. How to optimally use mouse models to develop treatments targeting these cells is poor...
+
+### Identification of childhood-onset lupus nephritis through integrative bioinformatics: otoferlin as a novel biomarker.
+**Authors:** Wu X, Liang X, Li Y, Chen S, Xie Y et al.  
+**Journal:** Pediatric research (2025)  
+**PMID:** 40789933  **DOI:** 10.1038/s41390-025-04171-1
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Childhood-onset systemic lupus erythematosus (cSLE) exhibits a higher incidence of lupus nephritis (LN) compared to adult-onset SLE (aSLE). However, the underlying molecular mechanisms rem...
+
+### Shared circulating diagnostic biomarkers and molecular mechanisms in ischemic stroke and systemic lupus erythematosus.
+**Authors:** Ma X, Huang L, Yan H  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40313968  **DOI:** 10.3389/fimmu.2025.1565379
+**Entities:** PKR, SLE  
+**Abstract:** INTRODUCTION: Ischemic stroke, a prevalent cerebrovascular disorder characterized by reduced cerebral blood flow, and systemic lupus erythematosus (SLE), an autoimmune disease affecting various organs...
+
+### Neutrophil Heterogeneity Identifies an Association of LAMP1 With Proliferative Lupus Nephritis.
+**Authors:** Ostendorf L, Garantziotis P, Huang FY, Schett G et al.  
+**Journal:** European journal of immunology (2025)  
+**PMID:** 40760840  **DOI:** 10.1002/eji.70022
+**Entities:** SLE, lysosome  
+**Abstract:** Lupus nephritis (LN) is a severe manifestation of systemic lupus erythematosus (SLE) with limited biomarkers for early detection. While neutrophils contribute to SLE pathogenesis, their phenotypic het...
+
+### Proteomics uncovers ICAM2 (CD102) as a novel serum biomarker of proliferative lupus nephritis.
+**Authors:** Li Z, Sun Y, Wang Y, Liu F, Pan S et al.  
+**Journal:** Lupus science & medicine (2025)  
+**PMID:** 40274316  **DOI:** 10.1136/lupus-2024-001446
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: This study aimed to identify novel, non-invasive biomarkers for lupus nephritis (LN) through serum proteomics. METHODS: Serum proteins were detected in patients with LN and healthy control...
+
+### Identifying novel risk targets in inflammatory skin diseases by comprehensive proteome-wide Mendelian randomization study.
+**Authors:** Li Y, Cao Z, Wu J  
+**Journal:** Postgraduate medical journal (2025)  
+**PMID:** 40042804  **DOI:** 10.1093/postmj/qgaf032
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Despite advances in cancer biomarkers and targeted therapies, early diagnosis and treatment of inflammatory skin diseases remain challenging. This study aims to identify circulating protei...
+
+### Plasma proteomics for risk prediction and identification of novel drug targets in systemic lupus erythematosus.
+**Authors:** Yang S, Zhang Y, Ye Z, Zhang Y, Gan X et al.  
+**Journal:** Rheumatology (Oxford, England) (2025)  
+**PMID:** 39883569  **DOI:** 10.1093/rheumatology/keaf055
+**Entities:** TNF-α, SLE  
+**Abstract:** OBJECTIVES: The relationship between proteomic profiles and incident systemic lupus erythematosus (SLE) remains unclear. We aimed to identify candidate plasma proteins for SLE risk in women, discover ...
+
+### Plasma cell-free DNA genome-wide methylation profiling enables detection and activity assessment in systemic lupus erythematosus.
+**Authors:** Liu YJ, Wang F, Zhang YQ, Pei ZH, Chen Z  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41488623  **DOI:** 10.3389/fimmu.2025.1721954
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Cell-free DNA (cfDNA) has emerged as a promising non-invasive biomarker in precision medicine and is increasingly recognized as relevant to relevance in systemic lupus erythematosus (SLE...
+
+### Machine learning combined multi-omics analysis to explore key oxidative stress features in systemic lupus erythematosus.
+**Authors:** Zhou H, Li X, Zhang Y, Wei F, Liu Z et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40625749  **DOI:** 10.3389/fimmu.2025.1567466
+**Entities:** ROS, PKR, oxidative stress, SLE  
+**Abstract:** OBJECTIVE: Metabolic dysregulation and redox imbalance in immune cells are key drivers of systemic lupus erythematosus (SLE) pathogenesis. This study explores critical oxidative stress (OS) features a...
+
+### Cellular and molecular determinants mediating the dysregulated germinal center immune dynamics in systemic lupus erythematosus.
+**Authors:** Georgakis S, Ioannidou K, Mora BB, Orfanakis M, Brenna C et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40070830  **DOI:** 10.3389/fimmu.2025.1530327
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is characterized by dysregulated humoral immunity, leading to the generation of autoreactive B cells that can differentiate both within and outside of ...
+
+### Complete blood count-derived biomarkers as indicators of systemic lupus erythematosus activity: a cross-sectional comparative study.
+**Authors:** Ajmi M, Riahi S, Ben Hassine I, Ben Cheikh A, Dhaha Y et al.  
+**Journal:** Lupus science & medicine (2025)  
+**PMID:** 41314816  **DOI:** 10.1136/lupus-2025-001795
+**Entities:** SLE  
+**Abstract:** BACKGROUND: SLE is a chronic autoimmune disease with heterogeneous manifestations. This study evaluated the discriminative value of complete blood count-derived biomarkers, including neutrophil-to-lym...
+
+### Multi-omics integration identifies NK cell-mediated cytotoxicity as a therapeutic target in systemic lupus erythematosus.
+**Authors:** Zhang J, Ma L, Deng H, Yi W, Tohtihan A et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40433370  **DOI:** 10.3389/fimmu.2025.1580540
+**Entities:** chloroquine, SLE, hydroxychloroquine  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune condition that impacts various organs. Given the intricate clinical progression of SLE, it is imperative to explore novel avenues for pr...
+
+### NLR (neutrophil to lymphocyte ratio), PLR (platelet to lymphocyte ratio), and SII (systemic immune-inflammation index) reflect disease activity and renal remission in patients with lupus nephritis.
+**Authors:** Zhang X, Chen Y, Fan Y, Gao D, Zhang Z  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41098718  **DOI:** 10.3389/fimmu.2025.1646276
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To evaluate the value of NLR (neutrophil to lymphocyte ratio), PLR (platelet to lymphocyte ratio), and SII (systemic immune-inflammation index) in reflecting disease activity and induction ...
+
+### The predictive value of NLR, SII, and complement 3 in treatment response for systemic lupus erythematosus with immune thrombocytopenia.
+**Authors:** Zheng Z, Liu J, He T, Liu C  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40799655  **DOI:** 10.3389/fimmu.2025.1606510
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To evaluate the predictive value of systemic immune-inflammation index (SII), neutrophil-to-lymphocyte ratio (NLR), and complement 3 in the therapeutic outcomes of systemic lupus erythemato...
+
+### Systemic lupus erythematosus-specific CD14+IFITM3+ monocyte: Implications for disease activity and progression.
+**Authors:** Wang Z, Yang C, Gao W, Sun W, Sun J et al.  
+**Journal:** International immunopharmacology (2025)  
+**PMID:** 39733642  **DOI:** 10.1016/j.intimp.2024.113916
+**Entities:** SLE  
+**Abstract:** Interferon-inducible transmembrane (IFITM) family members (IFITM1, IFITM2, IFITM3) are extensively expressed in T cells and are involved in adaptive immunity. However, little is known about the expres...
+
+### Anti-U1-RNP antibody positivity is associated with elevated interferon-stimulated gene expression scores in systemic lupus erythematosus irrespective of disease activity: a transcriptome analysis in Japanese patients.
+**Authors:** Matsui T, Tsuchida Y, Itamiya T, Ota M, Komai T et al.  
+**Journal:** Modern rheumatology (2025)  
+**PMID:** 40847821  **DOI:** 10.1093/mr/roaf066
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: With the introduction of anifrolumab to clinical practice, there is a growing interest in identifying factors associated with interferon (IFN) activity in patients with systemic lupus eryt...
+
+### Transcriptome analysis to decipher the molecular underpinnings of response to treatment in systemic lupus erythematosus.
+**Authors:** Garantziotis P, Moysidou GS, Kapsala N, Flouda S, Nikolopoulos D et al.  
+**Journal:** RMD open (2025)  
+**PMID:** 40081913  **DOI:** 10.1136/rmdopen-2024-005050
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is a multisystem autoimmune disease characterised by variable treatment responses. We investigated the transcriptional landscape associated with treatment...
+
+### Bulk and single-cell transcriptome analysis reveal shared key genes and patterns of immune dysregulation in systemic lupus erythematosus and sepsis.
+**Authors:** Wen X, Bai S, Sun K, Zhang K, Hu R et al.  
+**Journal:** Molecular medicine (Cambridge, Mass.) (2025)  
+**PMID:** 41462079  **DOI:** 10.1186/s10020-025-01350-y
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) patients often experience sepsis, a significant clinical challenge that frequently requires intensive care and contributes significantly to morbidity and mortality. ...
+
+### Clinicopathological characteristics and prognosis of lupus nephritis patients with positive anti-ribonucleoprotein antibodies.
+**Authors:** Kang D, Zhang M, Chen Z, Zheng Z, Tang R et al.  
+**Journal:** Journal of nephrology (2025)  
+**PMID:** 39832094  **DOI:** 10.1007/s40620-024-02177-2
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Positive anti-ribonucleoprotein antibodies may characterize a subgroup of patients affected by lupus nephritis with mild kidney damage, but little is known about their clinical features an...
+
+### Multiomics analysis of neutrophils in SLE: insights from adult and paediatric disease.
+**Authors:** Filbertine G, Kynoch I, Abdullah GA, Gill L, Grosman R et al.  
+**Journal:** Clinical and experimental immunology (2025)  
+**PMID:** 41363550  **DOI:** 10.1093/cei/uxaf077
+**Entities:** ROS, dopamine, SLE, anti-dsDNA  
+**Abstract:** Neutrophils contribute to systemic lupus erythematosus (SLE) pathogenesis through reactive oxygen species and neutrophil extracellular trap (NET) production, and increased apoptotic debris which cause...
+
+### CLEC4E as a molecular biomarker in systemic lupus erythematosus: integrating bioinformatics and clinical data to assess its prognostic value.
+**Authors:** Ma X, Zhang H, Li J  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41098736  **DOI:** 10.3389/fimmu.2025.1617878
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: This study explores the prognostic value of the CLEC4E gene in systemic lupus erythematosus (SLE) through bioinformatics analysis and evaluates its role in disease diagnosis and progression...
+
+### Association between Lyn tyrosine kinase and renal injury in patients with systemic lupus erythematosus.
+**Authors:** Sun J, Gu Y, Lin W, Luo L, Li W et al.  
+**Journal:** Renal failure (2025)  
+**PMID:** 40506261  **DOI:** 10.1080/0886022X.2025.2515532
+**Entities:** SLE  
+**Abstract:** BACKGROUND: To investigate protein kinase Lyn expression in patients with systemic lupus erythematosus (SLE) or lupus nephritis (LN) and its association with clinical markers. METHODS: Sixty-one inpat...
+
+### The utility of CXCL13 and circulating CXCR5+ T cell detection in the diagnosis of systemic lupus erythematosus associated nephritis.
+**Authors:** Liu Y, Tan SY, Huang MK, Yang YL, Hui L et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 41164191  **DOI:** 10.3389/fimmu.2025.1657350
+**Entities:** SLE, MRL/lpr  
+**Abstract:** INTRODUCTION: CXCL13 regulates the homing of lymphocytes. It is highly expressed in kidney and serum of SLE patients, and correlates with disease activity, but its value in LN is unclear. This study w...
+
+### Verification of biological markers of subacute cutaneous lupus erythematosus via TMT labelling proteomics combined with transcriptome data.
+**Authors:** Tao Y, Hua G, Min S, Xiao-Hong L, Jia-Hui J et al.  
+**Journal:** Annals of medicine (2025)  
+**PMID:** 40323689  **DOI:** 10.1080/07853890.2025.2500696
+**Entities:** SLE, TLR  
+**Abstract:** OBJECTIVE: This study aimed to investigate biological markers in subacute cutaneous lupus erythematosus (SCLE). METHODS: The tandem mass tag (TMT)-labelling proteomics method was used to explore diffe...
+
+### The role of IRF-1 in mediating T-cell immune imbalance in systemic lupus erythematosus and the construction of a diagnostic model.
+**Authors:** Huang Z, Zhao C, Qin F, Zheng L  
+**Journal:** Autoimmunity (2025)  
+**PMID:** 41261757  **DOI:** 10.1080/08916934.2025.2581723
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE), characterized by immune dysregulation, urgently requires improved diagnostic tools and mechanistic insights. The role of interferon regulatory factor-1 (IRF-1) rema...
+
+### Identification and immunoassay of biomarkers associated with T cell exhaustion in systemic lupus erythematosus.
+**Authors:** Zheng Y, Li H, Wang Y, Huang L, Chen L et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40207215  **DOI:** 10.3389/fimmu.2025.1476575
+**Entities:** SLE, TLR  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune disease with unclear etiology. T cell exhaustion (TEX) suppresses the immune response and can be a potential therapeutic strategy for au...
+
+### Molecular basis for the disease-modifying effects of belimumab in systemic lupus erythematosus and molecular predictors of early response: blood transcriptome analysis implicates the innate immunity and DNA damage response pathways.
+**Authors:** Moysidou GS, Garantziotis P, Sentis G, Nikoleri D, Malissovas N et al.  
+**Journal:** Annals of the rheumatic diseases (2025)  
+**PMID:** 39919899  **DOI:** 10.1136/ard-2024-226051
+**Entities:** IL-6, SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Belimumab is a putative disease-modifying agent in systemic lupus erythematosus (SLE), yet the molecular underpinnings of its effects and the ability to predict early clinical response rem...
+
+### Inflammation-related proteomics of extracellular vesicles as novel biomarkers for systemic lupus erythematosus revealed by proximity extension assay.
+**Authors:** Zhan S, Wang Z, Xu Y, Zhou S, Ge M et al.  
+**Journal:** Arthritis research & therapy (2025)  
+**PMID:** 41233846  **DOI:** 10.1186/s13075-025-03681-x
+**Entities:** Olink, SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a complex autoimmune disease characterized by dysregulated inflammatory response lacking reliable diagnosis biomarkers and therapy targets. Extracellu...
+
+### Validation of eight endotypes of lupus based on whole-blood RNA profiles.
+**Authors:** Hubbard E, Bachali P, Grammer AC, Lipsky PE  
+**Journal:** Lupus science & medicine (2025)  
+**PMID:** 40368437  **DOI:** 10.1136/lupus-2025-001526
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: We previously described a classification system of persons with SLE based on whole blood RNA profiles and a random forest (RF) algorithm to predict individual patient endotypes. Here, we ap...
+
+### Integrative Transcriptomic Analysis of Peripheral Blood Monocytes in Systemic Sclerosis and Shared Pathogenic Pathways in Autoimmune Diseases.
+**Authors:** Chen S, Fan Y, Wu Q, Zhang G, Wang Y et al.  
+**Journal:** Archives of medical research (2025)  
+**PMID:** 39208548  **DOI:** 10.1016/j.arcmed.2024.103072
+**Entities:** Alzheimer, SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Systemic sclerosis (SSc) is an autoimmune disease (AD), that receives less attention compared to rheumatoid arthritis (RA), systemic lupus erythematosus (SLE), and primary Sjögren's syndro...
+
+### Neutrophil extracellular traps as a potential marker of systemic lupus erythematosus activity.
+**Authors:** Zeng Y, Xu W, Chao P, Xiao Y, Yang T  
+**Journal:** International immunopharmacology (2025)  
+**PMID:** 39689598  **DOI:** 10.1016/j.intimp.2024.113840
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: The heterogeneity of systemic lupus erythematosus (SLE) poses a significant challenge in identifying biomarkers for assessing disease activity. Currently, there is a paucity of established...
+
+### Bioinformatic analysis and experimental verification reveal expansion of monocyte subsets with an interferon signature in systemic lupus erythematosus patients.
+**Authors:** Zhang J, Zhuang W, Li Y, Deng C, Xuan J et al.  
+**Journal:** Arthritis research & therapy (2025)  
+**PMID:** 40281593  **DOI:** 10.1186/s13075-025-03560-5
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a complex autoimmune disorder characterized by chronic inflammation and multi-organ damage. A central factor in SLE pathogenesis is the excessive prod...
+
+### Molecular Signatures of Nuclear Protein Alterations in Systemic Lupus Erythematosus across Disease Stages.
+**Authors:** Zhang Q, Xia Y, Li X, Li J, Tang D et al.  
+**Journal:** Journal of proteome research (2025)  
+**PMID:** 41099339  **DOI:** 10.1021/acs.jproteome.5c00645
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a complex autoimmune disease characterized by immune dysregulation and the production of autoantibodies targeting nuclear components; yet, the molecular mechanism...
+
+### Transcriptome analysis unveils Th1 cell cycle signature as a distinctive feature of mixed connective tissue disease.
+**Authors:** Suwa Y, Nagafuchi Y, Yamada S, Maeda J, Ota M et al.  
+**Journal:** Arthritis research & therapy (2025)  
+**PMID:** 41345716  **DOI:** 10.1186/s13075-025-03707-4
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Mixed connective tissue disease (MCTD) is characterized by positivity for anti-U1-RNP antibodies and a combination of symptoms of systemic lupus erythematosus (SLE), systemic sclerosis (SS...
+
+### Integrative analysis of lncRNAs in rheumatoid arthritis: from bioinformatics to experimental validation.
+**Authors:** Golestanifar A, Masroor A, Khedri H, Saberiyan M, Nejatizadeh A  
+**Journal:** Clinical and experimental medicine (2025)  
+**PMID:** 39969652  **DOI:** 10.1007/s10238-025-01589-z
+**Entities:** rheumatoid arthritis, autophagy  
+**Abstract:** Rheumatoid arthritis (RA) is a chronic autoimmune disease characterized by progressive joint damage and systemic inflammation. Despite advances in treatment, challenges persist in early diagnosis and ...
+
+### Heterogeneity of peripheral immune cell landscape in systemic lupus erythematosus patients after belimumab treatment.
+**Authors:** Sun W, Yang C, Zhang J, Qu Z, Hou X et al.  
+**Journal:** Clinical and experimental rheumatology (2025)  
+**PMID:** 40242921  **DOI:** 10.55563/clinexprheumatol/5i2xln
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: The diversity and heterogeneity of circulating immune cells have been extensively investigated in systemic lupus erythematosus (SLE). However, little is known about the influence of belimu...
+
+### Identification of circRNA expression signatures correlated with disease severity in pediatric systemic lupus erythematosus.
+**Authors:** Li F, Chen H, Tang Y, Cheng S, Zeng P et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40821807  **DOI:** 10.3389/fimmu.2025.1608509
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a complex systemic autoimmune disease with no current cure. Developing diagnostic biomarkers is crucial for improving patient outcomes. Circular RNAs ...
+
+### Integration of transcriptome and immunophenotyping data highlights differences in the pathogenetic kinetics of B cells across immune-mediated disease.
+**Authors:** Izuka S, Komai T, Itamiya T, Ota M, Yamada S et al.  
+**Journal:** RMD open (2025)  
+**PMID:** 40210259  **DOI:** 10.1136/rmdopen-2024-005310
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVE: To elucidate crucial immune cell subsets and associated immunological pathways by stratifying patients with immune-mediated diseases (IMDs) using immunophenotyping and transcriptomic approa...
+
+### Screening and validating genes associated with cuproptosis in systemic lupus erythematosus by expression profiling combined with machine learning.
+**Authors:** Xia Z, Cheng R, Liu Q, Zu Y, Liao S  
+**Journal:** Biomolecules & biomedicine (2025)  
+**PMID:** 39388708  **DOI:** 10.17305/bb.2024.10996
+**Entities:** SLE  
+**Abstract:** Cell death has long been a focal point in life sciences research, and recently, scientists have discovered a novel form of cell death induced by copper, termed cuproptosis. This paper aimed to identif...
+
+### Body weight in systemic lupus erythematosus is associated with disease activity and the adaptive immune system, independent of type I IFN.
+**Authors:** Teruya H, Shoda H, Itamiya T, Tsuchida Y, Okamura T et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40040694  **DOI:** 10.3389/fimmu.2025.1503559
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** OBJECTIVE: To explore the relationship between physique and immunological disturbances in systemic lupus erythematosus (SLE), we analyzed the clinical, immunological and transcriptomic characteristics...
+
+### Renal and Peripheral Blood Transcriptome Signatures That Predict Treatment Response in Proliferative Lupus Nephritis-A Prospective Study.
+**Authors:** Bulusu SN, Bavikatte AN, Shah S, Murthy SSN, Kommoju V et al.  
+**Journal:** Immunology (2025)  
+**PMID:** 39875315  **DOI:** 10.1111/imm.13891
+**Entities:** ROS, SLE  
+**Abstract:** Mechanisms contributing to non-response to treatment in lupus nephritis (LN) are unclear. We characterised the transcriptome of paired peripheral blood mononuclear cells (PBMCs) and renal tissues in L...
+
+### Expression and significance of TWEAK and CD163 in monocytes of patients with newly diagnosed systemic lupus erythematosus with renal involvement.
+**Authors:** Zhang L, Zeng L, Zeng T, Dai Q, Zhou Y et al.  
+**Journal:** Lupus (2025)  
+**PMID:** 40852749  **DOI:** 10.1177/09612033251371335
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** ObjectiveTo detect the expression levels of TWEAK and CD163 in monocytes from the peripheral blood of patients with systemic lupus erythematosus (SLE) complicated with renal involvement (SLE+RI) and t...
+
+### Identification of potential prognostic biomarkers of thymoma with myasthenia gravis based on serum proteomics.
+**Authors:** Lin X, Liu P, Qi G  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 40599774  **DOI:** 10.3389/fimmu.2025.1580219
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Thymoma is often associated with myasthenia gravis (MG), and the resection of thymoma improves myasthenic symptoms in patients with thymoma and MG (TMG), but some patients still have no re...
+
+### Signs of immune dysregulation in second-trimester maternal blood RNA profiles in late-onset preeclampsia.
+**Authors:** Gunaydin GY, Ezer S, Wedenoja J, Räikkönen K, Kere J et al.  
+**Journal:** Scientific reports (2025)  
+**PMID:** 41298736  **DOI:** 10.1038/s41598-025-26323-3
+**Entities:** SLE  
+**Abstract:** Preeclampsia (PE) is a hypertensive disorder that affects 5% of pregnancies. It is characterized by new-onset hypertension and proteinuria after 20 weeks of gestation. We investigated maternal second-...
+
+### Memory B cells and their transcriptomic profiles associated with belimumab resistance in systemic lupus erythematosus in the maintenance phase.
+**Authors:** Iwasaki T, Yoshifuji H, Kitagori K, Sumitomo S, Akizuki S et al.  
+**Journal:** Frontiers in immunology (2025)  
+**PMID:** 39975549  **DOI:** 10.3389/fimmu.2025.1506298
+**Entities:** SLE  
+**Abstract:** The factors contributing to the treatment efficacy of belimumab in patients with systemic lupus erythematosus (SLE) in the maintenance phase are unknown. Here, we collected blood samples from patients...
+
+### Identification of STAT3 signaling as a shared pathogenic signature in systemic lupus erythematosus, chronic obstructive pulmonary disease, and asthma.
+**Authors:** Mokaram Doust Delkhah A  
+**Journal:** Scientific reports (2025)  
+**PMID:** 40594490  **DOI:** 10.1038/s41598-025-07184-2
+**Entities:** SLE  
+**Abstract:** While patients with systemic lupus erythematosus (SLE) have a higher risk of developing chronic obstructive pulmonary disease (COPD) and asthma, the underlying mechanisms have yet to be elucidated. To...
+
+### Integrated analyses uncover new features of atypical memory B cells and novel targets for intervention.
+**Authors:** Fan F, Liu S, Wang B, Song X, Wang W  
+**Journal:** Immunobiology (2025)  
+**PMID:** 39938454  **DOI:** 10.1016/j.imbio.2025.152877
+**Entities:** SLE, rheumatoid arthritis, mTOR  
+**Abstract:** BACKGROUND: Atypical memory B (AMB) is a novel subset of B lymphocytes, but its immune features and pathogenetic roles in systemic rheumatic diseases are still largely elusive. This study aimed to cha...
+
+### Alterations in genes associated with cytosolic RNA sensing in whole blood are associated with coronary microvascular disease in SLE.
+**Authors:** Huo L, Naveen Kumar A, Tumurkhuu G, Bose M, Berman DS et al.  
+**Journal:** Scientific reports (2025)  
+**PMID:** 39828802  **DOI:** 10.1038/s41598-024-82190-4
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) patients are 90% women and over three times more likely to die of cardiovascular disease than women in the general population. Chest pain with no obstructive cardiac...
+
+### Type I interferon blockade with anifrolumab in patients with systemic lupus erythematosus modulates key immunopathological pathways in a gene expression and proteomic analysis of two phase 3 trials.
+**Authors:** Baker T, Sharifian H, Newcombe PJ, Gavin PG, Lazarus MN et al.  
+**Journal:** Annals of the rheumatic diseases (2024)  
+**PMID:** 38569851  **DOI:** 10.1136/ard-2023-225445
+**Entities:** Simoa, Olink, SLE, interferon-alpha  
+**Abstract:** INTRODUCTION: Anifrolumab is a type I interferon (IFN) receptor 1 (IFNAR1) blocking antibody approved for treating patients with systemic lupus erythematosus (SLE). Here, we investigated the immunomod...
+
+### Interferon subverts an AHR-JUN axis to promote CXCL13+ T cells in lupus.
+**Authors:** Law C, Wacleche VS, Cao Y, Pillai A, Sowerby J et al.  
+**Journal:** Nature (2024)  
+**PMID:** 38987586  **DOI:** 10.1038/s41586-024-07627-2
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is prototypical autoimmune disease driven by pathological T cell-B cell interactions
+
+### Disease activity drives divergent epigenetic and transcriptomic reprogramming of monocyte subpopulations in systemic lupus erythematosus.
+**Authors:** Ferreté-Bonastre AG, Martínez-Gallo M, Morante-Palacios O, Calvillo CL, Calafell-Segura J et al.  
+**Journal:** Annals of the rheumatic diseases (2024)  
+**PMID:** 38413168  **DOI:** 10.1136/ard-2023-225433
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Systemic lupus erythematosus (SLE) is characterised by systemic inflammation involving various immune cell types. Monocytes, pivotal in promoting and regulating inflammation in SLE, differ...
+
+### Characterisation of choroid plexus-infiltrating T cells reveals novel therapeutic targets in murine neuropsychiatric lupus.
+**Authors:** Moore E, Bharrhan S, Rao DA, Macian F, Putterman C  
+**Journal:** Annals of the rheumatic diseases (2024)  
+**PMID:** 38531610  **DOI:** 10.1136/ard-2023-224689
+**Entities:** MBP, SLE, CNS lupus, MRL/lpr  
+**Abstract:** OBJECTIVE: Diffuse central nervous system manifestations, referred to as neuropsychiatric lupus (NPSLE), are observed in 20-40% of lupus patients and involve complex mechanisms that have not yet been ...
+
+### Integrated multi-omics revealed that dysregulated lipid metabolism played an important role in RA patients with metabolic diseases.
+**Authors:** Zhu X, Long W, Zhang J, Jian C, Chen J et al.  
+**Journal:** Arthritis research & therapy (2024)  
+**PMID:** 39482717  **DOI:** 10.1186/s13075-024-03423-5
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVES: Patients with rheumatoid arthritis (RA) commonly experience a high prevalence of multiple metabolic diseases (MD), leading to higher morbidity and premature mortality. Here, we aimed to in...
+
+### Selective CAR T cell-mediated B cell depletion suppresses IFN signature in SLE.
+**Authors:** Wilhelm A, Chambers D, Müller F, Bozec A, Grieshaber-Bouyer R et al.  
+**Journal:** JCI insight (2024)  
+**PMID:** 38722688  **DOI:** 10.1172/jci.insight.179433
+**Entities:** SLE  
+**Abstract:** Applying advanced molecular profiling together with highly specific targeted therapies offers the possibility to better dissect the mechanisms underlying immune-mediated inflammatory diseases such as ...
+
+### T cell expressions of aberrant gene signatures and Co-inhibitory receptors (Co-IRs) as predictors of renal damage and lupus disease activity.
+**Authors:** Wang CM, Jan Wu YJ, Zheng JW, Huang LY, Tan KP et al.  
+**Journal:** Journal of biomedical science (2024)  
+**PMID:** 38650001  **DOI:** 10.1186/s12929-024-01024-7
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is distinguished by an extensive range of clinical heterogeneity with unpredictable disease flares and organ damage. This research investigates the poten...
+
+### Physical inactivity exacerbates pathologic inflammatory signalling at the single cell level in patients with systemic lupus.
+**Authors:** Patterson SL, Van Phan H, Ye CJ, Lanata C, González SC et al.  
+**Journal:** EBioMedicine (2024)  
+**PMID:** 39531917  **DOI:** 10.1016/j.ebiom.2024.105432
+**Entities:** IL-6, TNF-α, SLE, NF-kB  
+**Abstract:** BACKGROUND: Physical activity is an adjunctive therapy that improves symptoms in people living with systemic lupus erythematosus (SLE), yet the mechanisms underlying this benefit remain unclear. METHO...
+
+### Novel biomarker discovery through comprehensive proteomic analysis of lupus mouse serum.
+**Authors:** Reynolds JA, Li Y, Herlitz L, Mohan C, Putterman C  
+**Journal:** Journal of autoimmunity (2024)  
+**PMID:** 37944214  **DOI:** 10.1016/j.jaut.2023.103134
+**Entities:** IL-6, SLE, MRL/lpr  
+**Abstract:** OBJECTIVES: The difficulty of monitoring organ-specific pathology in systemic lupus erythematosus (SLE) often complicates disease prognostication and treatment. Improved non-invasive biomarkers of act...
+
+### Transcriptomic features of systemic lupus erythematosus patients in flare and changes during acute in-hospital treatment.
+**Authors:** Liu Z, Shao L, Hou F, Li W, Wang YF et al.  
+**Journal:** Rheumatology (Oxford, England) (2024)  
+**PMID:** 38141203  **DOI:** 10.1093/rheumatology/kead704
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Systemic lupus erythematosus (SLE) is a complex autoimmune disease with varying symptoms and multi-organ damage. Relapse-remission cycles often persist for many patients for years with the...
+
+### Differential lncRNA profiles of blood plasma-derived exosomes from systemic lupus erythematosus.
+**Authors:** Peng XC, Ma LL, Miao JY, Xu SQ, Shuai ZW  
+**Journal:** Gene (2024)  
+**PMID:** 38906394  **DOI:** 10.1016/j.gene.2024.148713
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Long non-coding RNAs (lncRNAs) dysregulation is key in the pathogenesis of systemic lupus erythematosus (SLE), but the role of exosomal lncRNAs in SLE has not been well studied. We eluci...
+
+### Active juvenile systemic lupus erythematosus is associated with distinct NK cell transcriptional and phenotypic alterations.
+**Authors:** Radziszewska A, Peckham H, de Gruijter NM, Restuadi R, Wu WH et al.  
+**Journal:** Scientific reports (2024)  
+**PMID:** 38844784  **DOI:** 10.1038/s41598-024-62325-3
+**Entities:** SLE  
+**Abstract:** While adaptive immune responses have been studied extensively in SLE (systemic lupus erythematosus), there is limited and contradictory evidence regarding the contribution of natural killer (NK) cells...
+
+### Unraveling transcriptomic signatures and dysregulated pathways in systemic lupus erythematosus across disease states.
+**Authors:** Wang FQ, Shao L, Dang X, Wang YF, Chen S et al.  
+**Journal:** Arthritis research & therapy (2024)  
+**PMID:** 38741185  **DOI:** 10.1186/s13075-024-03327-4
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: This study aims to elucidate the transcriptomic signatures and dysregulated pathways in patients with Systemic Lupus Erythematosus (SLE), with a particular focus on those persisting during...
+
+### NR_103776.1 as a novel diagnostic biomarker for systemic lupus erythematosus.
+**Authors:** Wang Y, He J, Ma H, Liu J, Du L et al.  
+**Journal:** Irish journal of medical science (2024)  
+**PMID:** 37369931  **DOI:** 10.1007/s11845-023-03420-8
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: With the development of sequencing technologies, there is increasing evidence that long noncoding RNAs (lncRNAs) are involved in systemic lupus erythematosus (SLE). The level of NR_103776....
+
+### Blood RNA-sequencing across the continuum of ANA-positive autoimmunity reveals insights into initiating immunopathology.
+**Authors:** Carter LM, Md Yusof MY, Wigston Z, Plant D, Wenlock S et al.  
+**Journal:** Annals of the rheumatic diseases (2024)  
+**PMID:** 38740438  **DOI:** 10.1136/ard-2023-225349
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVE: Mechanisms underpinning clinical evolution to systemic lupus erythematosus (SLE) from preceding antinuclear antibodies (ANA) positivity are poorly understood. This study aimed to understand...
+
+### Proteomic analysis of diabetic retinopathy identifies potential plasma-protein biomarkers for diagnosis and prognosis.
+**Authors:** Honoré B, Hajari JN, Pedersen TT, Ilginis T, Al-Abaiji HA et al.  
+**Journal:** Clinical chemistry and laboratory medicine (2024)  
+**PMID:** 38332693  **DOI:** 10.1515/cclm-2023-1128
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To identify molecular pathways and prognostic- and diagnostic plasma-protein biomarkers for diabetic retinopathy at various stages. METHODS: This exploratory, cross-sectional proteomics st...
+
+### An interactive web application for exploring systemic lupus erythematosus blood transcriptomic diversity.
+**Authors:** Bettacchioli E, Chiche L, Chaussabel D, Cornec D, Jourde-Chiche N et al.  
+**Journal:** Database : the journal of biological databases and curation (2024)  
+**PMID:** 38805754  **DOI:** 10.1093/database/baae045
+**Entities:** SLE  
+**Abstract:** In the field of complex autoimmune diseases such as systemic lupus erythematosus (SLE), systems immunology approaches have proven invaluable in translational research settings. Large-scale datasets of...
+
+### Proteome Analysis of Serum Purified Using Solanum tuberosum and Lycopersicon esculentum Lectins.
+**Authors:** Nakajima D, Konno R, Miyashita Y, Ishikawa M, Ohara O et al.  
+**Journal:** International journal of molecular sciences (2024)  
+**PMID:** 38279312  **DOI:** 10.3390/ijms25021315
+**Entities:** —  
+**Abstract:** Serum and plasma exhibit a broad dynamic range of protein concentrations, posing challenges for proteome analysis. Various technologies have been developed to reduce this complexity, including high-ab...
+
+### Peripheral blood transcriptomic profiling of molecular mechanisms commonly regulated by binge drinking and placebo effects.
+**Authors:** Shetty AC, Sivinski J, Cornell J, McCracken C, Sadzewicz L et al.  
+**Journal:** Scientific reports (2024)  
+**PMID:** 38730024  **DOI:** 10.1038/s41598-024-56900-x
+**Entities:** SLE  
+**Abstract:** Molecular responses to alcohol consumption are dynamic, context-dependent, and arise from a complex interplay of biological and external factors. While many have studied genetic risk associated with d...
+
+### DNA methylation of IFI44L as a potential blood biomarker for childhood-onset systemic lupus erythematosus.
+**Authors:** Wang J, Dang X, Wu X, Xiang Z, Li Y et al.  
+**Journal:** Pediatric research (2024)  
+**PMID:** 38514858  **DOI:** 10.1038/s41390-024-03135-1
+**Entities:** SLE  
+**Abstract:** BACKGROUND: IFN-induced protein 44-like (IFI44L) promoter methylation has been demonstrated to serve as an effective blood diagnostic biomarker for adult-onset SLE. However, its utility as a diagnosti...
+
+### Peripheral Classic and Intermediate Monocyte Subsets as Immune Biomarkers of Systemic Lupus Erythematosus Disease Activity.
+**Authors:** Oehadian A, Ghozali M, Kusuma S, Mersiana L, Ghassani NG et al.  
+**Journal:** Acta medica Indonesiana (2024)  
+**PMID:** 39865061  
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Monocytes are evolutionarily preserved innate immune cells that play essential roles in immune response regulation. Three activated monocyte subsets-classical (CD14++CD16-), intermediate (...
+
+### Identification of NET formation and the renoprotective effect of degraded NETs in lupus nephritis.
+**Authors:** Jin Y, Wang Y, Ma X, Li H, Zhang M  
+**Journal:** American journal of physiology. Renal physiology (2024)  
+**PMID:** 39205658  **DOI:** 10.1152/ajprenal.00122.2024
+**Entities:** SLE, MRL/lpr  
+**Abstract:** To explore molecular biomarkers associated with the pathophysiology and therapy of lupus nephritis (LN), we conducted a joint analysis of transcriptomic data from 40 peripheral blood mononuclear cells...
+
+### Applying 12 machine learning algorithms and Non-negative Matrix Factorization for robust prediction of lupus nephritis.
+**Authors:** Mou L, Lu Y, Wu Z, Pu Z, Huang X et al.  
+**Journal:** Frontiers in immunology (2024)  
+**PMID:** 39224582  **DOI:** 10.3389/fimmu.2024.1391218
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a challenging condition with limited diagnostic and treatment options. In this study, we applied 12 distinct machine learning algorithms along with Non-negative Matrix Factoriz...
+
+### Integration of multi-omics analysis reveals metabolic alterations of B lymphocytes in systemic lupus erythematosus.
+**Authors:** Iperi C, Fernández-Ochoa Á, Pers JO, Barturen G, Alarcón-Riquelme M et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2024)  
+**PMID:** 38735509  **DOI:** 10.1016/j.clim.2024.110243
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To link changes in the B-cell transcriptome from systemic lupus erythematosus (SLE) patients with those in their macroenvironment, including cellular and fluidic components. METHODS: Analys...
+
+### Single-cell RNA sequencing of peripheral blood mononuclear cells from pregnant women with Systemic lupus erythematosus.
+**Authors:** Liu C, Yu Z, Song Y, Zhang X, Zhao J et al.  
+**Journal:** International reviews of immunology (2024)  
+**PMID:** 39066603  **DOI:** 10.1080/08830185.2024.2376649
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE), an autoimmune condition, presents pregnancy-related risks, impacting maternal and fetal health. The immune cell composition and gene expression profiles in pregnant...
+
+### Do novel inflammation biomarkers arising from routine complete blood count play a role in patients with systemic lupus erythematosus?
+**Authors:** Gambichler T, Numanovic Z, Apel I, Hessam S, Susok L et al.  
+**Journal:** Lupus (2024)  
+**PMID:** 39435639  **DOI:** 10.1177/09612033241295865
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Laboratory-based biomarkers accurately presenting systemic lupus erythematosus (SLE) disease activity may have a practical value in clinical routine. As shown in many other conditions, com...
+
+### Single-cell transcriptomic analysis of hematopoietic progenitor cells from patients with systemic lupus erythematosus reveals interferon-inducible reprogramming in early progenitors.
+**Authors:** Filia A, Mitroulis I, Loukogiannaki C, Grigoriou M, Banos A et al.  
+**Journal:** Frontiers in immunology (2024)  
+**PMID:** 38779657  **DOI:** 10.3389/fimmu.2024.1383358
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Immune cells that contribute to the pathogenesis of systemic lupus erythematosus (SLE) derive from adult hematopoietic stem and progenitor cells (HSPCs) within the bone marrow (BM). For ...
+
+### Tissue gene expression profiles and communication networks inform candidate blood biomarker identification in psoriasis and atopic dermatitis.
+**Authors:** Soul J, Carlsson E, Hofmann SR, Russ S, Hawkes J et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2024)  
+**PMID:** 38880200  **DOI:** 10.1016/j.clim.2024.110283
+**Entities:** Alzheimer  
+**Abstract:** Overlapping clinical and pathomechanistic features can complicate the diagnosis and treatment of inflammatory skin diseases, including psoriasis and atopic dermatitis (AD). Spatial transcriptomics all...
+
+### Deciphering Abnormal Platelet Subpopulations in COVID-19, Sepsis and Systemic Lupus Erythematosus through Machine Learning and Single-Cell Transcriptomics.
+**Authors:** Qiu X, Nair MG, Jaroszewski L, Godzik A  
+**Journal:** International journal of molecular sciences (2024)  
+**PMID:** 38892129  **DOI:** 10.3390/ijms25115941
+**Entities:** SLE  
+**Abstract:** This study focuses on understanding the transcriptional heterogeneity of activated platelets and its impact on diseases such as sepsis, COVID-19, and systemic lupus erythematosus (SLE). Recognizing th...
+
+### Assessment of Interleukin 17 in Egyptian Systemic Lupus Erythematosus Patients as a Biomarker in Disease Activity.
+**Authors:** Behiry M, Wadie M, Mohamed NA, Farid R, Ramadan H  
+**Journal:** Current rheumatology reviews (2024)  
+**PMID:** 38299415  **DOI:** 10.2174/0115733971282065240123075748
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is a chronic idiopathic systemic autoimmune disorder with dysregulation of adaptive and innate immune systems. Interleukin (IL)-17 is the prototypical ...
+
+### Disentangling the riddle of systemic lupus erythematosus with antiphospholipid syndrome: blood transcriptome analysis reveals a less-pronounced IFN-signature and distinct molecular profiles in venous versus arterial events.
+**Authors:** Nikolopoulos D, Loukogiannaki C, Sentis G, Garantziotis P, Manolakou T et al.  
+**Journal:** Annals of the rheumatic diseases (2024)  
+**PMID:** 38609158  **DOI:** 10.1136/ard-2024-225664
+**Entities:** SLE, mTOR  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus with antiphospholipid syndrome (SLE-APS) represents a challenging SLE endotype whose molecular basis remains unknown. METHODS: We analysed whole-blood RNA-se...
+
+### The Potential Role of Neutrophil Reactivity Intensity and Reactive Lymphocytes as Extended Hematological Parameters to Detect Active Systemic Lupus Erythematosus.
+**Authors:** Mardia AI, Hamijoyo L, Susandi E, Prihatni D, Alisjahbana B et al.  
+**Journal:** International journal of rheumatic diseases (2024)  
+**PMID:** 39655457  **DOI:** 10.1111/1756-185X.15449
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Systemic Lupus Erythematosus (SLE) is a chronic autoimmune disease characterized by the presence of autoantibodies against nuclear antigens and immune complex deposition. The pathogenesis ...
+
+### Analysis of neutrophil extracellular trap-related genes in Crohn's disease based on bioinformatics.
+**Authors:** Chen L, Ai F, Wu X, Yu W, Jin X et al.  
+**Journal:** Journal of cellular and molecular medicine (2024)  
+**PMID:** 39199011  **DOI:** 10.1111/jcmm.70013
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Crohn's disease (CD) presents with diverse clinical phenotypes due to persistent inflammation of the gastrointestinal tract. Its global incidence is on the rise. Neutrophil extracellular traps (NETs) ...
+
+### Longitudinal analysis at pre- and post-flare of T peripheral helper and T follicular helper subsets in patients with systemic lupus erythematosus.
+**Authors:** Seki N, Tsujimoto H, Tanemura S, Kikuchi J, Saito S et al.  
+**Journal:** Immunology letters (2024)  
+**PMID:** 39103125  **DOI:** 10.1016/j.imlet.2024.106905
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: We focused to analyze the time-course changes at pre- and post-flare of T peripheral helper (Tph) cells and circulating T follicular helper (Tfh) cells in the blood of patients with systemi...
+
+### Comparison of B-Cell Lupus and Lymphoma Using a Novel Immune Imbalance Transcriptomics Algorithm Reveals Potential Therapeutic Targets.
+**Authors:** Rapier-Sharman N, Kim S, Mudrow M, Told MT, Fischer L et al.  
+**Journal:** Genes (2024)  
+**PMID:** 39336806  **DOI:** 10.3390/genes15091215
+**Entities:** SLE  
+**Abstract:** BACKGROUND/OBJECTIVES: Systemic lupus erythematosus (lupus) and B-cell lymphoma (lymphoma) co-occur at higher-than-expected rates and primarily depend on B cells for their pathology. These observation...
+
+### A novel long noncoding RNA ENST00000597482 serves as a potential biomarker for disease activity and diagnosis of systemic lupus erythematosus.
+**Authors:** Wang C, Yuan S, Zeng Y, Li W, Ye J et al.  
+**Journal:** Lupus (2024)  
+**PMID:** 39037598  **DOI:** 10.1177/09612033241266988
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: Emerging evidence indicate that long noncoding RNAs (lncRNAs) may play an important role in the pathogenesis of systemic lupus erythematosus (SLE) however, the contribution of lncRNAs to S...
+
+### Differences in the expression of long noncoding RNAs in peripheral blood mononuclear cells indicate potential biomarkers for rheumatoid arthritis.
+**Authors:** Li HM, Wang LJ, Wang YP, Li XM, Pan HF  
+**Journal:** International immunopharmacology (2024)  
+**PMID:** 38733828  **DOI:** 10.1016/j.intimp.2024.112218
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVE: Long noncoding RNAs (lncRNAs) play an increasingly important role in various autoimmune diseases. We aimed to characterize the expression profiles of lncRNAs in peripheral blood mononuclear...
+
+### Unlocking the secrets of NPSLE: the role of dendritic cell-secreted CCL2 in blood-brain barrier disruption.
+**Authors:** Wang L, Zheng G, Wang P, Jia X  
+**Journal:** Frontiers in immunology (2024)  
+**PMID:** 39403387  **DOI:** 10.3389/fimmu.2024.1343805
+**Entities:** BBB, SLE, CNS lupus  
+**Abstract:** BACKGROUND: This study employed RNA-seq technology and meta-analysis to unveil the molecular mechanisms of neuropsychiatric systemic lupus erythematosus (NPSLE) within the central nervous system. METH...
+
+### Platelet-to-lymphocyte ratio as a biomarker of systemic inflammation in systemic lupus erythematosus: A meta-analysis and systematic review.
+**Authors:** Lee YH, Song GG  
+**Journal:** PloS one (2024)  
+**PMID:** 38753735  **DOI:** 10.1371/journal.pone.0303665
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: The objective of this study was to evaluate the relationship between the platelet-to-lymphocyte ratio (PLR) and systemic lupus erythematosus (SLE). Additionally, the study aimed to establis...
+
+### Molecular Hydrogen Therapy in Aneurysmal SAH With RA and Newly-diagnosed SLE, Complicated With Acute Ischemic Infarction: A Case Report of Improved Immune Markers Including Tr1 Cells, Breg Cells and TIM3 Expression on Tc Cells.
+**Authors:** Chen JY, Lu JW, Feng SW, Ho YJ, Lui SW et al.  
+**Journal:** In vivo (Athens, Greece) (2024)  
+**PMID:** 39477420  **DOI:** 10.21873/invivo.13799
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** BACKGROUND/AIM: Most nontraumatic subarachnoid hemorrhages (SAHs) are caused by ruptured saccular aneurysms, often resulting in a devastating clinical event characterized by high mortality and signifi...
+
+### Semaphorin 4A as a Potential Biomarker for Diagnosis of Systemic Lupus Erythematosus.
+**Authors:** He R, Tan X, Xiang J, Zhu J, Jiang Y et al.  
+**Journal:** Immunological investigations (2023)  
+**PMID:** 36239661  **DOI:** 10.1080/08820139.2022.2134024
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Semaphorin 4A (Sema4A) is an immunoregulatory molecule that is closely related to the pathogenesis of some autoimmune diseases. However, the relationship between Sema4A and systemic lupus ...
+
+### B cell subsets-related biomarkers and molecular pathways for systemic lupus erythematosus by transcriptomics analyses.
+**Authors:** Song S, Zhang JY, Liu FY, Zhang HY, Li XF et al.  
+**Journal:** International immunopharmacology (2023)  
+**PMID:** 37741131  **DOI:** 10.1016/j.intimp.2023.110968
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE), an autoimmune disease, is characterised by B-cell abnormalities and a loss of tolerance that can produce autoantibody. However, the imperative genes and...
+
+### The exploration of shared genes and molecular mechanisms of systemic lupus erythematosus and atherosclerosis.
+**Authors:** Fan JL, Wu D, Zhu TT, Tian XL, Liu SJ et al.  
+**Journal:** Lupus (2023)  
+**PMID:** 36480924  **DOI:** 10.1177/09612033221144596
+**Entities:** TNF-α, SLE, NF-kB  
+**Abstract:** OBJECTIVE: Despite widespread recognition, the mechanisms underlying the relationship between systemic lupus erythematosus (SLE) and atherosclerosis (AS) are still unclear. Our study aimed to explore ...
+
+### Galectin-3 Mediates NETosis and Acts as an Autoantigen in Systemic Lupus Erythematosus-Associated Diffuse Alveolar Haemorrhage.
+**Authors:** Chen SY, Wang CT, Chen CY, Kuo PY, Wang CR et al.  
+**Journal:** International journal of molecular sciences (2023)  
+**PMID:** 37298447  **DOI:** 10.3390/ijms24119493
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a systemic autoimmune disease with enhanced NETosis and impaired degradation of neutrophil extracellular traps (NETs). Galectin-3 is a β-galactoside binding prote...
+
+### Phenotypic and proteomic analysis of plasma extracellular vesicles highlights them as potential biomarkers of primary Sjögren syndrome.
+**Authors:** Ferrant J, Pontis A, Zimmermann F, Dingli F, Poullet P et al.  
+**Journal:** Frontiers in immunology (2023)  
+**PMID:** 37529039  **DOI:** 10.3389/fimmu.2023.1207545
+**Entities:** SLE  
+**Abstract:** Sjögren syndrome (SjS) is an autoimmune disease characterized by the destruction of the exocrine gland epithelia, causing a dryness of mucosa called sicca symptoms, and whose main life-threatening com...
+
+### Blood transcriptome analysis revealed the crosstalk between severe COVID-19 and systemic lupus erythematosus.
+**Authors:** Meng R, Zhang N, Yang F, Xu Z, Wu Z et al.  
+**Journal:** The Journal of infection (2023)  
+**PMID:** 36775249  **DOI:** 10.1016/j.jinf.2023.02.011
+**Entities:** —  
+**Abstract:** 
+
+### [Identification of core pathogenic genes and pathways in elderly osteoporosis based on bioinformatics analysis].
+**Authors:** Wang C, Jiang X, Li Q, Zhang YZ, Tao JF et al.  
+**Journal:** Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine] (2023)  
+**PMID:** 37400220  **DOI:** 10.3760/cma.j.cn112150-20230221-00140
+**Entities:** —  
+**Abstract:** 
+
+### Deep stratification by transcriptome molecular characters for precision treatment of patients with systemic lupus erythematosus.
+**Authors:** Qiao J, Zhang SX, Chang MJ, Zhao R, Song S et al.  
+**Journal:** Rheumatology (Oxford, England) (2023)  
+**PMID:** 36308437  **DOI:** 10.1093/rheumatology/keac625
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To leverage the high clinical heterogeneity of systemic lupus erythematosus (SLE), we developed and validated a new stratification scheme by integrating genome-scale transcriptomic profile...
+
+### Analytical and Biological Variability of a Commercial Modified Aptamer Assay in Plasma Samples of Patients with Chronic Kidney Disease.
+**Authors:** Dubin RF, Deo R, Ren Y, Lee H, Shou H et al.  
+**Journal:** The journal of applied laboratory medicine (2023)  
+**PMID:** 36705086  **DOI:** 10.1093/jalm/jfac145
+**Entities:** TNF-α, SLE  
+**Abstract:** BACKGROUND: We carried out a study of the aptamer proteomic assay, SomaScan V4, to evaluate the analytical and biological variability of the assay in plasma samples of patients with moderate to severe...
+
+### Evaluation of Serum Visfatin as a Biomarker of Lupus Nephritis in Egyptian Patients with Systemic Lupus Erythematosus.
+**Authors:** Shaker A, Fayed A, Morad MA, Labib S, Elmessiery RM et al.  
+**Journal:** Saudi journal of kidney diseases and transplantation : an official publication of the Saudi Center for Organ Transplantation, Saudi Arabia (2023)  
+**PMID:** 38995285  **DOI:** 10.4103/sjkdt.sjkdt_176_22
+**Entities:** SLE  
+**Abstract:** One of the most significant consequences of systemic lupus erythematosus (SLE) is lupus nephritis (LN). Visfatin, an adipokine that is significantly expressed in visceral fat and is a marker of endoth...
+
+### Transcriptomic and proteomic profiling reveals distinct pathogenic features of peripheral non-classical monocytes in systemic lupus erythematosus.
+**Authors:** Stergioti EM, Manolakou T, Sentis G, Samiotaki M, Kapsala N et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2023)  
+**PMID:** 37678715  **DOI:** 10.1016/j.clim.2023.109765
+**Entities:** SLE  
+**Abstract:** Peripheral blood monocytes propagate inflammation in systemic lupus erythematosus (SLE). Three major populations of monocytes have been recognized namely classical (CM), intermediate (IM) and non-clas...
+
+### Modeling of clinical phenotypes in systemic lupus erythematosus based on the platelet transcriptome and FCGR2a genotype.
+**Authors:** Cornwell MG, Bannoudi HE, Luttrell-Williams E, Engel A, Barrett TJ et al.  
+**Journal:** Journal of translational medicine (2023)  
+**PMID:** 37029410  **DOI:** 10.1186/s12967-023-04059-w
+**Entities:** SLE  
+**Abstract:** BACKGROUND: The clinical heterogeneity of SLE with its complex pathogenesis remains challenging as we strive to provide optimal management. The contribution of platelets to endovascular homeostasis, i...
+
+### Revealing common differential mRNAs, signaling pathways, and immune cells in blood, glomeruli, and tubulointerstitium of lupus nephritis patients based on transcriptomic data.
+**Authors:** Zhao H, Zheng D  
+**Journal:** Renal failure (2023)  
+**PMID:** 37334926  **DOI:** 10.1080/0886022X.2023.2215344
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a potentially fatal autoimmune disease. The purpose of this study was to find potential key molecular markers of LN to aid in the early diagnosis and management of the disease....
+
+### CD56brightCD16- to CD57+CD56dimCD16+ NK cell ratio discriminates disease activity and renal involvement in patients with systemic lupus erythematosus.
+**Authors:** Li H, Geng L, Cao Z, Jin Z, Yan Q et al.  
+**Journal:** Clinical and experimental rheumatology (2023)  
+**PMID:** 36826804  **DOI:** 10.55563/clinexprheumatol/o6bjl8
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: We aimed to discriminate subpopulations of peripheral natural killer (NK) cells of patients with systemic lupus erythematosus (SLE) and evaluate their usability in monitoring disease activ...
+
+### Rapid efficacy of anifrolumab across multiple subtypes of recalcitrant cutaneous lupus erythematosus parallels changes in discrete subsets of blood transcriptomic and cellular biomarkers.
+**Authors:** Carter LM, Wigston Z, Laws P, Vital EM  
+**Journal:** The British journal of dermatology (2023)  
+**PMID:** 36944572  **DOI:** 10.1093/bjd/ljad089
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Observations with rituximab suggest B-cell independent mechanisms of cutaneous lupus erythematosus (CLE) in systemic lupus erythematosus (SLE), especially discoid lupus erythematosus (DLE)...
+
+### Deconvolution of whole blood transcriptomics identifies changes in immune cell composition in patients with systemic lupus erythematosus (SLE) treated with mycophenolate mofetil.
+**Authors:** Akthar M, Nair N, Carter LM, Vital EM, Sutton E et al.  
+**Journal:** Arthritis research & therapy (2023)  
+**PMID:** 37391799  **DOI:** 10.1186/s13075-023-03089-5
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a clinically and biologically heterogeneous autoimmune disease. We explored whether the deconvolution of whole blood transcriptomic data could identif...
+
+### Letter to the editor: testing the effectiveness of MyPROSLE in classifying patients with lupus nephritis.
+**Authors:** Leventhal EL, Daamen AR, Lipsky PE  
+**Journal:** Briefings in bioinformatics (2023)  
+**PMID:** 37670507  **DOI:** 10.1093/bib/bbad322
+**Entities:** SLE  
+**Abstract:** Because of the clinical heterogeneity among patients with systemic lupus erythematosus (SLE), developing molecular profiles that predict clinical features can be useful in creating a personalized appr...
+
+### Serum proteome and metabolome uncover novel biomarkers for the assessment of disease activity and diagnosing of systemic lupus erythematosus.
+**Authors:** He J, Tang D, Liu D, Hong X, Ma C et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2023)  
+**PMID:** 37075949  **DOI:** 10.1016/j.clim.2023.109330
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease affecting thousands of people. There are still no effective biomarkers for SLE diagnosis and disease activity assessment. We performed prote...
+
+### A network-based approach reveals long non-coding RNAs associated with disease activity in lupus nephritis: key pathways for flare and potential biomarkers to be used as liquid biopsies.
+**Authors:** Sentis G, Loukogiannaki C, Malissovas N, Nikolopoulos D, Manolakou T et al.  
+**Journal:** Frontiers in immunology (2023)  
+**PMID:** 37475860  **DOI:** 10.3389/fimmu.2023.1203848
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: A blood-based biomarker is needed to assess lupus nephritis (LN) disease activity, minimizing the need for invasive kidney biopsies. Long non-coding RNAs (lncRNAs) are known to regulate gen...
+
+### Targeted multiomics in childhood-onset SLE reveal distinct biological phenotypes associated with disease activity: results from an explorative study.
+**Authors:** Wahadat MJ, van Tilburg SJ, Mueller YM, de Wit H, Van Helden-Meeuwsen CG et al.  
+**Journal:** Lupus science & medicine (2023)  
+**PMID:** 37012057  **DOI:** 10.1136/lupus-2022-000799
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To combine targeted transcriptomic and proteomic data in an unsupervised hierarchical clustering method to stratify patients with childhood-onset SLE (cSLE) into similar biological phenotyp...
+
+### Rheumatoid arthritis, systemic lupus erythematosus and primary Sjögren's syndrome shared megakaryocyte expansion in peripheral blood.
+**Authors:** Wang Y, Xie X, Zhang C, Su M, Gao S et al.  
+**Journal:** Annals of the rheumatic diseases (2022)  
+**PMID:** 34462261  **DOI:** 10.1136/annrheumdis-2021-220066
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVES: Rheumatoid arthritis (RA), systemic lupus erythematosus (SLE) and primary Sjögren's syndrome (pSS) share many clinical manifestations and serological features. The aim of this study was to...
+
+### Single-cell transcriptomics reveals distinct effector profiles of infiltrating T cells in lupus skin and kidney.
+**Authors:** Dunlap GS, Billi AC, Xing X, Ma F, Maz MP et al.  
+**Journal:** JCI insight (2022)  
+**PMID:** 35290245  **DOI:** 10.1172/jci.insight.156341
+**Entities:** SLE  
+**Abstract:** Cutaneous lupus is commonly present in patients with systemic lupus erythematosus (SLE). T cells have been strongly suspected to contribute to the pathology of cutaneous lupus; however, our understand...
+
+### Low serum uromodulin levels and their association with lupus flares.
+**Authors:** David BL, Ivan GJ, Emilio PE, Daniela MJ, Betsabe CH et al.  
+**Journal:** PloS one (2022)  
+**PMID:** 36301848  **DOI:** 10.1371/journal.pone.0276481
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Only two previous studies in systemic lupus erythematosus (SLE) patients have identified that the blood concentrations of uromodulin are lower in nephritis. However, none of them had evalu...
+
+### Triple-threat quantitative multiplexed plasma proteomics analysis on immune complex disease MRL-lpr mice.
+**Authors:** Gaun A, Preciado López M, Olsson N, Wang JCK, Chan LJG et al.  
+**Journal:** Proteomics (2022)  
+**PMID:** 35964289  **DOI:** 10.1002/pmic.202100242
+**Entities:** SLE, MRL/lpr  
+**Abstract:** Systemic lupus erythematosus is a common autoimmune inflammatory disease which is associated with increases in autoantibodies and immune complexes that deposit in the kidney. The MRL-lpr mouse is a co...
+
+### Study on the Relationship between lncRNA Gene Polymorphism and Systemic Lupus Erythematosus.
+**Authors:** Guan X, Liu D, Xing Y, Guan X  
+**Journal:** Computational and mathematical methods in medicine (2022)  
+**PMID:** 35265170  **DOI:** 10.1155/2022/4446016
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune disease that can cause damage to multiple systems of the body. A number of studies have shown that long-chain noncoding RNA (lncRNA) can...
+
+### Urine proteomic insights from the belimumab in lupus nephritis trial.
+**Authors:** Weeding E, Fava A, Mohan C, Magder L, Goldman D et al.  
+**Journal:** Lupus science & medicine (2022)  
+**PMID:** 36167482  **DOI:** 10.1136/lupus-2022-000763
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Urine proteomic approaches have shown promise in identifying biological pathways in lupus nephritis (LN) which are not captured on renal histopathology or by measurement of proteinuria alon...
+
+### Combined proteomics and single cell RNA-sequencing analysis to identify biomarkers of disease diagnosis and disease exacerbation for systemic lupus erythematosus.
+**Authors:** Li Y, Ma C, Liao S, Qi S, Meng S et al.  
+**Journal:** Frontiers in immunology (2022)  
+**PMID:** 36524113  **DOI:** 10.3389/fimmu.2022.969509
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease for which there is no cure. Effective diagnosis and precise assessment of disease exacerbation remains a major challeng...
+
+### Identification of Key Biomarkers in Systemic Lupus Erythematosus by a Multi-Cohort Analysis.
+**Authors:** Wei M, Dong Q, Chen S, Wang J, Yang H et al.  
+**Journal:** Frontiers in immunology (2022)  
+**PMID:** 35860258  **DOI:** 10.3389/fimmu.2022.928623
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease that affects multiple body systems with heterogeneous clinical manifestations. Since gene expression analyses have been accomplished on dive...
+
+### Immune-relevant genes of systemic lupus erythematosus by transcriptome profiling analysis.
+**Authors:** Lv J, Chen L, Wang X, Gao Q, Zhao L  
+**Journal:** Cytokine (2022)  
+**PMID:** 35964416  **DOI:** 10.1016/j.cyto.2022.155975
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Our study aimed to reveal the roles of long noncoding RNA (lncRNA) and immune-relevant genes in systemic lupus erythematosus (SLE). METHODS: Expression profiling dataset GSE65391 consisted ...
+
+### Identification of Diagnostic Gene Markers and Immune Infiltration in Systemic Lupus.
+**Authors:** Hu H, He C  
+**Journal:** Computational and mathematical methods in medicine (2022)  
+**PMID:** 35558576  **DOI:** 10.1155/2022/3386999
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune disease involving multiple organs, with atypical clinical manifestations and indefinite diagnosis and treatment. So far, the etiology of...
+
+### TMT-based quantitative proteomics analysis and potential serum protein biomarkers for systemic lupus erythematosus.
+**Authors:** Zhou G, Wei P, Lan J, He Q, Guo F et al.  
+**Journal:** Clinica chimica acta; international journal of clinical chemistry (2022)  
+**PMID:** 35810799  **DOI:** 10.1016/j.cca.2022.06.031
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) was not only a typical systemic autoimmune disease, but also one of the most challenging heterogeneous diseases for physicians. Currently, the pathogenesis of SLE wa...
+
+### Autoimmune gene expression profiling of fingerstick whole blood in Chronic Fatigue Syndrome.
+**Authors:** Wang Z, Waldman MF, Basavanhally TJ, Jacobs AR, Lopez G et al.  
+**Journal:** Journal of translational medicine (2022)  
+**PMID:** 36284352  **DOI:** 10.1186/s12967-022-03682-3
+**Entities:** Aβ42, SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) is a debilitating condition that can lead to severe impairment of physical, psychological, cognitive, social, and occupational f...
+
+### Elevated CD19+Siglec-10+ B cell levels are correlated with systemic lupus erythematosus disease activity.
+**Authors:** Ju B, Wang J, Mo L, Huang J, Hao Z et al.  
+**Journal:** International immunopharmacology (2022)  
+**PMID:** 34857478  **DOI:** 10.1016/j.intimp.2021.108403
+**Entities:** chloroquine, SLE, hydroxychloroquine, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease characterized by B cell dysregulation and the breakdown of self-tolerance, leading to pathogenic autoantibody production....
+
+### Enrichment of Complement, Immunoglobulins, and Autoantibody Targets in the Proteome of Platelets from Patients with Systemic Lupus Erythematosus.
+**Authors:** Linge CP, Jern A, Tydén H, Gullstrand B, Yan H et al.  
+**Journal:** Thrombosis and haemostasis (2022)  
+**PMID:** 35419777  **DOI:** 10.1055/a-1825-2915
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a complex disease characterized by autoimmunity toward apoptotic cells, excessive amounts of circulating immune complexes, and complement activation. ...
+
+### Transcriptome analysis of peripheral blood mononuclear cells in patients with type 1 diabetes mellitus.
+**Authors:** Wang Z, Zhang L, Tang F, Yang Z, Wang M et al.  
+**Journal:** Endocrine (2022)  
+**PMID:** 35976509  **DOI:** 10.1007/s12020-022-03163-z
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** PURPOSE: Type 1 diabetes mellitus (T1DM) is a chronic autoimmune disease characterized by the destruction of pancreatic β cells. The goal of this study was to explore potential biological biomarkers f...
+
+### A unique circulating miRNA profile highlights thrombo-inflammation in Behçet's syndrome.
+**Authors:** Emmi G, Bagni G, Lastraioli E, Di Patti F, Bettiol A et al.  
+**Journal:** Annals of the rheumatic diseases (2022)  
+**PMID:** 34844932  **DOI:** 10.1136/annrheumdis-2021-220859
+**Entities:** ROS, oxidative stress, SLE  
+**Abstract:** OBJECTIVES: Behçet's syndrome (BS) is a rare systemic vasculitis often complicated by thrombotic events. Given the lack of validated biomarkers, BS diagnosis relies on clinical criteria.In search of n...
+
+### Proteomic Analyses Reveal Higher Levels of Neutrophil Activation in Men Than in Women With Systemic Lupus Erythematosus.
+**Authors:** Cai ML, Gui L, Huang H, Zhang YK, Zhang L et al.  
+**Journal:** Frontiers in immunology (2022)  
+**PMID:** 35799787  **DOI:** 10.3389/fimmu.2022.911997
+**Entities:** ROS, glutathione, SLE, interferon-alpha  
+**Abstract:** OBJECTIVE: Systemic Lupus Erythematosus (SLE) is a systemic autoimmune disease that displays a significant gender difference in terms of incidence and severity. However, the underlying mechanisms acco...
+
+### A 28-Year-Old Woman Presenting with a Clinical Flare of Systematic Lupus Erythematosus and Abdominal Pain Due to Rectus Sheath Hematoma.
+**Authors:** Liao JL, Zha FY, Smyth B, Xiong ZY  
+**Journal:** The American journal of case reports (2022)  
+**PMID:** 35704516  **DOI:** 10.12659/AJCR.935472
+**Entities:** chloroquine, SLE, hydroxychloroquine  
+**Abstract:** BACKGROUND A flare, or flare-up, of systematic lupus erythematosus (SLE) is diagnosed by an increase in disease activity in one or more organs, new symptoms, or changes in laboratory measurements. A h...
+
+### Advances in proteomic profiling of pediatric kidney diseases.
+**Authors:** Cummins TD, Korte EA, Bhayana S, Merchant ML, Barati MT et al.  
+**Journal:** Pediatric nephrology (Berlin, Germany) (2022)  
+**PMID:** 35220505  **DOI:** 10.1007/s00467-022-05497-2
+**Entities:** SLE  
+**Abstract:** Chronic kidney disease (CKD) can progress to kidney failure and require dialysis or transplantation, while early diagnosis can alter the course of disease and lead to better outcomes in both pediatric...
+
+### Lessons From Transcriptome Analysis of Autoimmune Diseases.
+**Authors:** Nagafuchi Y, Yanaoka H, Fujio K  
+**Journal:** Frontiers in immunology (2022)  
+**PMID:** 35663941  **DOI:** 10.3389/fimmu.2022.857269
+**Entities:** —  
+**Abstract:** Various immune cell types, including monocytes, macrophages, and adaptive immune T and B cells, play major roles in inflammation in systemic autoimmune diseases. However, the precise contribution of t...
+
+### Neutrophil to lymphocyte ratio and platelet to lymphocyte ratio reflect disease activity and flares in patients with systemic lupus erythematosus - A prospective study.
+**Authors:** Cho J, Liang S, Lim SHH, Lateef A, Tay SH et al.  
+**Journal:** Joint bone spine (2022)  
+**PMID:** 35032639  **DOI:** 10.1016/j.jbspin.2022.105342
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To determine the association between neutrophil to lymphocyte ratio (NLR) and platelet to lymphocyte ratio (PLR) with disease activity and flares in an inception cohort of patients with sy...
+
+### SCARF1-Induced Efferocytosis Plays an Immunomodulatory Role in Humans, and Autoantibodies Targeting SCARF1 Are Produced in Patients with Systemic Lupus Erythematosus.
+**Authors:** Jorge AM, Lao T, Kim R, Licciardi S, El Khoury J et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2022)  
+**PMID:** 35082161  **DOI:** 10.4049/jimmunol.2100532
+**Entities:** SLE  
+**Abstract:** Deficiency in the clearance of cellular debris is a major pathogenic factor in the emergence of autoimmune diseases. We previously demonstrated that mice deficient for scavenger receptor class F membe...
+
+### The role of MBL, PCT, CRP, neutrophil-lymphocyte ratio, and platelet lymphocyte ratio in differentiating infections from flares in lupus.
+**Authors:** Musunuri B, Tripathy R, Padhi S, Panda AK, Das BK  
+**Journal:** Clinical rheumatology (2022)  
+**PMID:** 35835900  **DOI:** 10.1007/s10067-022-06285-x
+**Entities:** SLE  
+**Abstract:** BACKGROUND: The distinction between infection and flare in systemic lupus erythematosus (SLE) has always been a dilemma for clinicians as the clinical and biochemical profiles overlap. The present stu...
+
+### Expression characteristics of interferon-stimulated genes and possible regulatory mechanisms in lupus patients using transcriptomics analyses.
+**Authors:** Deng Y, Zheng Y, Li D, Hong Q, Zhang M et al.  
+**Journal:** EBioMedicine (2021)  
+**PMID:** 34284174  **DOI:** 10.1016/j.ebiom.2021.103477
+**Entities:** SLE, interferon-alpha, MRL/lpr  
+**Abstract:** BACKGROUND: Type I interferon signature is one of the most important features of systemic lupus erythematosus (SLE), which indicates an active immune response to antigen invasion. Characteristics of t...
+
+### Expression of DDX11 and DNM1L at the 12p11 Locus Modulates Systemic Lupus Erythematosus Susceptibility.
+**Authors:** Saeed M, Ibáñez-Costa A, Patiño-Trives AM, Muñoz-Barrera L, Collantes Estévez E et al.  
+**Journal:** International journal of molecular sciences (2021)  
+**PMID:** 34299244  **DOI:** 10.3390/ijms22147624
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: This study employed genetic and functional analyses using OASIS meta-analysis of multiple existing GWAS and gene-expression datasets to identify novel SLE genes. METHODS: Four hundred and ...
+
+### Identification of a Novel Serum Proteomic Signature for Primary Sjögren's Syndrome.
+**Authors:** Padern G, Duflos C, Ferreira R, Assou S, Guilpain P et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 33708222  **DOI:** 10.3389/fimmu.2021.631539
+**Entities:** BDNF, SLE, rheumatoid arthritis  
+**Abstract:** CONTEXT: Primary Sjögren's syndrome (pSS) is a complex heterogeneous autoimmune disease (AID) which can mimic rheumatoid arthritis (RA) or systemic lupus erythematosus (SLE). Our exploratory study inv...
+
+### Novel signatures associated with systemic lupus erythematosus clinical response to IFN-α/-ω inhibition.
+**Authors:** Seridi L, Cesaroni M, Orillion A, Schreiter J, Chevrier M et al.  
+**Journal:** Lupus (2021)  
+**PMID:** 33626969  **DOI:** 10.1177/0961203321995576
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: We aimed to identify transcriptional gene signatures predictive of clinical response, for pharmacodynamic evaluation, and to provide mechanistic insight into JNJ-55920839, a human IgG1κ ne...
+
+### Evaluation of systemic lupus erythematosus disease activity using anti-α-enolase antibody and RDW.
+**Authors:** Huang Y, Chen L, Zhu B, Han H, Hou Y et al.  
+**Journal:** Clinical and experimental medicine (2021)  
+**PMID:** 32857322  **DOI:** 10.1007/s10238-020-00657-w
+**Entities:** SLE  
+**Abstract:** The objective of the study was to investigate the value of anti-α-enolase antibody (Ab) combined with RDW in evaluating the activity of systemic lupus erythematosus (SLE). Levels of serum anti-α-enola...
+
+### A Novel Serum tsRNA for Diagnosis and Prediction of Nephritis in SLE.
+**Authors:** Yang P, Zhang X, Chen S, Tao Y, Ning M et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34867955  **DOI:** 10.3389/fimmu.2021.735105
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: Dysregulation of transfer RNA (tRNA)-derived small noncoding RNA (tsRNA) signatures in human serum has been found in various diseases. Here, we determine whether the signatures of tsRNAs in...
+
+### Predictive Biomarker Panel in Proliferative Lupus Nephritis- Two-Dimensional Shotgun Proteomics.
+**Authors:** Ghasemi M, Kalantari S, Zubarev RA, Nafar M, Saei AA et al.  
+**Journal:** Iranian journal of kidney diseases (2021)  
+**PMID:** 33764323  
+**Entities:** ROS, oxidative stress, dopamine, SLE  
+**Abstract:** INTRODUCTION: Lupus nephritis (LN) is one of the most serious complications of systemic lupus erythematous (SLE). With no specific clinical or laboratory manifestation to predict response to treatment...
+
+### Integrated transcriptome profiling in THP-1 macrophages infected with bunyavirus SFTSV.
+**Authors:** Yan JM, Zhang WK, Li F, Zhou CM, Yu XJ  
+**Journal:** Virus research (2021)  
+**PMID:** 34637813  **DOI:** 10.1016/j.virusres.2021.198594
+**Entities:** IL-6, TNF-α, SLE  
+**Abstract:** Severe fever with thrombocytopenia syndrome virus (SFTSV) is a tick-borne bunyavirus that causes an emerging hemorrhagic fever termed SFTS with high mortality. However, knowledge of SFTSV-host interac...
+
+### miR-183-5p Is a Potential Molecular Marker of Systemic Lupus Erythematosus.
+**Authors:** Zhou S, Zhang J, Luan P, Ma Z, Dang J et al.  
+**Journal:** Journal of immunology research (2021)  
+**PMID:** 34036107  **DOI:** 10.1155/2021/5547635
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: To investigate microRNA (miRNA) expression profiles in individuals with systemic lupus erythematosus (SLE) and identify the valuable miRNA biomarkers in diagnosing and monitoring SLE. METHO...
+
+### Urine soluble urokinase plasminogen activator receptor as a potential biomarker of lupus nephritis activity.
+**Authors:** Burcsár S, Toldi G, Kovács L, Szalay B, Vásárhelyi B et al.  
+**Journal:** Biomarkers : biochemical indicators of exposure, response, and susceptibility to chemicals (2021)  
+**PMID:** 33825610  **DOI:** 10.1080/1354750X.2021.1910343
+**Entities:** SLE  
+**Abstract:** There is a lack of non-invasive biomarkers to identify lupus nephritis (LN). Soluble urokinase plasminogen activator receptor (suPAR) is a sensitive biomarker of ongoing inflammation and a potential m...
+
+### Discovery of NEU1 as a candidatedone. renal biomarker for proliferative lupus nephritis chronicity.
+**Authors:** Mao Z, Tan Y, Yu F, Zhao M  
+**Journal:** Lupus science & medicine (2021)  
+**PMID:** 34872988  **DOI:** 10.1136/lupus-2021-000569
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Proteomic approach was applied to identify candidate biomarkers of chronicity in patients with proliferative lupus nephritis (LN), and their clinicopathological significance and prognostic ...
+
+### BPI overexpression suppresses Treg differentiation and induces exosome-mediated inflammation in systemic lupus erythematosus.
+**Authors:** Chuang HC, Chen MH, Chen YM, Yang HY, Ciou YR et al.  
+**Journal:** Theranostics (2021)  
+**PMID:** 34815797  **DOI:** 10.7150/thno.63743
+**Entities:** SLE  
+**Abstract:** 
+
+### CD3+CD4+gp130+ T Cells Are Associated With Worse Disease Activity in Systemic Lupus Erythematosus Patients.
+**Authors:** Mohd Shukri ND, Farah Izati A, Wan Ghazali WS, Che Hussin CM, Wong KK  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34149710  **DOI:** 10.3389/fimmu.2021.675250
+**Entities:** SLE  
+**Abstract:** The receptors for IL-35, IL-12Rβ2 and gp130, have been implicated in the inflammatory pathophysiology of autoimmune diseases. In this study, we set out to investigate the serum IL-35 levels and the su...
+
+### B Cell Signatures Distinguish Cutaneous Lupus Erythematosus Subtypes and the Presence of Systemic Disease Activity.
+**Authors:** Abernathy-Close L, Lazar S, Stannard J, Tsoi LC, Eddy S et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34868043  **DOI:** 10.3389/fimmu.2021.775353
+**Entities:** SLE  
+**Abstract:** Cutaneous lupus erythematosus (CLE) is a chronic inflammatory skin disease characterized by a diverse cadre of clinical presentations. CLE commonly occurs in patients with systemic lupus erythematosus...
+
+### Reversible dysregulation of renal circadian rhythm in lupus nephritis.
+**Authors:** Mishra R, Bethunaickan R, Berthier CC, Yi Z, Strohl JJ et al.  
+**Journal:** Molecular medicine (Cambridge, Mass.) (2021)  
+**PMID:** 34488619  **DOI:** 10.1186/s10020-021-00361-9
+**Entities:** SLE  
+**Abstract:** BACKGROUND: We have found disruption of expression of major transcriptional regulators of circadian rhythm in the kidneys of several mouse models of lupus nephritis. Here we define the consequence of ...
+
+### Expression profile and diagnostic value of circRNAs in peripheral blood from patients with systemic lupus erythematosus.
+**Authors:** Luo Q, Li X, Fu B, Zhang L, Fang L et al.  
+**Journal:** Molecular medicine reports (2021)  
+**PMID:** 33169172  **DOI:** 10.3892/mmr.2020.11639
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Circular RNAs (circRNAs) have gained attention due to their performance in disease diagnosis. However, the characteristics of circRNAs in peripheral blood from patients with systemic lupus erythematos...
+
+### Cross-sectional study of plasma Axl, ferritin, IGFBP4 and sTNFR2 as biomarkers of disease activity in childhood-onset SLE: A study of the Pediatric Nephrology Research Consortium.
+**Authors:** Soliman SA, Haque A, Mason S, Greenbaum LA, Hicks MJ et al.  
+**Journal:** Lupus (2021)  
+**PMID:** 33990158  **DOI:** 10.1177/09612033211016100
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: To evaluate the performance of 4 plasma protein markers for detecting disease activity in childhood-onset systemic lupus erythematosus (SLE) patients. METHODS: Eighty-three consecutive pedi...
+
+### Association of elevated serum soluble CD226 levels with the disease activity and flares of systemic lupus erythematosus.
+**Authors:** Nakano M, Ayano M, Kushimoto K, Kawano S, Higashioka K et al.  
+**Journal:** Scientific reports (2021)  
+**PMID:** 34373559  **DOI:** 10.1038/s41598-021-95711-2
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** CD226 is an activating receptor expressed on the cell surface of natural killer cells and T cells. Although CD226 polymorphism is known to be involved in systemic lupus erythematosus (SLE), the involv...
+
+### Increased plasma levels of Gas6 and its soluble tyrosine kinase receptors Mer and Axl are associated with immunological activity and severity of lupus nephritis.
+**Authors:** Bellan M, Quaglia M, Nerviani A, Mauro D, Lewis M et al.  
+**Journal:** Clinical and experimental rheumatology (2021)  
+**PMID:** 32573415  **DOI:** 10.55563/clinexprheumatol/xyylza
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Growth arrest-specific 6 (Gas6) and its receptors have been shown to play a crucial role in the homeostasis of the innate immune system by regulating apoptosis and inflammation. We aimed t...
+
+### Hsa_circ_0010957 level is increased and sponges microRNA‑125b in CD4+ T cells of patients with systemic lupus erythematosus.
+**Authors:** He S, Du H, Wang Y, Shi X, Zhou Y  
+**Journal:** Molecular medicine reports (2021)  
+**PMID:** 33880592  **DOI:** 10.3892/mmr.2021.12108
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a severe autoimmune disorder, the pathogenesis of which remains largely unknown. The present study aimed to investigate the role and mechanism of circular RNAs in...
+
+### Integrated Transcriptome Profiling Revealed That Elevated Long Non-Coding RNA-AC007278.2 Expression Repressed CCR7 Transcription in Systemic Lupus Erythematosus.
+**Authors:** You Y, Zhao X, Wu Y, Mao J, Ge L et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34220794  **DOI:** 10.3389/fimmu.2021.615859
+**Entities:** SLE  
+**Abstract:** PURPOSE: Systemic lupus erythematosus (SLE) is a serious autoimmune disease. Its molecular pathogenesis, especially the long non-coding RNA (lncRNA) function, remains unclear. We want to investigate t...
+
+### Increased Proportion of CD226+ B Cells Is Associated With the Disease Activity and Prognosis of Systemic Lupus Erythematosus.
+**Authors:** Nakano M, Ayano M, Kushimoto K, Kawano S, Higashioka K et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34367178  **DOI:** 10.3389/fimmu.2021.713225
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: CD226, an activating receptor expressed on the surface of natural killer (NK) cells and T cells, is also seen on B cells and CD226 polymorphism is associated with systemic lupus erythemato...
+
+### Milk fat globule epidermal growth factor 8 (MFG-E8) on monocytes is a novel biomarker of disease activity in systemic lupus erythematosus.
+**Authors:** Ushikubo M, Saito S, Kikuchi J, Takeshita M, Yoshimoto K et al.  
+**Journal:** Lupus (2021)  
+**PMID:** 33115371  **DOI:** 10.1177/0961203320967761
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Milk fat globule epidermal growth factor (MFG-E8) is related secreted protein which links phosphatidylserine on apoptotic cells and integrin αvβ3/5 on phagocytes. To clarify the clinical s...
+
+### Transcriptomic analysis of immune cells in a multi-ethnic cohort of systemic lupus erythematosus patients identifies ethnicity- and disease-specific expression signatures.
+**Authors:** Andreoletti G, Lanata CM, Trupin L, Paranjpe I, Jain TS et al.  
+**Journal:** Communications biology (2021)  
+**PMID:** 33883687  **DOI:** 10.1038/s42003-021-02000-9
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease in which outcomes vary among different racial groups. We leverage cell-sorted RNA-seq data (CD14+ monocytes, B cells, CD4+ T cells, and NK c...
+
+### Protein-Based Immunome Wide Association Studies (PIWAS) for the Discovery of Significant Disease-Associated Antigens.
+**Authors:** Haynes WA, Kamath K, Waitz R, Daugherty PS, Shon JC  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 33986742  **DOI:** 10.3389/fimmu.2021.625311
+**Entities:** SLE  
+**Abstract:** Identification of the antigens associated with antibodies is vital to understanding immune responses in the context of infection, autoimmunity, and cancer. Discovering antigens at a proteome scale cou...
+
+### Comparison of Surrogate Markers of the Type I Interferon Response and Their Ability to Mirror Disease Activity in Systemic Lupus Erythematosus.
+**Authors:** Enocsson H, Wetterö J, Eloranta ML, Gullstrand B, Svanberg C et al.  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 34276678  **DOI:** 10.3389/fimmu.2021.688753
+**Entities:** TNF-α, SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Type I interferons (IFNs) are central and reflective of disease activity in systemic lupus erythematosus (SLE). However, IFN-α levels are notoriously difficult to measure and the type I IF...
+
+### Long non-coding RNA expression profiles in neutrophils revealed potential biomarker for prediction of renal involvement in SLE patients.
+**Authors:** Cai B, Cai J, Yin Z, Jiang X, Yao C et al.  
+**Journal:** Rheumatology (Oxford, England) (2021)  
+**PMID:** 33068407  **DOI:** 10.1093/rheumatology/keaa575
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: The long non-coding RNA plays an important role in inflammation and autoimmune diseases. The aim of this study is to screen and identify abnormally expressed lncRNAs in peripheral blood neu...
+
+### Emerging Molecular Markers Towards Potential Diagnostic Panels for Lupus.
+**Authors:** Tan G, Baby B, Zhou Y, Wu T  
+**Journal:** Frontiers in immunology (2021)  
+**PMID:** 35095896  **DOI:** 10.3389/fimmu.2021.808839
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a multifactorial autoimmune disease which can affect various tissues and organs, posing significant challenges for clinical diagnosis and treatment. The etiology ...
+
+### Transcriptomics data: pointing the way to subclassification and personalized medicine in systemic lupus erythematosus.
+**Authors:** Hubbard EL, Grammer AC, Lipsky PE  
+**Journal:** Current opinion in rheumatology (2021)  
+**PMID:** 34410228  **DOI:** 10.1097/BOR.0000000000000833
+**Entities:** SLE  
+**Abstract:** PURPOSE OF REVIEW: To summarize recent studies stratifying SLE patients into subgroups based on gene expression profiling and suggest future improvements for employing transcriptomic data to foster pr...
+
+### Proteomic, biomechanical and functional analyses define neutrophil heterogeneity in systemic lupus erythematosus.
+**Authors:** Bashant KR, Aponte AM, Randazzo D, Rezvan Sangsari P, Wood AJ et al.  
+**Journal:** Annals of the rheumatic diseases (2021)  
+**PMID:** 32988843  **DOI:** 10.1136/annrheumdis-2020-218338
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Low-density granulocytes (LDGs) are a distinct subset of proinflammatory and vasculopathic neutrophils expanded in systemic lupus erythematosus (SLE). Neutrophil trafficking and immune fun...
+
+### The Power of Systems Biology: Insights on Lupus Nephritis from the Accelerating Medicines Partnership.
+**Authors:** Fava A, Raychaudhuri S, Rao DA  
+**Journal:** Rheumatic diseases clinics of North America (2021)  
+**PMID:** 34215367  **DOI:** 10.1016/j.rdc.2021.04.003
+**Entities:** SLE  
+**Abstract:** The Accelerating Medicines Partnership (AMP) SLE Network united resources from academic centers, government, nonprofit, and industry to accelerate discovery in lupus nephritis (LN). The AMP SLE Networ...
+
+### Mapping systemic lupus erythematosus heterogeneity at the single-cell level.
+**Authors:** Nehar-Belaid D, Hong S, Marches R, Chen G, Bolisetty M et al.  
+**Journal:** Nature immunology (2020)  
+**PMID:** 32747814  **DOI:** 10.1038/s41590-020-0743-0
+**Entities:** SLE  
+**Abstract:** Patients with systemic lupus erythematosus (SLE) display a complex blood transcriptome whose cellular origin is poorly resolved. Using single-cell RNA sequencing, we profiled ~276,000 peripheral blood...
+
+### Is serum TWEAK a useful biomarker of neuropsychiatric systemic lupus erythematosus?
+**Authors:** Balajkova V, Olejarova M, Moravcova R, Kozelek P, Posmurova M et al.  
+**Journal:** Physiological research (2020)  
+**PMID:** 32199014  
+**Entities:** TNF-α, SLE, CNS lupus  
+**Abstract:** The aim of this study was to determine the role of the tumor necrosis factor like weak inducer of apoptosis (TWEAK) as a serum biomarker of neuropsychiatric involvement in systemic lupus erythematosus...
+
+### Discovery of new serum biomarker panels for systemic lupus erythematosus diagnosis.
+**Authors:** Ling HZ, Xu SZ, Leng RX, Wu J, Pan HF et al.  
+**Journal:** Rheumatology (Oxford, England) (2020)  
+**PMID:** 31899518  **DOI:** 10.1093/rheumatology/kez634
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: Clinical diagnosis of SLE is currently challenging due to its heterogeneity. Many autoantibodies are associated with SLE and are considered potential diagnostic markers, but systematic scre...
+
+### Gelsolin: a new biomarker of disease activity in SLE patients associated with HDL-c.
+**Authors:** Parra S, Heras M, Herrero P, Amigó N, Garcés E et al.  
+**Journal:** Rheumatology (Oxford, England) (2020)  
+**PMID:** 31504936  **DOI:** 10.1093/rheumatology/kez293
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To identify potential biomarkers of disease activity analysing the proteome of high-density lipoprotein (HDL) particles from SLE patients in clinical remission and when they develop a flar...
+
+### Extensive fragmentation and re-organization of transcription in Systemic Lupus Erythematosus.
+**Authors:** Ntasis VF, Panousis NI, Tektonidou MG, Dermitzakis ET, Boumpas DT et al.  
+**Journal:** Scientific reports (2020)  
+**PMID:** 33024230  **DOI:** 10.1038/s41598-020-73654-4
+**Entities:** SLE  
+**Abstract:** Systemic Lupus Erythematosus (SLE) is the prototype of autoimmune diseases, characterized by extensive gene expression perturbations in peripheral blood immune cells. Circumstantial evidence suggests ...
+
+### B Cell Subsets and Cellular Signatures and Disease Relapse in Lupus Nephritis.
+**Authors:** Yap DYH, Yung S, Lee P, Yam IYL, Tam C et al.  
+**Journal:** Frontiers in immunology (2020)  
+**PMID:** 33013825  **DOI:** 10.3389/fimmu.2020.01732
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Renal relapses adversely affect the long-term outcomes of patients with lupus nephritis (LN), but the pathogenic mechanisms remain elusive. B cell signatures of miR-148a, BACH1, BACH2, a...
+
+### Increased mTOR activation in idiopathic multicentric Castleman disease.
+**Authors:** Arenas DJ, Floess K, Kobrin D, Pai RL, Srkalovic MB et al.  
+**Journal:** Blood (2020)  
+**PMID:** 32206779  **DOI:** 10.1182/blood.2019002792
+**Entities:** IL-6, SLE, mTOR  
+**Abstract:** Idiopathic multicentric Castleman disease (iMCD) is a rare and poorly understood hematologic disorder characterized by lymphadenopathy, systemic inflammation, cytopenias, and life-threatening multiorg...
+
+### Alterations in peripheral blood B cells in systemic lupus erythematosus patients with renal insufficiency.
+**Authors:** Wardowska A, Komorniczak M, Skoniecka A, Bułło-Piontecka B, Lisowska KA et al.  
+**Journal:** International immunopharmacology (2020)  
+**PMID:** 32248020  **DOI:** 10.1016/j.intimp.2020.106451
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is one of the autoimmune diseases, believed to be closely related to hyperactivity of B cells, overproduction of autoantibodies and immune complex formati...
+
+### Proteomic analysis in lupus mice identifies Coronin-1A as a potential biomarker for lupus nephritis.
+**Authors:** Nicolaou O, Sokratous K, Makowska Z, Morell M, De Groof A et al.  
+**Journal:** Arthritis research & therapy (2020)  
+**PMID:** 32552896  **DOI:** 10.1186/s13075-020-02236-6
+**Entities:** SLE, ubiquitin  
+**Abstract:** BACKGROUND: Approximately 50% of systemic lupus erythematosus (SLE) patients develop nephritis, which is among the most severe and frequent complications of the disease and a leading cause of morbidit...
+
+### Platelet distribution width as a marker for predicting lupus nephritis.
+**Authors:** Yu H, Jiang L, Liu R, Sheng L, Ji P  
+**Journal:** International immunopharmacology (2020)  
+**PMID:** 32559723  **DOI:** 10.1016/j.intimp.2020.106693
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Lupus nephritis (LN) is an important manifestation of systemic lupus erythematosus (SLE). The aim of this study was to investigate the predictive value of platelet distribution width (PDW)...
+
+### Transcriptome reprogramming and myeloid skewing in haematopoietic stem and progenitor cells in systemic lupus erythematosus.
+**Authors:** Grigoriou M, Banos A, Filia A, Pavlidis P, Giannouli S et al.  
+**Journal:** Annals of the rheumatic diseases (2020)  
+**PMID:** 31780527  **DOI:** 10.1136/annrheumdis-2019-215782
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Haematopoietic stem and progenitor cells (HSPCs) are multipotent cells giving rise to both myeloid and lymphoid cell lineages. We reasoned that the aberrancies of immune cells in systemic ...
+
+### Using the circulating proteome to assess type I interferon activity in systemic lupus erythematosus.
+**Authors:** Smith MA, Chiang CC, Zerrouki K, Rahman S, White WI et al.  
+**Journal:** Scientific reports (2020)  
+**PMID:** 32157125  **DOI:** 10.1038/s41598-020-60563-9
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** Type I interferon (IFN) drives pathology in systemic lupus erythematosus (SLE) and can be tracked via IFN-inducible transcripts in blood. Here, we examined whether measurement of circulating proteins,...
+
+### Comparison of urinary parameters, biomarkers, and outcome of childhood systemic lupus erythematosus early onset-lupus nephritis.
+**Authors:** Miguel DF, Terreri MT, Pereira RMR, Bonfá E, Silva CAA et al.  
+**Journal:** Advances in rheumatology (London, England) (2020)  
+**PMID:** 32005292  **DOI:** 10.1186/s42358-020-0114-4
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Urinary parameters, anti-dsDNA antibodies and complement tests were explored in patients with childhood-Systemic Lupus Erythematosus (cSLE) early-onset lupus nephritis (ELN) from a large m...
+
+### Integrated urine proteomics and renal single-cell genomics identify an IFN-γ response gradient in lupus nephritis.
+**Authors:** Fava A, Buyon J, Mohan C, Zhang T, Belmont HM et al.  
+**Journal:** JCI insight (2020)  
+**PMID:** 32396533  **DOI:** 10.1172/jci.insight.138345
+**Entities:** SLE  
+**Abstract:** Lupus nephritis, one of the most serious manifestations of systemic lupus erythematosus (SLE), has a heterogeneous clinical and pathological presentation. For example, proliferative nephritis identifi...
+
+### CD40 and CD72 expression and prognostic values among children with systemic lupus erythematosus: a case-control study.
+**Authors:** Asmiyou A, Bakr AM, Shahin DA, Wahba Y  
+**Journal:** Lupus (2020)  
+**PMID:** 32700598  **DOI:** 10.1177/0961203320941931
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic disease with proven interactions between immune system components, including both humoral- and cell-mediated immunity, as well as co-stimulatory and inh...
+
+### Protein Deimination Signatures in Plasma and Plasma-EVs and Protein Deimination in the Brain Vasculature in a Rat Model of Pre-Motor Parkinson's Disease.
+**Authors:** Sancandi M, Uysal-Onganer P, Kraev I, Mercer A, Lange S  
+**Journal:** International journal of molecular sciences (2020)  
+**PMID:** 32326590  **DOI:** 10.3390/ijms21082743
+**Entities:** Alzheimer  
+**Abstract:** The identification of biomarkers for early diagnosis of Parkinson's disease (PD) is of pivotal importance for improving approaches for clinical intervention. The use of translatable animal models of p...
+
+### Cytokine Profiling in Chinese SLE Patients: Correlations with Renal Dysfunction.
+**Authors:** Yan C, Yu L, Zhang XL, Shang JJ, Ren J et al.  
+**Journal:** Journal of immunology research (2020)  
+**PMID:** 33134397  **DOI:** 10.1155/2020/8146502
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a chronic, systemic autoimmune disease that commonly causes kidney damage. Therefore, we measured plasma levels of cytokines that may be related to re...
+
+### CD52 Is Elevated on B cells of SLE Patients and Regulates B Cell Function.
+**Authors:** Bhamidipati K, Silberstein JL, Chaichian Y, Baker MC, Lanz TV et al.  
+**Journal:** Frontiers in immunology (2020)  
+**PMID:** 33658999  **DOI:** 10.3389/fimmu.2020.626820
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease characterized by B cell dysregulation and breaks in tolerance that lead to the production of pathogenic autoantibodies. We performed single-...
+
+### Paradoxical association between blood modular interferon signatures and quality of life in patients with systemic lupus erythematosus.
+**Authors:** Seguier J, Jouve E, Bobot M, Whalen E, Dussol B et al.  
+**Journal:** Rheumatology (Oxford, England) (2020)  
+**PMID:** 31776548  **DOI:** 10.1093/rheumatology/kez541
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Blood transcriptomic IFN signature is a hallmark of SLE. The impaired health-related quality of life (HRQOL) observed in SLE is poorly related to disease activity. The aim of this study wa...
+
+### Fibrinogen-Like Protein 1 Is a Novel Biomarker for Predicting Disease Activity and Prognosis of Rheumatoid Arthritis.
+**Authors:** Liu S, Guo Y, Lu L, Lu J, Ke M et al.  
+**Journal:** Frontiers in immunology (2020)  
+**PMID:** 33123164  **DOI:** 10.3389/fimmu.2020.579228
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Rheumatoid arthritis (RA), afflicting over 1% of the population, is an inflammatory joint disease leading to cartilage damage and ultimately impaired joint function. Disease-modifying anti-rheumatic d...
+
+### Interindividual Variability in Lymphocyte Stimulation and Transcriptomic Response Predicts Mycophenolic Acid Sensitivity in Healthy Volunteers.
+**Authors:** Collins KS, Cheng YH, Ferreira RM, Gao H, Dollins MD et al.  
+**Journal:** Clinical and translational science (2020)  
+**PMID:** 32415749  **DOI:** 10.1111/cts.12795
+**Entities:** SLE  
+**Abstract:** Mycophenolic acid (MPA) is an immunosuppressant commonly used to prevent renal transplant rejection and treat glomerulonephritis. MPA inhibits IMPDH2 within stimulated lymphocytes, reducing guanosine ...
+
+### The potential role of tRNAs and small RNAs derived from tRNAs in the occurrence and development of systemic lupus erythematosus.
+**Authors:** Xu H, Chen W, Zheng F, Tang D, Dai W et al.  
+**Journal:** Biochemical and biophysical research communications (2020)  
+**PMID:** 32423797  **DOI:** 10.1016/j.bbrc.2020.04.114
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Emerging evidence has shown the involvement of dysregulated transfer RNAs (tRNAs) and small RNAs derived from transfer RNAs (tsRNAs) in the pathophysiology of human diseases. The role of t...
+
+### Hydroxychloroquine levels in patients with systemic lupus erythematosus: whole blood is preferable but serum levels also detect non-adherence.
+**Authors:** Blanchet B, Jallouli M, Allard M, Ghillani-Dalbin P, Galicier L et al.  
+**Journal:** Arthritis research & therapy (2020)  
+**PMID:** 32977856  **DOI:** 10.1186/s13075-020-02291-z
+**Entities:** chloroquine, SLE, hydroxychloroquine  
+**Abstract:** BACKGROUND: Hydroxychloroquine (HCQ) levels can be measured in both serum and whole blood. No cut-off point for non-adherence has been established in serum nor have these methods ever been compared. T...
+
+### Identification of highly active systemic lupus erythematosus by combined type I interferon and neutrophil gene scores vs classical serologic markers.
+**Authors:** Chasset F, Ribi C, Trendelenburg M, Huynh-Do U, Roux-Lombard P et al.  
+**Journal:** Rheumatology (Oxford, England) (2020)  
+**PMID:** 32375176  **DOI:** 10.1093/rheumatology/keaa167
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** OBJECTIVES: In SLE, heterogeneous clinical expression and activity may reflect diverse pathogenic and/or effector mechanisms. We investigated SLE heterogeneity by assessing the expression of three gen...
+
+### Discovering the signature of a lupus-related microRNA profile in the Gene Expression Omnibus repository.
+**Authors:** Omidi F, Hosseini SA, Ahmadi A, Hassanzadeh K, Rajaei S et al.  
+**Journal:** Lupus (2020)  
+**PMID:** 32723063  **DOI:** 10.1177/0961203320944473
+**Entities:** SLE  
+**Abstract:** Lupus is one of the most prevalent systemic autoimmune diseases. It is a multifactorial disease in which genetic, epigenetic and environmental factors play significant roles. The pathogenesis of lupus...
+
+### SIGLEC1 (CD169) is a sensitive biomarker for the deterioration of the clinical course in childhood systemic lupus erythematosus.
+**Authors:** Stuckrad SLV, Klotsche J, Biesen R, Lieber M, Thumfart J et al.  
+**Journal:** Lupus (2020)  
+**PMID:** 33081587  **DOI:** 10.1177/0961203320965699
+**Entities:** chloroquine, SLE, hydroxychloroquine  
+**Abstract:** BACKGROUND: To analyse the validity of membrane-bound SIGLEC1 (CD169) as a sensitive biomarker for monitoring disease activity in pediatric systemic lupus erythematosus (SLE). METHODS: 27 children and...
+
+### Human gingiva-derived mesenchymal stem cells are therapeutic in lupus nephritis through targeting of CD39-CD73 signaling pathway.
+**Authors:** Dang J, Xu Z, Xu A, Liu Y, Fu Q et al.  
+**Journal:** Journal of autoimmunity (2020)  
+**PMID:** 32565049  **DOI:** 10.1016/j.jaut.2020.102491
+**Entities:** SLE  
+**Abstract:** Cell specific and cytokine targeted therapeutics have underperformed in systemic lupus erythematosus (SLE). Mesenchymal stem cells (MSCs) have emerged as a novel therapy to address the dysregulation i...
+
+### Comparative transcriptome analysis reveals a potential role for CaMK4 in γδT17 cells from systemic lupus erythematosus patients with lupus nephritis.
+**Authors:** Du B, Fan X, Lei F, Zhang S, Li G et al.  
+**Journal:** International immunopharmacology (2020)  
+**PMID:** 31978801  **DOI:** 10.1016/j.intimp.2019.106139
+**Entities:** SLE  
+**Abstract:** γδ T cells may be involved in the onset of systemic lupus erythematosus (SLE) though the production of pro-inflammatory cytokines. IL-17 has been shown to play an important role in the pathogenesis of...
+
+### Broad immune activation underlies shared set point signatures for vaccine responsiveness in healthy individuals and disease activity in patients with lupus.
+**Authors:** Kotliarov Y, Sparks R, Martins AJ, Mulè MP, Lu Y et al.  
+**Journal:** Nature medicine (2020)  
+**PMID:** 32094927  **DOI:** 10.1038/s41591-020-0769-8
+**Entities:** SLE  
+**Abstract:** Responses to vaccination and to diseases vary widely across individuals, which may be partly due to baseline immune variations. Identifying such baseline predictors of immune responses and their biolo...
+
+### Therapeutic implications of the anergic/postactivated status of B cells in systemic lupus erythematosus.
+**Authors:** Dörner T, Szelinski F, Lino AC, Lipsky PE  
+**Journal:** RMD open (2020)  
+**PMID:** 32675278  **DOI:** 10.1136/rmdopen-2020-001258
+**Entities:** SLE, TLR  
+**Abstract:** Systemic lupus erythematosus (SLE) is characterised by numerous abnormalities in B lineage cells, including increased CD27++ plasmablasts/plasma cells, atypical CD27-IgD- B cells with increased CD95, ...
+
+### Clinical Characteristics and Risk Factors of Diffuse Alveolar Hemorrhage in Systemic Lupus Erythematosus: a Systematic Review and Meta-Analysis Based on Observational Studies.
+**Authors:** Xu T, Zhang G, Lin H, Xie Y, Feng Y et al.  
+**Journal:** Clinical reviews in allergy & immunology (2020)  
+**PMID:** 31440948  **DOI:** 10.1007/s12016-019-08763-8
+**Entities:** SLE  
+**Abstract:** Diffuse alveolar hemorrhage (DAH) is a rare but potentially deadly manifestation of systemic lupus erythematosus (SLE). The aim of this study was to investigate the clinical characteristics and risk f...
+
+### Defining inflammatory cell states in rheumatoid arthritis joint synovial tissues by integrating single-cell transcriptomics and mass cytometry.
+**Authors:** Zhang F, Wei K, Slowikowski K, Fonseka CY, Rao DA et al.  
+**Journal:** Nature immunology (2019)  
+**PMID:** 31061532  **DOI:** 10.1038/s41590-019-0378-1
+**Entities:** rheumatoid arthritis  
+**Abstract:** To define the cell populations that drive joint inflammation in rheumatoid arthritis (RA), we applied single-cell RNA sequencing (scRNA-seq), mass cytometry, bulk RNA sequencing (RNA-seq) and flow cyt...
+
+### The immune cell landscape in kidneys of patients with lupus nephritis.
+**Authors:** Arazi A, Rao DA, Berthier CC, Davidson A, Liu Y et al.  
+**Journal:** Nature immunology (2019)  
+**PMID:** 31209404  **DOI:** 10.1038/s41590-019-0398-x
+**Entities:** SLE  
+**Abstract:** Lupus nephritis is a potentially fatal autoimmune disease for which the current treatment is ineffective and often toxic. To develop mechanistic hypotheses of disease, we analyzed kidney samples from ...
+
+### Identification of circular RNAs hsa_circ_0044235 and hsa_circ_0068367 as novel biomarkers for systemic lupus erythematosus.
+**Authors:** Luo Q, Zhang L, Li X, Fu B, Guo Y et al.  
+**Journal:** International journal of molecular medicine (2019)  
+**PMID:** 31432107  **DOI:** 10.3892/ijmm.2019.4302
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Circular RNAs (circRNAs) have emerged as novel biomarkers for disease diagnosis. However, the expression profiles and clinical significance of circRNAs in peripheral blood mononuclear cells (PBMCs) fr...
+
+### Transcriptomics in tissue glucocorticoid sensitivity.
+**Authors:** Nicolaides NC, Polyzos A, Koniari E, Lamprokostopoulou A, Papageorgiou I et al.  
+**Journal:** European journal of clinical investigation (2019)  
+**PMID:** 31091335  **DOI:** 10.1111/eci.13129
+**Entities:** Alzheimer, SLE  
+**Abstract:** BACKGROUND: Synthetic glucocorticoids are widely used in the treatment of several inflammatory, autoimmune and lymphoproliferative disorders. However, considerable variation in response to therapeutic...
+
+### Machine learning approaches to predict lupus disease activity from gene expression data.
+**Authors:** Kegerreis B, Catalina MD, Bachali P, Geraci NS, Labonte AC et al.  
+**Journal:** Scientific reports (2019)  
+**PMID:** 31270349  **DOI:** 10.1038/s41598-019-45989-0
+**Entities:** SLE  
+**Abstract:** The integration of gene expression data to predict systemic lupus erythematosus (SLE) disease activity is a significant challenge because of the high degree of heterogeneity among patients and study c...
+
+### Differential expressions of plasma proteins in systemic lupus erythematosus patients identified by proteomic analysis.
+**Authors:** Madda R, Lin SC, Sun WH, Huang SL  
+**Journal:** Journal of microbiology, immunology, and infection = Wei mian yu gan ran za zhi (2019)  
+**PMID:** 30170966  **DOI:** 10.1016/j.jmii.2018.02.004
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Systemic lupus erythematosus (SLE) is a chronic and complex autoimmune disease with a wide range of clinical manifestations that affects multiple organs and tissues. Therefore the differ...
+
+### Longitudinal profiling of human blood transcriptome in healthy and lupus pregnancy.
+**Authors:** Hong S, Banchereau R, Maslow BL, Guerra MM, Cardenas J et al.  
+**Journal:** The Journal of experimental medicine (2019)  
+**PMID:** 30962246  **DOI:** 10.1084/jem.20190185
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus carries an increased risk of pregnancy complications, including preeclampsia and fetal adverse outcomes. To identify the underlying molecular mechanisms, we longitudinally...
+
+### Microarray expression profile of circular RNAs and mRNAs in children with systemic lupus erythematosus.
+**Authors:** Li S, Zhang J, Tan X, Deng J, Li Y et al.  
+**Journal:** Clinical rheumatology (2019)  
+**PMID:** 30628013  **DOI:** 10.1007/s10067-018-4392-8
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Recently, it was reported that circular RNAs (circRNAs) play the crucial role in many physiological and biological processes and can be used as biomarkers. However, the information about c...
+
+### Associations of circulating cell-free microRNA with vasculopathy and vascular events in systemic lupus erythematosus patients.
+**Authors:** Kay SD, Carlsen AL, Voss A, Burton M, Diederichsen A et al.  
+**Journal:** Scandinavian journal of rheumatology (2019)  
+**PMID:** 29985728  **DOI:** 10.1080/03009742.2018.1450892
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Systemic lupus erythematosus (SLE) is a chronic autoimmune disease with a high risk of atherosclerosis and cardiovascular disease (CVD). MicroRNAs (miRNAs) are small non-coding RNAs that mo...
+
+### Transcriptomic and Epigenetic Alterations in Dendritic Cells Correspond With Chronic Kidney Disease in Lupus Nephritis.
+**Authors:** Wardowska A, Komorniczak M, Bułło-Piontecka B, Dȩbska-Ślizień MA, Pikuła M  
+**Journal:** Frontiers in immunology (2019)  
+**PMID:** 31507612  **DOI:** 10.3389/fimmu.2019.02026
+**Entities:** SLE, H3K4me3  
+**Abstract:** Systemic lupus erythematosus (SLE) is a serious autoimmune disease with variety of organ manifestations. The most dreadful one, affecting the majority of SLE patients, is kidney manifestation-lupus ne...
+
+### Circulating suPAR as a biomarker of disease severity in children with proteinuric glomerulonephritis.
+**Authors:** Sołtysiak J, Zachwieja J, Benedyk A, Lewandowska-Stachowiak M, Nowicki M et al.  
+**Journal:** Minerva pediatrica (2019)  
+**PMID:** 27070416  **DOI:** 10.23736/S0026-4946.16.04461-3
+**Entities:** SLE  
+**Abstract:** BACKGROUND: The increase of circulating urokinase plasminogen activator receptor (suPAR) was demonstrated in various diseases showing its prognostic value as well as the link to the inflammatory react...
+
+### Transitional B cells in quiescent SLE: An early checkpoint imprinted by IFN.
+**Authors:** Dieudonné Y, Gies V, Guffroy A, Keime C, Bird AK et al.  
+**Journal:** Journal of autoimmunity (2019)  
+**PMID:** 31085070  **DOI:** 10.1016/j.jaut.2019.05.002
+**Entities:** SLE, TLR  
+**Abstract:** Systemic lupus (SLE) is characterized by a break of B cell tolerance that plays a central role in disease pathophysiology. An early checkpoint defect occurs at the transitional stage leading to the su...
+
+### Circulating Levels of Interferon Regulatory Factor-5 Associates With Subgroups of Systemic Lupus Erythematosus Patients.
+**Authors:** Idborg H, Zandian A, Ossipova E, Wigren E, Preger C et al.  
+**Journal:** Frontiers in immunology (2019)  
+**PMID:** 31156624  **DOI:** 10.3389/fimmu.2019.01029
+**Entities:** SLE  
+**Abstract:** Systemic Lupus Erythematosus (SLE) is a heterogeneous autoimmune disease, which currently lacks specific diagnostic biomarkers. The diversity within the patients obstructs clinical trials but may also...
+
+### Gene expression analysis delineates the potential roles of multiple interferons in systemic lupus erythematosus.
+**Authors:** Catalina MD, Bachali P, Geraci NS, Grammer AC, Lipsky PE  
+**Journal:** Communications biology (2019)  
+**PMID:** 31044165  **DOI:** 10.1038/s42003-019-0382-x
+**Entities:** SLE  
+**Abstract:** A role for interferon (IFN) in systemic lupus erythematosus (SLE) pathogenesis is inferred from the prominent IFN gene signature (IGS), but the major IFN species and its relationship to disease activi...
+
+### Multiplexed enrichment and genomic profiling of peripheral blood cells reveal subset-specific immune signatures.
+**Authors:** Reyes M, Vickers D, Billman K, Eisenhaure T, Hoover P et al.  
+**Journal:** Science advances (2019)  
+**PMID:** 30746468  **DOI:** 10.1126/sciadv.aau9223
+**Entities:** SLE  
+**Abstract:** Specialized immune cell subsets are involved in autoimmune disease, cancer immunity, and infectious disease through a diverse range of functions mediated by overlapping pathways and signals. However, ...
+
+### High-dimensional analysis reveals a pathogenic role of inflammatory monocytes in experimental diffuse alveolar hemorrhage.
+**Authors:** Lee PY, Nelson-Maney N, Huang Y, Levescot A, Wang Q et al.  
+**Journal:** JCI insight (2019)  
+**PMID:** 31391335  **DOI:** 10.1172/jci.insight.129703
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Diffuse alveolar hemorrhage (DAH) is a life-threatening pulmonary complication associated with systemic lupus erythematosus, vasculitis, and stem cell transplant. Little is known about the pathophysio...
+
+### HMGB1+ microparticles present in urine are hallmarks of nephritis in patients with systemic lupus erythematosus.
+**Authors:** Burbano C, Gómez-Puerta JA, Muñoz-Vahos C, Vanegas-García A, Rojas M et al.  
+**Journal:** European journal of immunology (2019)  
+**PMID:** 30537116  **DOI:** 10.1002/eji.201847747
+**Entities:** SLE, microparticles  
+**Abstract:** Non-classical monocytes infiltrate the kidney parenchyma and participate in tissue damage in patients with lupus nephritis (LN). Circulating microparticles (MPs) seem to play critical roles in the act...
+
+### Differential Plasma Expression Profiles of Long Non-Coding RNAs Reveal Potential Biomarkers for Systemic Lupus Erythematosus.
+**Authors:** Wu GC, Hu Y, Guan SY, Ye DQ, Pan HF  
+**Journal:** Biomolecules (2019)  
+**PMID:** 31141998  **DOI:** 10.3390/biom9060206
+**Entities:** GAS5, SLE, rheumatoid arthritis  
+**Abstract:** Identify long non-coding RNAs (lncRNAs) that might serve as biomarkers for systemic lupus erythematosus (SLE) and explore the biological functions of the identified lncRNAs. In the screening phase, we...
+
+### Elevated interleukin-25 and its association to Th2 cytokines in systemic lupus erythematosus with lupus nephritis.
+**Authors:** Selvaraja M, Abdullah M, Arip M, Chin VK, Shah A et al.  
+**Journal:** PloS one (2019)  
+**PMID:** 31697750  **DOI:** 10.1371/journal.pone.0224707
+**Entities:** IL-6, SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disorder that is associated with lupus nephritis, initiated by the deposition of immune complexes in the kidney; subsequently, this induces the over...
+
+### Usefulness of soluble CD163 as a biomarker for macrophage activation syndrome associated with systemic lupus erythematosus.
+**Authors:** Nishino A, Katsumata Y, Kawasumi H, Hirahara S, Kawaguchi Y et al.  
+**Journal:** Lupus (2019)  
+**PMID:** 31246559  **DOI:** 10.1177/0961203319860201
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: We aimed to study the usefulness of serum soluble CD163 (sCD163) as a biomarker for macrophage activation syndrome (MAS) associated with systemic lupus erythematosus (SLE). METHODS: Serum s...
+
+### RNA-seq of circular RNAs identified circPTPN22 as a potential new activity indicator in systemic lupus erythematosus.
+**Authors:** Miao Q, Zhong Z, Jiang Z, Lin Y, Ni B et al.  
+**Journal:** Lupus (2019)  
+**PMID:** 30871426  **DOI:** 10.1177/0961203319830493
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Circular RNAs (circRNAs) are possible biomarkers for many diseases, but the knowledge of circRNAs in the peripheral blood mononuclear cells (PBMCs) of patients with systemic lupus erythema...
+
+### The potential role of CD4+CD52lo T-cell populations in systemic lupus erythematosus.
+**Authors:** Ichinose K, Umeda M, Koga T, Kawakami A  
+**Journal:** Clinical immunology (Orlando, Fla.) (2019)  
+**PMID:** 30710692  **DOI:** 10.1016/j.clim.2019.01.007
+**Entities:** —  
+**Abstract:** 
+
+### PD-1hiCXCR5- T peripheral helper cells promote B cell responses in lupus via MAF and IL-21.
+**Authors:** Bocharnikov AV, Keegan J, Wacleche VS, Cao Y, Fonseka CY et al.  
+**Journal:** JCI insight (2019)  
+**PMID:** 31536480  **DOI:** 10.1172/jci.insight.130062
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease characterized by pathologic T cell-B cell interactions and autoantibody production. Defining the T cell populations that drive B cell respon...
+
+### CD4+CD25+LAG3+ T Cells With a Feature of Th17 Cells Associated With Systemic Lupus Erythematosus Disease Activity.
+**Authors:** Kato R, Sumitomo S, Tsuchida Y, Tsuchiya H, Nakachi S et al.  
+**Journal:** Frontiers in immunology (2019)  
+**PMID:** 31354747  **DOI:** 10.3389/fimmu.2019.01619
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease that involves multiple immune cell subsets. We analyzed immune cell subsets in human peripheral blood mononuclear cells (PBMC) in order to i...
+
+### Discovery and Qualification of Candidate Urinary Biomarkers of Disease Activity in Lupus Nephritis.
+**Authors:** Anania VG, Yu K, Pingitore F, Li Q, Rose CM et al.  
+**Journal:** Journal of proteome research (2019)  
+**PMID:** 30525646  **DOI:** 10.1021/acs.jproteome.8b00874
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a severe clinical manifestation of systemic lupus erythematosus (SLE) associated with significant morbidity and mortality. Assessment of severity and activity of renal involvem...
+
+### New Attempts to Define and Clarify Lupus.
+**Authors:** Alarcón-Riquelme ME  
+**Journal:** Current rheumatology reports (2019)  
+**PMID:** 30806825  **DOI:** 10.1007/s11926-019-0810-4
+**Entities:** SLE, interferon-alpha  
+**Abstract:** PURPOSE OF REVIEW: The purpose is to discuss the advances that genetics and genomics have provided to better understand the molecular mechanisms behind SLE and how to solve its heterogeneity. I propos...
+
+### Two subgroups in systemic lupus erythematosus with features of antiphospholipid or Sjögren's syndrome differ in molecular signatures and treatment perspectives.
+**Authors:** Idborg H, Zandian A, Sandberg AS, Nilsson B, Elvin K et al.  
+**Journal:** Arthritis research & therapy (2019)  
+**PMID:** 30777133  **DOI:** 10.1186/s13075-019-1836-8
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Previous studies and own clinical observations of patients with systemic lupus erythematosus (SLE) suggest that SLE harbors distinct immunophenotypes. This heterogeneity might result in di...
+
+### Comprehensive analyses of long non-coding RNA expression profiles by RNA sequencing and exploration of their potency as biomarkers in psoriatic arthritis patients.
+**Authors:** Yue T, Ji M, Qu H, Guo M, Bai F et al.  
+**Journal:** BMC immunology (2019)  
+**PMID:** 31390976  **DOI:** 10.1186/s12865-019-0297-9
+**Entities:** SLE  
+**Abstract:** BACKGROUND: The aim of the current study was to investigate the long non-coding RNA (lncRNA) expression profiles in psoriatic arthritis (PSA) patients by RNA sequencing, and to further explore potenti...
+
+### Natural killer cell expression of Ki67 is associated with elevated serum IL-15, disease activity and nephritis in systemic lupus erythematosus.
+**Authors:** Hudspeth K, Wang S, Wang J, Rahman S, Smith MA et al.  
+**Journal:** Clinical and experimental immunology (2019)  
+**PMID:** 30693467  **DOI:** 10.1111/cei.13263
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a complex autoimmune disorder whose pathology involves multiple immune cell types, including B and T lymphocytes as well as myeloid cells. While it is clear that ...
+
+### Combined genetic and transcriptome analysis of patients with SLE: distinct, targetable signatures for susceptibility and severity.
+**Authors:** Panousis NI, Bertsias GK, Ongen H, Gergianaki I, Tektonidou MG et al.  
+**Journal:** Annals of the rheumatic diseases (2019)  
+**PMID:** 31167757  **DOI:** 10.1136/annrheumdis-2018-214379
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Systemic lupus erythematosus (SLE) diagnosis and treatment remain empirical and the molecular basis for its heterogeneity elusive. We explored the genomic basis for disease susceptibility ...
+
+### Epigenome-wide association study of peripheral blood mononuclear cells in systemic lupus erythematosus: Identifying DNA methylation signatures associated with interferon-related genes based on ethnicity and SLEDAI.
+**Authors:** Joseph S, George NI, Green-Knox B, Treadwell EL, Word B et al.  
+**Journal:** Journal of autoimmunity (2019)  
+**PMID:** 30301579  **DOI:** 10.1016/j.jaut.2018.09.007
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE or lupus) is a heterogeneous autoimmune disease characterized by the involvement of multiple organs and the production of antinuclear antibodies. DNA methylation play...
+
+### [Clinical Pharmaceutical Research Based on New Proteome Analysis Based on Chromatographic Separation].
+**Authors:** Ohyama K  
+**Journal:** Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan (2019)  
+**PMID:** 30930377  **DOI:** 10.1248/yakushi.18-00167
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Comprehensive identification of antigens in immune complexes (IC-antigens) is beneficial to provide insights into pathophysiology and could form the basis for novel diagnostic and treatment strategies...
+
+### Salivary biomarkers of inflammation in systemic lupus erythematosus.
+**Authors:** Stanescu II, Calenic B, Dima A, Gugoasa LA, Balanescu E et al.  
+**Journal:** Annals of anatomy = Anatomischer Anzeiger : official organ of the Anatomische Gesellschaft (2018)  
+**PMID:** 29621567  **DOI:** 10.1016/j.aanat.2018.02.012
+**Entities:** IL-6, SLE  
+**Abstract:** Saliva is currently used as a reliable diagnostic fluid in a wide range of local and systemic diseases. However, the link between salivary diagnosis and the inflammatory process in autoimmune diseases...
+
+### Serum uromodulin-a marker of kidney function and renal parenchymal integrity.
+**Authors:** Scherberich JE, Gruber R, Nockher WA, Christensen EI, Schmitt H et al.  
+**Journal:** Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association (2018)  
+**PMID:** 28206617  **DOI:** 10.1093/ndt/gfw422
+**Entities:** SLE  
+**Abstract:** BACKGROUND: An ELISA to analyse uromodulin in human serum (sUmod) was developed, validated and tested for clinical applications. METHODS: We assessed sUmod, a very stable antigen, in controls, patient...
+
+### Using plasma circRNA_002453 as a novel biomarker in the diagnosis of lupus nephritis.
+**Authors:** Ouyang Q, Huang Q, Jiang Z, Zhao J, Shi GP et al.  
+**Journal:** Molecular immunology (2018)  
+**PMID:** 30172209  **DOI:** 10.1016/j.molimm.2018.07.029
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** This study aimed to determine the expression of circRNAs in plasma from lupus nephritis (LN) patients to identify novel biomarkers for LN screening. We initially performed microarray screening of circ...
+
+### Prognostic nutritional index is correlated with disease activity in patients with systemic lupus erythematosus.
+**Authors:** Ahn SS, Jung SM, Song JJ, Park YB, Lee SW  
+**Journal:** Lupus (2018)  
+**PMID:** 30020022  **DOI:** 10.1177/0961203318787058
+**Entities:** SLE  
+**Abstract:** The prognostic nutritional index (PNI), which is calculated using serum albumin level and total lymphocyte count in the peripheral blood, is regarded as an index that reflects the immunonutritional st...
+
+### Red blood cell distribution width-to-platelet ratio as a disease activity-associated factor in systemic lupus erythematosus.
+**Authors:** Xie S, Chen X  
+**Journal:** Medicine (2018)  
+**PMID:** 30278511  **DOI:** 10.1097/MD.0000000000012342
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Although different clinical and experimental parameters have been used to estimate disease activity in systemic lupus erythematosus (SLE) patients, the relationship between red blood cell ...
+
+### Serum microRNA Profiles Serve as Novel Biomarkers for Autoimmune Diseases.
+**Authors:** Jin F, Hu H, Xu M, Zhan S, Wang Y et al.  
+**Journal:** Frontiers in immunology (2018)  
+**PMID:** 30459760  **DOI:** 10.3389/fimmu.2018.02381
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Autoimmune diseases involve a complex dysregulation of immunity. Autoimmune diseases include many members [e.g., rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE)], and most of them are...
+
+### Elevated Serum Interleukin-34 Level in Patients with Systemic Lupus Erythematosus Is Associated with Disease Activity.
+**Authors:** Xie HH, Shen H, Zhang L, Cui MY, Xia LP et al.  
+**Journal:** Scientific reports (2018)  
+**PMID:** 29472590  **DOI:** 10.1038/s41598-018-21859-z
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** We measured the interleukin-34 (IL-34) level in sera from patients with systemic lupus erythematosus (SLE) and discoid lupus erythematosus (DLE) using an enzyme-linked immunosorbent assay (ELISA). Blo...
+
+### NMR-Based Serum Metabolomics Reveals Reprogramming of Lipid Dysregulation Following Cyclophosphamide-Based Induction Therapy in Lupus Nephritis.
+**Authors:** Guleria A, Phatak S, Dubey D, Kumar S, Zanwar A et al.  
+**Journal:** Journal of proteome research (2018)  
+**PMID:** 29877087  **DOI:** 10.1021/acs.jproteome.8b00192
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is a major cause of morbidity and mortality in lupus. Renal biopsy is the gold standard for classification of nephritis, but because of its impracticality, new approaches for impr...
+
+### Stratification of Systemic Lupus Erythematosus Patients Into Three Groups of Disease Activity Progression According to Longitudinal Gene Expression.
+**Authors:** Toro-Domínguez D, Martorell-Marugán J, Goldman D, Petri M, Carmona-Sáez P et al.  
+**Journal:** Arthritis & rheumatology (Hoboken, N.J.) (2018)  
+**PMID:** 29938934  **DOI:** 10.1002/art.40653
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: The highly heterogeneous clinical presentation of systemic lupus erythematosus (SLE) is characterized by the unpredictable occurrence of disease flares and organ damage. Attempts to stratif...
+
+### Serum levels of P-glycoprotein and persistence of disease activity despite treatment in patients with systemic lupus erythematosus.
+**Authors:** Perez-Guerrero EE, Gamez-Nava JI, Muñoz-Valle JF, Cardona-Muñoz EG, Bonilla-Lara D et al.  
+**Journal:** Clinical and experimental medicine (2018)  
+**PMID:** 28243944  **DOI:** 10.1007/s10238-017-0459-0
+**Entities:** SLE  
+**Abstract:** Around 25% of patients with systemic lupus erythematosus (SLE) could be refractory to conventional therapies. P-glycoprotein expression on cell surface has been implied on drug resistance, however, to...
+
+### Identification of alterations in macrophage activation associated with disease activity in systemic lupus erythematosus.
+**Authors:** Labonte AC, Kegerreis B, Geraci NS, Bachali P, Madamanchi S et al.  
+**Journal:** PloS one (2018)  
+**PMID:** 30562343  **DOI:** 10.1371/journal.pone.0208132
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is characterized by abnormalities in B cell and T cell function, but the role of disturbances in the activation status of macrophages (Mϕ) has not been well describe...
+
+### A simple way to detect disease-associated cellular molecular alterations from mixed-cell blood samples.
+**Authors:** Hong G, Li H, Li M, Zheng W, Li J et al.  
+**Journal:** Briefings in bioinformatics (2018)  
+**PMID:** 28200092  **DOI:** 10.1093/bib/bbx009
+**Entities:** SLE  
+**Abstract:** Blood is a promising surrogate for solid tissue to investigate disease-associated molecular biomarkers. However, proportion changes of the constituent cells in the often-used peripheral whole blood (P...
+
+### Increase of MZB1 in B cells in systemic lupus erythematosus: proteomic analysis of biopsied lymph nodes.
+**Authors:** Miyagawa-Hayashino A, Yoshifuji H, Kitagori K, Ito S, Oku T et al.  
+**Journal:** Arthritis research & therapy (2018)  
+**PMID:** 29382365  **DOI:** 10.1186/s13075-018-1511-5
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a prototypical autoimmune disease in which dysregulation of B cells has been recognized. Here, we searched for potential biomarkers of SLE using liqui...
+
+### Meta-analysis of gene expression profiles of peripheral blood cells in systemic lupus erythematosus.
+**Authors:** Bae SC, Lee YH  
+**Journal:** Cellular and molecular biology (Noisy-le-Grand, France) (2018)  
+**PMID:** 30084812  
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Our purpose was to identify differentially expressed (DE) genes and biological processes associated with gene expression changes in systemic lupus erythematosus (SLE). We performed a meta-analysis usi...
+
+### Risk of complications of ultrasound-guided renal biopsy for adult and pediatric patients with systemic lupus erythematosus.
+**Authors:** Sun YS, Sun IT, Wang HK, Yang AH, Tsai CY et al.  
+**Journal:** Lupus (2018)  
+**PMID:** 29301470  **DOI:** 10.1177/0961203317751048
+**Entities:** SLE  
+**Abstract:** Objective The objective of this paper is to identify the risk of complications of real-time ultrasound-guided renal biopsy in adult and pediatric patients with systemic lupus erythematosus (SLE). Mate...
+
+### Integrative analysis reveals CD38 as a therapeutic target for plasma cell-rich pre-disease and established rheumatoid arthritis and systemic lupus erythematosus.
+**Authors:** Cole S, Walsh A, Yin X, Wechalekar MD, Smith MD et al.  
+**Journal:** Arthritis research & therapy (2018)  
+**PMID:** 29720240  **DOI:** 10.1186/s13075-018-1578-z
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Plasmablasts and plasma cells play a key role in many autoimmune diseases, such as rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE). This study was undertaken to evaluate t...
+
+### Homocysteine, folate, hs-C-reactive protein, tumor necrosis factor alpha and inflammatory proteins: are these biomarkers related to nutritional status and cardiovascular risk in childhood-onset systemic lupus erythematosus?
+**Authors:** Salomão RG, de Carvalho LM, Izumi C, Czernisz ÉS, Rosa JC et al.  
+**Journal:** Pediatric rheumatology online journal (2018)  
+**PMID:** 29316941  **DOI:** 10.1186/s12969-017-0220-y
+**Entities:** TNF-α, SLE  
+**Abstract:** BACKGROUND: Childhood-onset systemic lupus erythematosus (c-SLE) is a chronic autoimmune disease which increases cardiovascular risk factors (CRF) such as elevated homocysteine, TNF-α, and hs-C reacti...
+
+### Identification of a neutrophil-related gene expression signature that is enriched in adult systemic lupus erythematosus patients with active nephritis: Clinical/pathologic associations and etiologic mechanisms.
+**Authors:** Wither JE, Prokopec SD, Noamani B, Chang NH, Bonilla D et al.  
+**Journal:** PloS one (2018)  
+**PMID:** 29742110  **DOI:** 10.1371/journal.pone.0196117
+**Entities:** SLE  
+**Abstract:** Both a lack of biomarkers and relatively ineffective treatments constitute impediments to management of lupus nephritis (LN). Here we used gene expression microarrays to contrast the transcriptomic pr...
+
+### The plasma biomarker soluble SIGLEC-1 is associated with the type I interferon transcriptional signature, ethnic background and renal disease in systemic lupus erythematosus.
+**Authors:** Oliveira JJ, Karrar S, Rainbow DB, Pinder CL, Clarke P et al.  
+**Journal:** Arthritis research & therapy (2018)  
+**PMID:** 30053827  **DOI:** 10.1186/s13075-018-1649-1
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: The molecular heterogeneity of autoimmune and inflammatory diseases has been one of the main obstacles to the development of safe and specific therapeutic options. Here, we evaluated the d...
+
+### A Case of Anti-Glomerular Basement Membrane Antibody-Positive Systemic Lupus Erythematosus with Pulmonary Hemorrhage Successfully Treated at an Early Stage of the Disease.
+**Authors:** Yamada T, Mugishima K, Higo S, Yoshida Y, Itagaki F et al.  
+**Journal:** Journal of Nippon Medical School = Nippon Ika Daigaku zasshi (2018)  
+**PMID:** 29731498  **DOI:** 10.1272/jnms.2018_85-21
+**Entities:** SLE  
+**Abstract:** We report here a case of systemic lupus erythematosus (SLE) with pulmonary hemorrhage and anti-glomerular basement membrane (anti-GBM) antibodies. A 42-year-old woman was admitted to our hospital with...
+
+### Systemic lupus erythematosus and antineutrophilic cytoplasmic antibody-associated vasculitis overlap syndrome complicated by subarachnoid hemorrhage: case-based review.
+**Authors:** Khorolsky C, Castellano A, Comstock D, Brinster NK, See SY et al.  
+**Journal:** Rheumatology international (2018)  
+**PMID:** 30327865  **DOI:** 10.1007/s00296-018-4169-z
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) and antineutrophil cytoplasmic antibody-associated vasculitis (AAV) overlap syndrome is an inflammatory disorder with a mixed presentation that is characterized by c...
+
+### Long noncoding RNA expression profile and association with SLEDAI score in monocyte-derived dendritic cells from patients with systematic lupus erythematosus.
+**Authors:** Wang Y, Chen S, Chen S, Du J, Lin J et al.  
+**Journal:** Arthritis research & therapy (2018)  
+**PMID:** 29996948  **DOI:** 10.1186/s13075-018-1640-x
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Monocyte-derived dendritic cells (moDCs) play important roles in the pathogenesis of systemic lupus erythematosus (SLE). Aberrant expression of long noncoding RNAs (lncRNAs) could affect t...
+
+### Proteomic approach to profiling immune complex antigens in cerebrospinal fluid samples from patients with central nervous system autoimmune diseases.
+**Authors:** Aibara N, Ichinose K, Baba M, Nakajima H, Satoh K et al.  
+**Journal:** Clinica chimica acta; international journal of clinical chemistry (2018)  
+**PMID:** 29775619  **DOI:** 10.1016/j.cca.2018.05.026
+**Entities:** SLE, CNS lupus  
+**Abstract:** BACKGROUND: Immune complexes (ICs) may clearly reflect immunological abnormalities caused by disease, especially for autoimmune diseases. Although ICs have been detected in cerebrospinal fluid (CSF) f...
+
+### Serum ferritin as an activity marker for granulamotosis with polyangiitis.
+**Authors:** Kucuk H, Varan O, Goker B, Bitik B, Ozturk MA et al.  
+**Journal:** Renal failure (2017)  
+**PMID:** 28741986  **DOI:** 10.1080/0886022X.2017.1349675
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Serum ferritin correlates well with the activities of systemic lupus erythematosus (SLE) and dermatomyositis, but it has not been previously studied in patients with vasculitis. METHODS: M...
+
+### A Novel Human Systemic Lupus Erythematosus Model in Humanised Mice.
+**Authors:** Gunawan M, Her Z, Liu M, Tan SY, Chan XY et al.  
+**Journal:** Scientific reports (2017)  
+**PMID:** 29192160  **DOI:** 10.1038/s41598-017-16999-7
+**Entities:** SLE  
+**Abstract:** Mouse models have contributed to the bulk of knowledge on Systemic Lupus Erythematosus (SLE). Nevertheless, substantial differences exist between human and mouse immune system. We aimed to establish a...
+
+### RNA-Seq Analysis of Gene Expression, Viral Pathogen, and B-Cell/T-Cell Receptor Signatures in Complex Chronic Disease.
+**Authors:** Bouquet J, Gardy JL, Brown S, Pfeil J, Miller RR et al.  
+**Journal:** Clinical infectious diseases : an official publication of the Infectious Diseases Society of America (2017)  
+**PMID:** 28172519  **DOI:** 10.1093/cid/ciw767
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Chronic fatigue syndrome (CFS) remains poorly understood. Although infections are speculated to trigger the syndrome, a specific infectious agent and underlying pathophysiological mechanis...
+
+### Anti-C1q autoantibodies as markers of renal involvement in childhood-onset systemic lupus erythematosus.
+**Authors:** Picard C, Lega JC, Ranchin B, Cochat P, Cabrera N et al.  
+**Journal:** Pediatric nephrology (Berlin, Germany) (2017)  
+**PMID:** 28343355  **DOI:** 10.1007/s00467-017-3646-z
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: Childhood-onset systemic lupus erythematosus (cSLE) is rare, and considered more severe than its adult-onset counterpart. Lupus nephritis (LN) occurs more frequently in children, accountin...
+
+### Novel risk genes for systemic lupus erythematosus predicted by random forest classification.
+**Authors:** Almlöf JC, Alexsson A, Imgenberg-Kreuz J, Sylwan L, Bäcklin C et al.  
+**Journal:** Scientific reports (2017)  
+**PMID:** 28740209  **DOI:** 10.1038/s41598-017-06516-1
+**Entities:** SLE  
+**Abstract:** Genome-wide association studies have identified risk loci for SLE, but a large proportion of the genetic contribution to SLE still remains unexplained. To detect novel risk genes, and to predict an in...
+
+### Follicular Dendritic Cell Activation by TLR Ligands Promotes Autoreactive B Cell Responses.
+**Authors:** Das A, Heesters BA, Bialas A, O'Flynn J, Rifkin IR et al.  
+**Journal:** Immunity (2017)  
+**PMID:** 28099860  **DOI:** 10.1016/j.immuni.2016.12.014
+**Entities:** SLE, TLR, anti-dsDNA  
+**Abstract:** A hallmark of autoimmunity in murine models of lupus is the formation of germinal centers (GCs) in lymphoid tissues where self-reactive B cells expand and differentiate. In the host response to foreig...
+
+### Proteomic analysis of human plasma and peripheral blood mononuclear cells in Systemic Lupus Erythematosus patients.
+**Authors:** Pinna S, Pasella S, Deiana M, Baralla A, Mannu A et al.  
+**Journal:** Journal of immunological methods (2017)  
+**PMID:** 28390925  **DOI:** 10.1016/j.jim.2017.03.019
+**Entities:** SLE  
+**Abstract:** Systemic Lupus Erythematosus (SLE) is a systemic autoimmune disease with a broad spectrum of clinical presentations and incompletely understood pathogenesis. This autoimmune disease is characterized b...
+
+### Urinary biomarkers in childhood lupus nephritis.
+**Authors:** Smith EMD, Beresford MW  
+**Journal:** Clinical immunology (Orlando, Fla.) (2017)  
+**PMID:** 27373868  **DOI:** 10.1016/j.clim.2016.06.010
+**Entities:** SLE  
+**Abstract:** Juvenile-onset systemic lupus erythematosus (JSLE) is a rare, severe multisystem autoimmune disease affecting the kidney (Lupus Nephritis, LN) in up to 80% of children. LN is more severe in children t...
+
+### Gender differences of B cell signature related to estrogen-induced IFI44L/BAFF in systemic lupus erythematosus.
+**Authors:** Fan H, Zhao G, Ren D, Liu F, Dong G et al.  
+**Journal:** Immunology letters (2017)  
+**PMID:** 27923569  **DOI:** 10.1016/j.imlet.2016.12.002
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) possesses a gender-dependent incidence characterized by a male/female ratio 1:9. B-cell, a vital part of the immune system, plays an important role in pathogenesis o...
+
+### Efficient evaluation of humoral immune responses by the use of serum pools.
+**Authors:** Sternbæk L, Draborg AH, Nielsen CT, Jacobsen S, Iversen LV et al.  
+**Journal:** Journal of immunological methods (2017)  
+**PMID:** 28130033  **DOI:** 10.1016/j.jim.2017.01.006
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND: Collection and testing of individual serum samples are often used in research to gain knowledge about e.g. the humoral response against bacteria or virus. This is a valid but time-consumin...
+
+### Molecular imaging of the kidney in lupus nephritis to characterize response to treatment.
+**Authors:** Parikh SV, Malvar A, Song H, Alberton V, Lococo B et al.  
+**Journal:** Translational research : the journal of laboratory and clinical medicine (2017)  
+**PMID:** 27842222  **DOI:** 10.1016/j.trsl.2016.10.010
+**Entities:** SLE  
+**Abstract:** The consequences of treatment for the kidney at the molecular level have not been explored in human lupus nephritis (LN). In this investigation, changes in intrarenal transcript expression were measur...
+
+### Usefulness of neutrophil-to-lymphocyte ratio as a biomarker for diagnosing infections in patients with systemic lupus erythematosus.
+**Authors:** Kim HA, Jung JY, Suh CH  
+**Journal:** Clinical rheumatology (2017)  
+**PMID:** 28840341  **DOI:** 10.1007/s10067-017-3792-5
+**Entities:** SLE  
+**Abstract:** Neutrophil-to-lymphocyte ratio (NLR), monocyte-to-lymphocyte ratio (MLR), and platelet-to-lymphocyte ratio (PLR) have been investigated as disease activity markers for systemic lupus erythematosus (SL...
+
+### Bioinformatics analysis of fibroblasts exposed to TGF‑β at the early proliferation phase of wound repair.
+**Authors:** Mi B, Liu G, Zhou W, Lv H, Zha K et al.  
+**Journal:** Molecular medicine reports (2017)  
+**PMID:** 28983581  **DOI:** 10.3892/mmr.2017.7619
+**Entities:** SLE, interferon-alpha, lysosome  
+**Abstract:** The aim of the current study was to identify gene signatures during the early proliferation stage of wound repair and the effect of TGF‑β on fibroblasts and reveal their potential mechanisms. The gene...
+
+### Identification of potential biomarkers for systemic lupus erythematosus diagnosis using two-dimensional differential gel electrophoresis (2D-DIGE) and mass spectrometry.
+**Authors:** Ferreira TAR, de Andrade HM, de Pádua PM, Carvalho MDG, Pires SDF et al.  
+**Journal:** Autoimmunity (2017)  
+**PMID:** 28675715  **DOI:** 10.1080/08916934.2017.1344975
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease of the connective tissue with a large spectrum of clinical manifestations. Immune deregulation leads to autoantibody and immune complexes ov...
+
+### Type I interferon as a biomarker in autoimmunity and viral infection: a leukocyte subset-specific analysis unveils hidden diagnostic options.
+**Authors:** Strauß R, Rose T, Flint SM, Klotsche J, Häupl T et al.  
+**Journal:** Journal of molecular medicine (Berlin, Germany) (2017)  
+**PMID:** 28357476  **DOI:** 10.1007/s00109-017-1515-7
+**Entities:** SLE, interferon-alpha  
+**Abstract:** UNLABELLED: Interferon alpha and its surrogates, including IP-10 and SIGLEC1, paralleled changes of disease activity in systemic lupus erythematosus (SLE). However, the whole blood interferon signatur...
+
+### Plasmacytoid dendritic cells and RNA-containing immune complexes drive expansion of peripheral B cell subsets with an SLE-like phenotype.
+**Authors:** Berggren O, Hagberg N, Alexsson A, Weber G, Rönnblom L et al.  
+**Journal:** PloS one (2017)  
+**PMID:** 28846748  **DOI:** 10.1371/journal.pone.0183946
+**Entities:** IL-6, SLE  
+**Abstract:** BACKGROUND: Hyperactive B cells and a continuous interferon (IFN)-α production by plasmacytoid dendritic cells (pDCs) play a key role in systemic lupus erythematosus (SLE). We asked whether the intera...
+
+### Are interferon-related biomarkers advantageous for monitoring disease activity in systemic lupus erythematosus? A longitudinal benchmark study.
+**Authors:** Rose T, Grützkau A, Klotsche J, Enghard P, Flechsig A et al.  
+**Journal:** Rheumatology (Oxford, England) (2017)  
+**PMID:** 28859328  **DOI:** 10.1093/rheumatology/kex220
+**Entities:** dopamine, SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: To determine the clinical value of six traditional and three IFN-related biomarkers in monitoring disease activity (DA) in SLE. METHODS: Prospective longitudinal study of IFNα, IFNγ-inducib...
+
+### Modular transcriptional repertoire analyses identify a blood neutrophil signature as a candidate biomarker for lupus nephritis.
+**Authors:** Jourde-Chiche N, Whalen E, Gondouin B, Speake C, Gersuk V et al.  
+**Journal:** Rheumatology (Oxford, England) (2017)  
+**PMID:** 28031441  **DOI:** 10.1093/rheumatology/kew439
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: LN is a severe complication of SLE. Non-invasive biomarkers are needed for identifying patients at risk of a renal flare, for differentiating proliferative from non-proliferative forms and ...
+
+### The correlational research among serum CXCL13 levels, circulating plasmablasts and memory B cells in patients with systemic lupus erythematosus: A STROBE-compliant article.
+**Authors:** Fang C, Luo T, Lin L  
+**Journal:** Medicine (2017)  
+**PMID:** 29310341  **DOI:** 10.1097/MD.0000000000008675
+**Entities:** SLE  
+**Abstract:** We investigated whether serum CXC ligand 13 protein (CXCL13) levels correlate with the circulating plasmablasts and memory B-cells alteration in systemic lupus erythematosus (SLE) patients. The diagno...
+
+### Urinary B cell activating factor (BAFF) and a proliferation-inducing ligand (APRIL): potential biomarkers of active lupus nephritis.
+**Authors:** Phatak S, Chaurasia S, Mishra SK, Gupta R, Agrawal V et al.  
+**Journal:** Clinical and experimental immunology (2017)  
+**PMID:** 27804111  **DOI:** 10.1111/cei.12894
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** B cell activating factor (BAFF) and a proliferation-inducing ligand (APRIL) help in B cell activation, maintenance and plasma cell survival. B cell infiltration has been demonstrated in kidneys of pat...
+
+### MiRNA and mRNA Profiling in Systemic Lupus Reveals a Novel Set of Cytokine - Related miRNAs and their Target Genes in Cases With and Without Renal Involvement.
+**Authors:** Jafari Ghods F, Topal Sarikaya A, Arda N, Hamuryudan V  
+**Journal:** Kidney & blood pressure research (2017)  
+**PMID:** 29258102  **DOI:** 10.1159/000485987
+**Entities:** IL-6, TNF-α, SLE, mTOR  
+**Abstract:** BACKGROUND/AIMS: MiRNAs transpire as promising elements in molecular medicine for the identification of new diagnostic, prognostic and targeting therapeutic biomarkers. This study consisted of four st...
+
+### A novel bedside test for ACPA: the CCPoint test is moving the laboratory to the rheumatologist's office.
+**Authors:** Zandman-Goddard G, Soriano A, Gilburd B, Lidar M, Kivity S et al.  
+**Journal:** Immunologic research (2017)  
+**PMID:** 27470303  **DOI:** 10.1007/s12026-016-8846-2
+**Entities:** rheumatoid arthritis  
+**Abstract:** Rheumatoid Arthritis (RA) is an autoimmune destructive joint disease affecting 1 % of the general population. In recent years, the benefits of identifying RA at an early stage and initiating therapy b...
+
+### Serum level of DNase1l3 in patients with dermatomyositis/polymyositis, systemic lupus erythematosus and rheumatoid arthritis, and its association with disease activity.
+**Authors:** Zhao Q, Yang C, Wang J, Li Y, Yang P  
+**Journal:** Clinical and experimental medicine (2017)  
+**PMID:** 28039554  **DOI:** 10.1007/s10238-016-0448-8
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** DNase1l3 is an endonuclease to degrade the chromatin of apoptotic or necrotic cells. Serum DNase1l3 may fulfill the function of clearance of chromatin released into the circulation by dying cells, whi...
+
+### Systemic and local granzyme B levels are associated with disease activity, kidney damage and interferon signature in systemic lupus erythematosus.
+**Authors:** Kok HM, van den Hoogen LL, van Roon JAG, Adriaansen EJM, Fritsch-Stork RDE et al.  
+**Journal:** Rheumatology (Oxford, England) (2017)  
+**PMID:** 28968826  **DOI:** 10.1093/rheumatology/kex332
+**Entities:** SLE, interferon-alpha  
+**Abstract:** OBJECTIVES: Granzymes (Grs) are serine proteases that eliminate virally infected or tumour cells by inducing apoptosis. GrB has been shown to be associated to the pathophysiology of SLE, whereas the r...
+
+### Altered gene expression profile in a rat model of gentamicin-induced ototoxicity and nephrotoxicity, and the potential role of upregulated Ifi44 expression.
+**Authors:** Hu JG, Fu Y, Xu JJ, Ding XP, Xie HQ et al.  
+**Journal:** Molecular medicine reports (2017)  
+**PMID:** 28791351  **DOI:** 10.3892/mmr.2017.7150
+**Entities:** SLE, interferon-alpha  
+**Abstract:** As demonstrated by Alport syndrome, the co‑occurrence of auditory and urinary system malformations, and gentamicin-induced ototoxicity and nephrotoxicity, the ears and kidneys potentially share certai...
+
+### Interferon-α coincides with suppressed levels of pentraxin-3 (PTX3) in systemic lupus erythematosus and regulates leucocyte PTX3 in vitro.
+**Authors:** Wirestam L, Enocsson H, Skogh T, Eloranta ML, Rönnblom L et al.  
+**Journal:** Clinical and experimental immunology (2017)  
+**PMID:** 28257596  **DOI:** 10.1111/cei.12957
+**Entities:** SLE  
+**Abstract:** Dysfunctional elimination of cell debris, and the role of opsonins such as pentraxins, is of interest regarding systemic lupus erythematosus (SLE) pathogenesis. Interferon (IFN)-α is typically elevate...
+
+### Expression of CD64 on Surface of Circulating Monocytes in Systemic Lupus Erythematosus Patients: Relation to Disease Activity and Lupus Nephritis.
+**Authors:** Abd-Elhamid YA, Eltanawy RM, Fawzy RM, Fouad NA, Atlm AM  
+**Journal:** The Egyptian journal of immunology (2017)  
+**PMID:** 29120579  
+**Entities:** SLE  
+**Abstract:** CD64 is a type of integral membrane glycoprotein known as FC receptor that binds monomeric IgG-type antibodies with high affinity. It is more commonly known as FC gamma receptor 1 (FC?R1) and it is ex...
+
+### RNA-seq Analysis Reveals Unique Transcriptome Signatures in Systemic Lupus Erythematosus Patients with Distinct Autoantibody Specificities.
+**Authors:** Rai R, Chauhan SK, Singh VV, Rai M, Rai G  
+**Journal:** PloS one (2016)  
+**PMID:** 27835693  **DOI:** 10.1371/journal.pone.0166312
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) patients exhibit immense heterogeneity which is challenging from the diagnostic perspective. Emerging high throughput sequencing technologies have been proved to be ...
+
+### Sjögren's syndrome-associated microRNAs in CD14(+) monocytes unveils targeted TGFβ signaling.
+**Authors:** Williams AE, Choi K, Chan AL, Lee YJ, Reeves WH et al.  
+**Journal:** Arthritis research & therapy (2016)  
+**PMID:** 27142093  **DOI:** 10.1186/s13075-016-0987-0
+**Entities:** SLE, rheumatoid arthritis, TLR, NF-kB  
+**Abstract:** BACKGROUND: Sjögren's syndrome (SjS) monocytes have a pro-inflammatory phenotype, which may influence SjS pathogenesis. MicroRNAs (miRNAs) are small endogenously expressed molecules that can inhibit p...
+
+### Circulating hsa-miR-30e-5p, hsa-miR-92a-3p, and hsa-miR-223-3p may be novel biomarkers in systemic lupus erythematosus.
+**Authors:** Kim BS, Jung JY, Jeon JY, Kim HA, Suh CH  
+**Journal:** HLA (2016)  
+**PMID:** 27596248  **DOI:** 10.1111/tan.12874
+**Entities:** SLE  
+**Abstract:** MicroRNAs (miRNAs) are short, non-coding RNAs that regulate gene expression at the post-transcriptional level, which can be measured in cells, tissues, and body fluids including plasma. Differences in...
+
+### Antibody-Array-Based Proteomic Screening of Serum Markers in Systemic Lupus Erythematosus: A Discovery Study.
+**Authors:** Wu T, Ding H, Han J, Arriens C, Wei C et al.  
+**Journal:** Journal of proteome research (2016)  
+**PMID:** 27211902  **DOI:** 10.1021/acs.jproteome.5b00905
+**Entities:** SLE  
+**Abstract:** A discovery study was carried out where serum samples from 22 systemic lupus erythematosus (SLE) patients and matched healthy controls were hybridized to antibody-coated glass slide arrays that interr...
+
+### MicroRNA-21, microRNA-181a and microRNA-196a as potential biomarkers in adult Egyptian patients with systemic lupus erythematosus.
+**Authors:** Motawi TK, Mohsen DA, El-Maraghy SA, Kortam MA  
+**Journal:** Chemico-biological interactions (2016)  
+**PMID:** 27816459  **DOI:** 10.1016/j.cbi.2016.11.001
+**Entities:** miR-21, SLE  
+**Abstract:** Dysregulation of miRNAs has been described in systemic lupus erythematosis (SLE), however the clinical relevance of using miRNAs as biomarkers for SLE or predictors of disease progression is poorly in...
+
+### Th-17 related regulatory network in the pathogenesis of Arab patients with systemic lupus erythematosus and lupus nephritis.
+**Authors:** AlFadhli S, AlFailakawi A, Ghanem AA  
+**Journal:** International journal of rheumatic diseases (2016)  
+**PMID:** 25496163  **DOI:** 10.1111/1756-185X.12393
+**Entities:** SLE  
+**Abstract:** AIM: The present study aimed to identify the genes involved in the pathogenesis of systemic lupus erythematosus (SLE) in Arabs by investigating a panel of 84 genes related to the t helper (Th)17-relat...
+
+### Increased soluble CD72 in systemic lupus erythematosus is in association with disease activity and lupus nephritis.
+**Authors:** Vadasz Z, Goldeberg Y, Halasz K, Rosner I, Valesini G et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2016)  
+**PMID:** 26883681  **DOI:** 10.1016/j.clim.2016.02.004
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** INTRODUCTION: B cell receptor (BCR) -mediated signals are enhanced when CD72 expression is deficient on B cells in autoimmune diseases. The significance of soluble CD72 (sCD72) has not been elucidated...
+
+### Network Analysis Identifies Proinflammatory Plasma Cell Polarization for Secretion of ISG15 in Human Autoimmunity.
+**Authors:** Care MA, Stephenson SJ, Barnes NA, Fan I, Zougman A et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2016)  
+**PMID:** 27357150  **DOI:** 10.4049/jimmunol.1600624
+**Entities:** PPCS, SLE  
+**Abstract:** Plasma cells (PCs) as effectors of humoral immunity produce Igs to match pathogenic insult. Emerging data suggest more diverse roles exist for PCs as regulators of immune and inflammatory responses vi...
+
+### Downregulation of the phosphatase JKAP/DUSP22 in T cells as a potential new biomarker of systemic lupus erythematosus nephritis.
+**Authors:** Chuang HC, Chen YM, Hung WT, Li JP, Chen DY et al.  
+**Journal:** Oncotarget (2016)  
+**PMID:** 27557500  **DOI:** 10.18632/oncotarget.11419
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a complex autoimmune disease that is characterized by systemic inflammation and multiple organ failures. Dysregulation of T cells plays a critical role in SLE pat...
+
+### High-Throughput Sequencing Reveals Circulating miRNAs as Potential Biomarkers of Kidney Damage in Patients with Systemic Lupus Erythematosus.
+**Authors:** Navarro-Quiroz E, Pacheco-Lugo L, Lorenzi H, Díaz-Olmos Y, Almendrales L et al.  
+**Journal:** PloS one (2016)  
+**PMID:** 27835701  **DOI:** 10.1371/journal.pone.0166202
+**Entities:** SLE  
+**Abstract:** Renal involvement is one of the most severe manifestations of systemic lupus erythematosus (SLE). Renal biopsy is the gold standard when it comes to knowing whether a patient has lupus nephritis, and ...
+
+### Activation of TLR7 increases CCND3 expression via the downregulation of miR-15b in B cells of systemic lupus erythematosus.
+**Authors:** Ren D, Liu F, Dong G, You M, Ji J et al.  
+**Journal:** Cellular & molecular immunology (2016)  
+**PMID:** 26144250  **DOI:** 10.1038/cmi.2015.48
+**Entities:** SLE, TLR  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease characterized by B-cell hyperreactivity. The Toll-like receptor 7 (TLR7) signaling pathway is abnormally activated in SLE B cells. CyclinD3 ...
+
+### Salivary proteomics: A new adjuvant approach to the early diagnosis of familial juvenile systemic lupus erythematosus.
+**Authors:** Abrão AL, Falcao DP, de Amorim RF, Bezerra AC, Pombeiro GA et al.  
+**Journal:** Medical hypotheses (2016)  
+**PMID:** 26968919  **DOI:** 10.1016/j.mehy.2016.02.010
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic multisystemic disease characterized by autoimmune inflammatory disturbance. Pleomorphic manifestations are present and a potentially progressive and deb...
+
+### Associations of the Levels of C4d-bearing Reticulocytes and High-avidity Anti-dsDNA Antibodies with Disease Activity in Systemic Lupus Erythematosus.
+**Authors:** Mora C, Medina-Rosas J, Santos AM, Jaimes DA, Arbeláez AM et al.  
+**Journal:** The Journal of rheumatology (2016)  
+**PMID:** 27134246  **DOI:** 10.3899/jrheum.150486
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: There are no laboratory tools that detect early flares in systemic lupus erythematosus (SLE). Our aim was to validate in our population the previous findings of the association of C4d-beari...
+
+### Secreted autoantibody repertoires in Sjögren's syndrome and systemic lupus erythematosus: A proteomic approach.
+**Authors:** Al Kindi MA, Colella AD, Chataway TK, Jackson MW, Wang JJ et al.  
+**Journal:** Autoimmunity reviews (2016)  
+**PMID:** 26804757  **DOI:** 10.1016/j.autrev.2016.01.008
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** The structures of epitopes bound by autoantibodies against RNA-protein complexes have been well-defined over several decades, but little is known of the clonality, immunoglobulin (Ig) variable (V) gen...
+
+### Elevated expression of miR-142-3p is related to the pro-inflammatory function of monocyte-derived dendritic cells in SLE.
+**Authors:** Wang Y, Liang J, Qin H, Ge Y, Du J et al.  
+**Journal:** Arthritis research & therapy (2016)  
+**PMID:** 27852285  
+**Entities:** IL-6, TNF-α, SLE, LPS  
+**Abstract:** BACKGROUND: Recent studies have shown that alterations in the function of dendritic cells (DCs) are involved in the pathogenesis of systemic lupus erythematosus (SLE). However, the mechanism of the al...
+
+### T-cell exhaustion, co-stimulation and clinical outcome in autoimmunity and infection.
+**Authors:** McKinney EF, Lee JC, Jayne DR, Lyons PA, Smith KG  
+**Journal:** Nature (2015)  
+**PMID:** 26123020  **DOI:** 10.1038/nature14468
+**Entities:** SLE  
+**Abstract:** The clinical course of autoimmune and infectious disease varies greatly, even between individuals with the same condition. An understanding of the molecular basis for this heterogeneity could lead to ...
+
+### Diversity, cellular origin and autoreactivity of antibody-secreting cell population expansions in acute systemic lupus erythematosus.
+**Authors:** Tipton CM, Fucile CF, Darce J, Chida A, Ichikawa T et al.  
+**Journal:** Nature immunology (2015)  
+**PMID:** 26006014  **DOI:** 10.1038/ni.3175
+**Entities:** SLE  
+**Abstract:** Acute systemic lupus erythematosus (SLE) courses with surges of antibody-secreting cells (ASCs) whose origin, diversity and contribution to serum autoantibodies remain unknown. Here, deep sequencing, ...
+
+### Serum SmD autoantibody proteomes are clonally restricted and share variable-region peptides.
+**Authors:** Al Kindi MA, Chataway TK, Gilada GA, Jackson MW, Goldblatt FM et al.  
+**Journal:** Journal of autoimmunity (2015)  
+**PMID:** 25577500  **DOI:** 10.1016/j.jaut.2014.12.005
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Recent advances in mass spectrometry-based proteomic methods have allowed variable (V)-region peptide signatures to be derived from human autoantibodies present in complex serum mixtures. Here, we ana...
+
+### Reduced ADAMTS13 activity is associated with thrombotic risk in systemic lupus erythematosus.
+**Authors:** Martin-Rodriguez S, Reverter JC, Tàssies D, Espinosa G, Heras M et al.  
+**Journal:** Lupus (2015)  
+**PMID:** 25824235  **DOI:** 10.1177/0961203315579091
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Severe deficiency of ADAMTS13 activity leads to von Willebrand factor (VWF) ultralarge multimers with high affinity for platelets, causing thrombotic thrombocytopenic purpura. Other pathol...
+
+### Biomarkers identified from serum proteomic analysis for the differential diagnosis of systemic lupus erythematosus.
+**Authors:** Kazemipour N, Qazizadeh H, Sepehrimanesh M, Salimi S  
+**Journal:** Lupus (2015)  
+**PMID:** 25391542  **DOI:** 10.1177/0961203314558860
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic autoimmune disease that involves different organs. Its most important feature is the production of specific autoantibodies against nuclear or cytoplasmi...
+
+### T Cell Transcriptomes Describe Patient Subtypes in Systemic Lupus Erythematosus.
+**Authors:** Bradley SJ, Suarez-Fueyo A, Moss DR, Kyttaris VC, Tsokos GC  
+**Journal:** PloS one (2015)  
+**PMID:** 26544975  **DOI:** 10.1371/journal.pone.0141171
+**Entities:** SLE  
+**Abstract:** BACKGROUND: T cells regulate the adaptive immune response and have altered function in autoimmunity. Systemic Lupus Erythematosus (SLE) has great diversity of presentation and treatment response. Peri...
+
+### MicroRNA Profiling of B Cell Subsets from Systemic Lupus Erythematosus Patients Reveals Promising Novel Biomarkers.
+**Authors:** Duroux-Richard I, Cuenca J, Ponsolles C, Piñeiro AB, Gonzalez F et al.  
+**Journal:** International journal of molecular sciences (2015)  
+**PMID:** 26225955  **DOI:** 10.3390/ijms160816953
+**Entities:** SLE  
+**Abstract:** MicroRNAs control the differentiation and function of B cells, which are considered key elements in the pathogenesis of systemic lupus erythematosus (SLE). However, a common micro(mi)RNA signature has...
+
+### Monocyte CD64 expression as a novel biomarker for the disease activity of systemic lupus erythematosus.
+**Authors:** Kikuchi-Taura A, Yura A, Tsuji S, Ohshima S, Kitatoube A et al.  
+**Journal:** Lupus (2015)  
+**PMID:** 25804673  **DOI:** 10.1177/0961203315579093
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** OBJECTIVE: Interferon alpha (IFN-α) is a key cytokine associated with systemic lupus erythematosus (SLE). IFN-α induces the expression of CD64 on monocytes (mCD64). Although enhanced mCD64 expression ...
+
+### Autoantibody profiling on human proteome microarray for biomarker discovery in cerebrospinal fluid and sera of neuropsychiatric lupus.
+**Authors:** Hu C, Huang W, Chen H, Song G, Li P et al.  
+**Journal:** PloS one (2015)  
+**PMID:** 25954975  **DOI:** 10.1371/journal.pone.0126643
+**Entities:** SLE, CNS lupus, anti-dsDNA  
+**Abstract:** Autoantibodies in cerebrospinal fluid (CSF) from patients with neuropsychiatric systemic lupus erythematosus (NPSLE) may be potential biomarkers for prediction, diagnosis, or prognosis of NPSLE. We us...
+
+### The Contribution of Transcriptomics to Biomarker Development in Systemic Vasculitis and SLE.
+**Authors:** Flint SM, McKinney EF, Lyons PA, Smith KG  
+**Journal:** Current pharmaceutical design (2015)  
+**PMID:** 25771200  
+**Entities:** SLE  
+**Abstract:** A small but increasing number of gene expression based biomarkers are becoming available for routine clinical use, principally in oncology and transplantation. These underscore the potential of gene e...
+
+### Single-cell systems-level analysis of human Toll-like receptor activation defines a chemokine signature in patients with systemic lupus erythematosus.
+**Authors:** O'Gorman WE, Hsieh EW, Savig ES, Gherardini PF, Hernandez JD et al.  
+**Journal:** The Journal of allergy and clinical immunology (2015)  
+**PMID:** 26037552  **DOI:** 10.1016/j.jaci.2015.04.008
+**Entities:** SLE, TLR  
+**Abstract:** BACKGROUND: Activation of Toll-like receptors (TLRs) induces inflammatory responses involved in immunity to pathogens and autoimmune pathogenesis, such as in patients with systemic lupus erythematosus...
+
+### Autoantigen Microarray for High-throughput Autoantibody Profiling in Systemic Lupus Erythematosus.
+**Authors:** Zhu H, Luo H, Yan M, Zuo X, Li QZ  
+**Journal:** Genomics, proteomics & bioinformatics (2015)  
+**PMID:** 26415621  **DOI:** 10.1016/j.gpb.2015.09.001
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Systemic lupus erythematosus (SLE) is a complex autoimmune disease characterized by the production of autoantibodies to a broad range of self-antigens. Profiling the autoantibody repertoire using arra...
+
+### Biomarkers in rheumatic diseases: how can they facilitate diagnosis and assessment of disease activity?
+**Authors:** Mohan C, Assassi S  
+**Journal:** BMJ (Clinical research ed.) (2015)  
+**PMID:** 26612523  **DOI:** 10.1136/bmj.h5079
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Serological and proteomic biomarkers can help clinicians diagnose rheumatic diseases earlier and assess disease activity more accurately. These markers have been incorporated into the recently revised...
+
+### Antilymphocyte antibodies in systemic lupus erythematosus: association with disease activity and lymphopenia.
+**Authors:** Li C, Mu R, Lu XY, He J, Jia RL et al.  
+**Journal:** Journal of immunology research (2014)  
+**PMID:** 24860837  **DOI:** 10.1155/2014/672126
+**Entities:** SLE, CNS lupus, anti-dsDNA  
+**Abstract:** PURPOSE: We analyzed the prevalence, clinical correlation, and the functional significance of ALA in patients with systemic lupus erythematosus (SLE). METHODS: ALA IgG was detected by indirect immunof...
+
+### Proteome-wide analysis and CXCL4 as a biomarker in systemic sclerosis.
+**Authors:** van Bon L, Affandi AJ, Broen J, Christmann RB, Marijnissen RJ et al.  
+**Journal:** The New England journal of medicine (2014)  
+**PMID:** 24350901  **DOI:** 10.1056/NEJMoa1114576
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: Plasmacytoid dendritic cells have been implicated in the pathogenesis of systemic sclerosis through mechanisms beyond the previously suggested production of type I interferon. METHODS: We ...
+
+### Usefulness of complement activation products in Chinese patients with systemic lupus erythematosus.
+**Authors:** Li J, An L, Zhang Z  
+**Journal:** Clinical and experimental rheumatology (2014)  
+**PMID:** 23981509  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVES: To evaluate the roles of complement activation products C3d and C4d binding to lymphocytes in the diagnosis of systemic lupus erythematosus (SLE) in a Chinese cohort of patients. METHODS: ...
+
+### Neutrophil gelatinase-associated lipocalin as a biomarker for lupus nephritis.
+**Authors:** Torres-Salido MT, Cortés-Hernández J, Vidal X, Pedrosa A, Vilardell-Tarrés M et al.  
+**Journal:** Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association (2014)  
+**PMID:** 24711435  **DOI:** 10.1093/ndt/gfu062
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND: One of the challenges of treating patients with lupus nephritis (LN) is to accurately assess disease activity and predict its outcome. Since renal-biopsy cannot be performed routinely, new...
+
+### Glomerular autoimmune multicomponents of human lupus nephritis in vivo: α-enolase and annexin AI.
+**Authors:** Bruschi M, Sinico RA, Moroni G, Pratesi F, Migliorini P et al.  
+**Journal:** Journal of the American Society of Nephrology : JASN (2014)  
+**PMID:** 24790181  **DOI:** 10.1681/ASN.2013090987
+**Entities:** SLE, MRL/lpr  
+**Abstract:** Renal targets of autoimmunity in human lupus nephritis (LN) are unknown. We sought to identify autoantibodies and glomerular target antigens in renal biopsy samples from patients with LN and determine...
+
+### Multiplexing of miniaturized planar antibody arrays for serum protein profiling--a biomarker discovery in SLE nephritis.
+**Authors:** Petersson L, Dexlin-Mellby L, Bengtsson AA, Sturfelt G, Borrebaeck CA et al.  
+**Journal:** Lab on a chip (2014)  
+**PMID:** 24763547  **DOI:** 10.1039/c3lc51420j
+**Entities:** SLE  
+**Abstract:** In the quest to decipher disease-associated biomarkers, miniaturized and multiplexed antibody arrays may play a central role in generating protein expression profiles, or protein maps, of crude serum ...
+
+### CD4+CD25highFOXP3+ T regulatory cells as a biomarker of disease activity in systemic lupus erythematosus: a prospective study.
+**Authors:** Tselios K, Sarantopoulos A, Gkougkourelas I, Boura P  
+**Journal:** Clinical and experimental rheumatology (2014)  
+**PMID:** 25197969  
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Several studies have reported low numbers of T regulatory cells (Tregs) in active systemic lupus erythematosus (SLE). However, it is not evident if these cells may be utilised as a biomark...
+
+### High expression levels of microRNA-629, microRNA-525-5p and microRNA-516a-3p in paediatric systemic lupus erythematosus.
+**Authors:** Zhu J, Huang X, Su G, Wang L, Wu F et al.  
+**Journal:** Clinical rheumatology (2014)  
+**PMID:** 24687380  **DOI:** 10.1007/s10067-014-2583-5
+**Entities:** SLE  
+**Abstract:** Paediatric systemic lupus erythematosus (pSLE) refers to childhood-onset systemic lupus erythematosus. pSLE has its own unique characteristics, and its pathogenesis is unclear. To study the relationsh...
+
+### The SLE transcriptome exhibits evidence of chronic endotoxin exposure and has widespread dysregulation of non-coding and coding RNAs.
+**Authors:** Shi L, Zhang Z, Yu AM, Wang W, Wei Z et al.  
+**Journal:** PloS one (2014)  
+**PMID:** 24796678  **DOI:** 10.1371/journal.pone.0093846
+**Entities:** SLE, interferon-alpha, LPS  
+**Abstract:** BACKGROUND: Gene expression studies of peripheral blood mononuclear cells from patients with systemic lupus erythematosus (SLE) have demonstrated a type I interferon signature and increased expression...
+
+### Inflammatory expression profiles in monocyte-to-macrophage differentiation in patients with systemic lupus erythematosus and relationship with atherosclerosis.
+**Authors:** Korman BD, Huang CC, Skamra C, Wu P, Koessler R et al.  
+**Journal:** Arthritis research & therapy (2014)  
+**PMID:** 25011540  **DOI:** 10.1186/ar4609
+**Entities:** SLE  
+**Abstract:** INTRODUCTION: Our objectives were to examine mononuclear cell gene expression profiles in patients with systemic lupus erythematosus (SLE) and healthy controls and to compare subsets with and without ...
+
+### The expression and clinical significance of different forms of Mer receptor tyrosine kinase in systemic lupus erythematosus.
+**Authors:** Zhu H, Sun X, Zhu L, Hu F, Shi L et al.  
+**Journal:** Journal of immunology research (2014)  
+**PMID:** 24741600  **DOI:** 10.1155/2014/431896
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To investigate the expression and clinical significance of trans-membrane MerTK (mMer) on circulating CD14+ monocytes/macrophages and soluble MerTK (sMer) levels in plasma in systemic lupus...
+
+### Differential expression pattern of microRNAs in CD4+ and CD19+ cells from asymptomatic patients with systemic lupus erythematosus.
+**Authors:** Martínez-Ramos R, García-Lozano JR, Lucena JM, Castillo-Palma MJ, García-Hernández F et al.  
+**Journal:** Lupus (2014)  
+**PMID:** 24509687  **DOI:** 10.1177/0961203314522335
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: The aim of this study was to investigate the pattern of microRNA (miRNA) expression in CD19+ and CD4+ cells from asymptomatic patients with systemic lupus erythematosus (SLE). METHODS: A sc...
+
+### Elevated plasma cfDNA may be associated with active lupus nephritis and partially attributed to abnormal regulation of neutrophil extracellular traps (NETs) in patients with systemic lupus erythematosus.
+**Authors:** Zhang S, Lu X, Shu X, Tian X, Yang H et al.  
+**Journal:** Internal medicine (Tokyo, Japan) (2014)  
+**PMID:** 25500436  
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: The abnormal formation and insufficient clearance of neutrophil extracellular traps (NETs) has been reported to be involved in the pathogenesis of lupus nephritis (LN). The abnormal regulat...
+
+### A surge in anti-dsDNA titer predicts a severe lupus flare within six months.
+**Authors:** Pan N, Amigues I, Lyman S, Duculan R, Aziz F et al.  
+**Journal:** Lupus (2014)  
+**PMID:** 24316605  **DOI:** 10.1177/0961203313515763
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: Rising anti-double-stranded (ds) DNA titers have been shown by some, but not all, studies to be predictive of disease flares in systemic lupus erythematosus (SLE). We hypothesized that a ra...
+
+### A T cell gene expression panel for the diagnosis and monitoring of disease activity in patients with systemic lupus erythematosus.
+**Authors:** Grammatikos AP, Kyttaris VC, Kis-Toth K, Fitzgerald LM, Devlin A et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2014)  
+**PMID:** 24434273  **DOI:** 10.1016/j.clim.2013.12.002
+**Entities:** SLE  
+**Abstract:** Systemic Lupus Erythematosus (SLE) remains a challenging disease to diagnose and follow, as no reliable biomarkers are known to date. We designed a gene expression panel with 40 genes known to play a ...
+
+### Biomarker profiling for lupus nephritis.
+**Authors:** Li Y, Fang X, Li QZ  
+**Journal:** Genomics, proteomics & bioinformatics (2013)  
+**PMID:** 23732627  **DOI:** 10.1016/j.gpb.2013.05.003
+**Entities:** SLE  
+**Abstract:** Lupus nephritis (LN) is one of the most severe manifestations of systemic lupus erythematosus (SLE), which is associated with significant morbidity and mortality of SLE patients. The pathogenesis of L...
+
+### Circulating microRNA expression profiles associated with systemic lupus erythematosus.
+**Authors:** Carlsen AL, Schetter AJ, Nielsen CT, Lood C, Knudsen S et al.  
+**Journal:** Arthritis and rheumatism (2013)  
+**PMID:** 23401079  **DOI:** 10.1002/art.37890
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVE: To evaluate the specificity of expression patterns of cell-free circulating microRNAs (miRNAs) in systemic lupus erythematosus (SLE). METHODS: Total RNA was purified from plasma, and 45 dif...
+
+### Up-regulation of transcription factor Blimp1 in systemic lupus erythematosus.
+**Authors:** Luo J, Niu X, Liu H, Zhang M, Chen M et al.  
+**Journal:** Molecular immunology (2013)  
+**PMID:** 23911415  **DOI:** 10.1016/j.molimm.2013.05.241
+**Entities:** SLE, MRL/lpr  
+**Abstract:** PURPOSE: B lymphocyte induced maturation protein 1 (Blimp1) is a transcription factor that is critical for differentiation and antibody production in plasma cells. In order to understand the mechanism...
+
+### IL-22+CD4+ T-cells in patients with active systemic lupus erythematosus.
+**Authors:** Zhao L, Jiang Z, Jiang Y, Ma N, Wang K et al.  
+**Journal:** Experimental biology and medicine (Maywood, N.J.) (2013)  
+**PMID:** 23576801  **DOI:** 10.1177/1535370213477597
+**Entities:** SLE  
+**Abstract:** Interleukin-22 (IL-22) is a regulator of autoimmune diseases. However, the role of IL-22(+)CD4(+) T-cells in the pathogenesis of systemic lupus erythematosus (SLE) remains unclear. This study is aimed...
+
+### The role of miR-125b in T lymphocytes in the pathogenesis of systemic lupus erythematosus.
+**Authors:** Luo X, Zhang L, Li M, Zhang W, Leng X et al.  
+**Journal:** Clinical and experimental rheumatology (2013)  
+**PMID:** 23305626  
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: This study aimed to explore miRNA expression profiles in peripheral blood mononuclear cells (PBMCs) from patients with systemic lupus erythematosus (SLE) and the potential biological funct...
+
+### Comparative proteomics of inhaled silver nanoparticles in healthy and allergen provoked mice.
+**Authors:** Su CL, Chen TT, Chang CC, Chuang KJ, Wu CK et al.  
+**Journal:** International journal of nanomedicine (2013)  
+**PMID:** 23946650  **DOI:** 10.2147/IJN.S46997
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Silver nanoparticles (AgNPs) have been associated with the exacerbation of asthma; however, the immunological basis for the adjuvant effects of AgNPs is not well understood. OBJECTIVE: The...
+
+### TSPAN33 is a novel marker of activated and malignant B cells.
+**Authors:** Luu VP, Hevezi P, Vences-Catalan F, Maravillas-Montero JL, White CA et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2013)  
+**PMID:** 24211713  **DOI:** 10.1016/j.clim.2013.08.005
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** We have identified Tspan33 as a gene encoding a transmembrane protein exhibiting a restricted expression pattern including expression in activated B cells. TSPAN33 is a member of the tetraspanin famil...
+
+### SLE peripheral blood B cell, T cell and myeloid cell transcriptomes display unique profiles and each subset contributes to the interferon signature.
+**Authors:** Becker AM, Dao KH, Han BK, Kornu R, Lakhanpal S et al.  
+**Journal:** PloS one (2013)  
+**PMID:** 23826184  **DOI:** 10.1371/journal.pone.0067003
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic autoimmune disease that is characterized by defective immune tolerance combined with immune cell hyperactivity resulting in the production of pathogenic...
+
+### Analysis of altered microRNA expression profiles in peripheral blood mononuclear cells from patients with primary biliary cirrhosis.
+**Authors:** Qin B, Huang F, Liang Y, Yang Z, Zhong R  
+**Journal:** Journal of gastroenterology and hepatology (2013)  
+**PMID:** 23173724  **DOI:** 10.1111/jgh.12040
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** BACKGROUND AND AIM: MicroRNA, as an important regulator of gene expression, has been found to be associated with several diseases. MicroRNA expression profiles have been identified in several autoimmu...
+
+### Serum soluble MD-1 levels increase with disease progression in autoimmune prone MRL(lpr/lpr) mice.
+**Authors:** Sasaki S, Nagai Y, Yanagibashi T, Watanabe Y, Ikutani M et al.  
+**Journal:** Molecular immunology (2012)  
+**PMID:** 22118968  **DOI:** 10.1016/j.molimm.2011.10.008
+**Entities:** SLE, TLR, LPS  
+**Abstract:** MD-1 is a secreted protein that forms a complex with radioprotective 105 (RP105) and this complex plays a crucial role in lipopolysaccharide (LPS) recognition by B cells. Disease progression is known ...
+
+### Human lupus serum induces neutrophil-mediated organ damage in mice that is enabled by Mac-1 deficiency.
+**Authors:** Rosetti F, Tsuboi N, Chen K, Nishi H, Ernandez T et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2012)  
+**PMID:** 22933624  
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is a chronic, multiorgan inflammatory autoimmune disorder associated with high levels of circulating autoantibodies and immune complexes. We report that passive tran...
+
+### Comprehensive analysis of transcription factor expression patterns in peripheral blood mononuclear cell of systemic lupus erythematosus.
+**Authors:** Sui W, Lin H, Chen J, Ou M, Dai Y  
+**Journal:** International journal of rheumatic diseases (2012)  
+**PMID:** 22462426  **DOI:** 10.1111/j.1756-185X.2012.01718.x
+**Entities:** SLE  
+**Abstract:** BACKGROUND: Transcription factors (TFs) play a central role in regulating gene expression and in providing interconnecting regulatory networks between related pathway elements. Systemic lupus erythema...
+
+### Inhibition of the TWEAK/Fn14 pathway attenuates renal disease in nephrotoxic serum nephritis.
+**Authors:** Xia Y, Campbell SR, Broder A, Herlitz L, Abadi M et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2012)  
+**PMID:** 22982296  **DOI:** 10.1016/j.clim.2012.08.008
+**Entities:** TNF-α, SLE  
+**Abstract:** Previously it was shown that the TNF superfamily member TWEAK (TNFSF12) acts through its receptor, Fn14, to promote proinflammatory responses in kidney cells, including the production of MCP-1, RANTES...
+
+### Comparative proteome analysis of peripheral blood mononuclear cells in systemic lupus erythematosus with iTRAQ quantitative proteomics.
+**Authors:** Wang L, Dai Y, Qi S, Sun B, Wen J et al.  
+**Journal:** Rheumatology international (2012)  
+**PMID:** 21120503  **DOI:** 10.1007/s00296-010-1625-9
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** To identify and quantify protein profiles from peripheral blood mononuclear cells (PBMC) of systemic lupus erythematosus (SLE) patients with isobaric Tagging for Relative and Absolute protein Quantifi...
+
+### Identification of activated cytokine pathways in the blood of systemic lupus erythematosus, myositis, rheumatoid arthritis, and scleroderma patients.
+**Authors:** Higgs BW, Zhu W, Richman L, Fiorentino DF, Greenberg SA et al.  
+**Journal:** International journal of rheumatic diseases (2012)  
+**PMID:** 22324944  **DOI:** 10.1111/j.1756-185X.2011.01654.x
+**Entities:** TNF-α, IL-1β, SLE, rheumatoid arthritis, interferon-alpha  
+**Abstract:** AIM: To develop genomic signatures of seven cytokines involved in the pathogenesis of rheumatic diseases such as systemic lupus erythematosus (SLE), dermatomyositis (DM), polymyositis (PM), rheumatoid...
+
+### OX40/OX40L in systemic lupus erythematosus: association with disease activity and lupus nephritis.
+**Authors:** Farres MN, Al-Zifzaf DS, Aly AA, Abd Raboh NM  
+**Journal:** Annals of Saudi medicine (2011)  
+**PMID:** 21245596  **DOI:** 10.4103/0256-4947.75775
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** BACKGROUND AND OBJECTIVES: OX40-OX40L interaction is implicated in the pathogenesis of systemic lupus erythematosus (SLE). We evaluated the role of OX40/OX40L as markers of disease activity and nephri...
+
+### Serum protein profiling of systemic lupus erythematosus and systemic sclerosis using recombinant antibody microarrays.
+**Authors:** Carlsson A, Wuttge DM, Ingvarsson J, Bengtsson AA, Sturfelt G et al.  
+**Journal:** Molecular & cellular proteomics : MCP (2011)  
+**PMID:** 21350050  **DOI:** 10.1074/mcp.M110.005033
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) and systemic sclerosis (SSc) are two severe autoimmune connective tissue diseases. The fundamental knowledge about their etiology is limited and the conditions displ...
+
+### Urinary biomarkers in lupus nephritis.
+**Authors:** Reyes-Thomas J, Blanco I, Putterman C  
+**Journal:** Clinical reviews in allergy & immunology (2011)  
+**PMID:** 20127204  **DOI:** 10.1007/s12016-010-8197-z
+**Entities:** IL-6, TNF-α, SLE  
+**Abstract:** Renal involvement in patients with systemic lupus erythematosus in the form of severe lupus nephritis is associated with a significant burden of morbidity and mortality. Conventional laboratory biomar...
+
+### A unique hybrid renal mononuclear phagocyte activation phenotype in murine systemic lupus erythematosus nephritis.
+**Authors:** Bethunaickan R, Berthier CC, Ramanujam M, Sahu R, Zhang W et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2011)  
+**PMID:** 21411733  **DOI:** 10.4049/jimmunol.1003010
+**Entities:** SLE  
+**Abstract:** Renal infiltration with mononuclear cells is associated with poor prognosis in systemic lupus erythematosus. A renal macrophage/dendritic cell signature is associated with the onset of nephritis in NZ...
+
+### Differential expression of serine-threonine kinase receptor-associated protein in patients with systemic lupus erythematosus.
+**Authors:** Wang L, Dai Y, Peng W, Qi S, Ouyang X et al.  
+**Journal:** Lupus (2011)  
+**PMID:** 21613329  **DOI:** 10.1177/0961203311399304
+**Entities:** SLE  
+**Abstract:** The serine-threonine kinase receptor-associated protein (STRAP), a 39 kDa protein localized predominantly in cytoplasm, is an important inhibitor of transforming growth factor beta (TGF-ß) signaling a...
+
+### Patients with systemic lupus erythematosus, myositis, rheumatoid arthritis and scleroderma share activation of a common type I interferon pathway.
+**Authors:** Higgs BW, Liu Z, White B, Zhu W, White WI et al.  
+**Journal:** Annals of the rheumatic diseases (2011)  
+**PMID:** 21803750  **DOI:** 10.1136/ard.2011.150326
+**Entities:** SLE, rheumatoid arthritis, interferon-alpha, anti-dsDNA  
+**Abstract:** OBJECTIVE: To characterise activation of the type I interferon (IFN) pathway in patients with systemic lupus erythematosus (SLE), dermatomyositis (DM), polymyositis (PM), rheumatoid arthritis (RA) and...
+
+### Plasma proteomic profiles from disease-discordant monozygotic twins suggest that molecular pathways are shared in multiple systemic autoimmune diseases.
+**Authors:** O'Hanlon TP, Li Z, Gan L, Gourley MF, Rider LG et al.  
+**Journal:** Arthritis research & therapy (2011)  
+**PMID:** 22044644  **DOI:** 10.1186/ar3506
+**Entities:** IL-6, SLE  
+**Abstract:** INTRODUCTION: Although systemic autoimmune diseases (SAID) share many clinical and laboratory features, whether they also share some common features of pathogenesis remains unclear. We assessed plasma...
+
+### An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis.
+**Authors:** Berry MP, Graham CM, McNab FW, Xu Z, Bloch SA et al.  
+**Journal:** Nature (2010)  
+**PMID:** 20725040  **DOI:** 10.1038/nature09247
+**Entities:** SLE  
+**Abstract:** Tuberculosis (TB), caused by infection with Mycobacterium tuberculosis, is a major cause of morbidity and mortality worldwide. Efforts to control it are hampered by difficulties with diagnosis, preven...
+
+### Serum peptidome patterns of human systemic lupus erythematosus based on magnetic bead separation and MALDI-TOF mass spectrometry analysis.
+**Authors:** Dai Y, Hu C, Wang L, Huang Y, Zhang L et al.  
+**Journal:** Scandinavian journal of rheumatology (2010)  
+**PMID:** 20166849  **DOI:** 10.3109/03009740903456292
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVES: Currently few studies have been reported to utilize matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF-MS) in rheumatic disease, especially in systemic...
+
+### Interferon signature gene expression is correlated with autoantibody profiles in patients with incomplete lupus syndromes.
+**Authors:** Li QZ, Zhou J, Lian Y, Zhang B, Branch VK et al.  
+**Journal:** Clinical and experimental immunology (2010)  
+**PMID:** 19968664  **DOI:** 10.1111/j.1365-2249.2009.04057.x
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** Interferon (IFN) signature genes have been shown to be expressed highly in peripheral blood of patients with systemic lupus erythematosus (SLE), especially in the presence of active disease. However, ...
+
+### Platelet transcriptional profile and protein expression in patients with systemic lupus erythematosus: up-regulation of the type I interferon system is strongly associated with vascular disease.
+**Authors:** Lood C, Amisten S, Gullstrand B, Jönsen A, Allhorn M et al.  
+**Journal:** Blood (2010)  
+**PMID:** 20538795  **DOI:** 10.1182/blood-2010-03-274605
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Patients with systemic lupus erythematosus (SLE) have a markedly increased risk to develop cardiovascular disease, and traditional cardiovascular risk factors fail to account for this increased risk. ...
+
+### Novel expression signatures identified by transcriptional analysis of separated leucocyte subsets in systemic lupus erythematosus and vasculitis.
+**Authors:** Lyons PA, McKinney EF, Rayner TF, Hatton A, Woffendin HB et al.  
+**Journal:** Annals of the rheumatic diseases (2010)  
+**PMID:** 19815495  **DOI:** 10.1136/ard.2009.108043
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: To optimise a strategy for identifying gene expression signatures differentiating systemic lupus erythematosus (SLE) and antineutrophil cytoplasmic antibody-associated vasculitis that provi...
+
+### Significantly higher percentage of circulating CD27(high) plasma cells in systemic lupus erythematosus patients with infection than with disease flare-up.
+**Authors:** Yang DH, Chang DM, Lai JH, Lin FH, Chen CH  
+**Journal:** Yonsei medical journal (2010)  
+**PMID:** 20879061  **DOI:** 10.3349/ymj.2010.51.6.924
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** PURPOSE: To distinguish lupus flare-up from infection in systemic lupus erythematosus (SLE), we analyze the expression of circulating CD27(high) plasma cells in SLE patients with and without infection...
+
+### Longitudinal expression of type I interferon responsive genes in systemic lupus erythematosus.
+**Authors:** Petri M, Singh S, Tesfasyone H, Dedrick R, Fry K et al.  
+**Journal:** Lupus (2009)  
+**PMID:** 19762399  **DOI:** 10.1177/0961203309105529
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Cross-sectional studies of patients with systemic lupus erythematosus (SLE) have demonstrated an association between activation of type I interferon (IFN) pathway and disease activity. This study exam...
+
+### Shared and unique gene expression in systemic lupus erythematosus depending on disease activity.
+**Authors:** Sandrin-Garcia P, Junta CM, Fachin AL, Mello SS, Baião AM et al.  
+**Journal:** Annals of the New York Academy of Sciences (2009)  
+**PMID:** 19758191  **DOI:** 10.1111/j.1749-6632.2009.04636.x
+**Entities:** SLE  
+**Abstract:** Patients presenting with active systemic lupus erythematosus (SLE) manifestations may exhibit distinct pathogenetic features in relation to inactive SLE. Also, cDNA microarrays may potentially discrim...
+
+### [Promising diagnostic model for systemic lupus erythematosus using proteomic fingerprint technology].
+**Authors:** Huang ZC, Shi YY, Cai B, Wang LL, Wu YK et al.  
+**Journal:** Sichuan da xue xue bao. Yi xue ban = Journal of Sichuan University. Medical science edition (2009)  
+**PMID:** 19627014  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** OBJECTIVE: To establish a diagnostic model for systemic lupus erythematosus (SLE) using proteiomic fingerprint techology. METHODS: Blood samples were collected from 64 cases of SLE, 30 cases of rheuma...
+
+### Gene-expression profiling in rheumatic disease: tools and therapeutic potential.
+**Authors:** Bauer JW, Bilgic H, Baechler EC  
+**Journal:** Nature reviews. Rheumatology (2009)  
+**PMID:** 19412192  **DOI:** 10.1038/nrrheum.2009.50
+**Entities:** SLE  
+**Abstract:** Gene-expression profiling is a powerful tool for the discovery of molecular fingerprints that underlie human disease. Microarray technologies allow the analysis of messenger RNA transcript levels for ...
+
+### Changes in the gene expression of peripheral blood mononuclear cells during the menstrual cycle of females is associated with a gender bias in the incidence of systemic lupus erythematosus.
+**Authors:** Kawasaki M, Sekigawa I, Nozawa K, Kaneko H, Takasaki Y et al.  
+**Journal:** Clinical and experimental rheumatology (2009)  
+**PMID:** 19473566  
+**Entities:** TNF-α, SLE  
+**Abstract:** OBJECTIVE: The incidence of systemic lupus erythematosus (SLE) is far higher in females than in males and the onset and/or disease activity is influenced by pregnancy and the menstrual cycle. Sex horm...
+
+### UCH-L1 expression of podocytes in diseased glomeruli and in vitro.
+**Authors:** Liu Y, Wu J, Wu H, Wang T, Gan H et al.  
+**Journal:** The Journal of pathology (2009)  
+**PMID:** 19214988  **DOI:** 10.1002/path.2511
+**Entities:** UCH-L1, SLE, ubiquitin  
+**Abstract:** Ubiquitin C-terminal hydrolase-L1 (UCH-L1), an important member of de-ubiquitination enzyme families involved in the ubiquitin-proteasome pathway, is expressed mainly in neural and reproductive system...
+
+### MALDI-TOF MS combined with magnetic beads for detecting serum protein biomarkers and establishment of boosting decision tree model for diagnosis of systemic lupus erythematosus.
+**Authors:** Huang Z, Shi Y, Cai B, Wang L, Wu Y et al.  
+**Journal:** Rheumatology (Oxford, England) (2009)  
+**PMID:** 19389822  **DOI:** 10.1093/rheumatology/kep058
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: To discover novel potential biomarkers and establish a diagnostic pattern for SLE by using proteomic technology. METHODS: Serum proteomic spectra were generated by matrix-assisted laser de...
+
+### Usefulness of erythrocyte-bound C4d as a biomarker to predict disease activity in patients with systemic lupus erythematosus.
+**Authors:** Yang DH, Chang DM, Lai JH, Lin FH, Chen CH  
+**Journal:** Rheumatology (Oxford, England) (2009)  
+**PMID:** 19553377  **DOI:** 10.1093/rheumatology/kep161
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: SLE is an autoimmune disorder characterized by abnormal complement activation. Numerous new biomarkers have recently been used to diagnose or monitor disease activity in patients with SLE. ...
+
+### A proteomic study of peripheral blood mononuclear cells in systemic lupus erythematosus.
+**Authors:** Dai Y, Hu C, Huang Y, Huang H, Liu J et al.  
+**Journal:** Lupus (2008)  
+**PMID:** 18755861  **DOI:** 10.1177/0961203308089444
+**Entities:** glutathione, SLE  
+**Abstract:** Our objective was to analyze the changes in the protein expression profiles of peripheral blood mononuclear cells (PBMCs) in patients with systemic lupus erythematosus (SLE). Peripheral blood was obta...
+
+### Activated renal macrophages are markers of disease onset and disease remission in lupus nephritis.
+**Authors:** Schiffer L, Bethunaickan R, Ramanujam M, Huang W, Schiffer M et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2008)  
+**PMID:** 18209092  
+**Entities:** SLE  
+**Abstract:** Costimulatory blockade with CTLA4Ig and anti-CD40L along with a single dose of cyclophosphamide induces remission of systemic lupus erythematosus nephritis in NZB/W F(1) mice. To understand the mechan...
+
+### Longterm clinical and immunological effects of anti-CD20 treatment in patients with refractory systemic lupus erythematosus.
+**Authors:** Lindholm C, Börjesson-Asp K, Zendjanchi K, Sundqvist AC, Tarkowski A et al.  
+**Journal:** The Journal of rheumatology (2008)  
+**PMID:** 18398943  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** OBJECTIVE: To retrospectively evaluate longterm clinical and immunological effects of anti-CD20 treatment in patients with systemic lupus erythematosus (SLE) with active nephritis or autoantibody-medi...
+
+### Congenic analysis of the NKT cell control gene Nkt2 implicates the peroxisomal protein Pxmp4.
+**Authors:** Fletcher JM, Jordan MA, Snelgrove SL, Slattery RM, Dufour FD et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2008)  
+**PMID:** 18714012  
+**Entities:** SLE  
+**Abstract:** Type 1 NKT cells play a critical role in controlling the strength and character of adaptive and innate immune responses. We have previously reported deficiencies in the numbers and function of NKT cel...
+
+### Sialic acid-binding Ig-like lectin 1 expression in inflammatory and resident monocytes is a potential biomarker for monitoring disease activity and success of therapy in systemic lupus erythematosus.
+**Authors:** Biesen R, Demir C, Barkhudarova F, Grün JR, Steinbrich-Zöllner M et al.  
+**Journal:** Arthritis and rheumatism (2008)  
+**PMID:** 18383365  **DOI:** 10.1002/art.23404
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** OBJECTIVE: Type I interferon (IFN) plays a pivotal role in the pathogenesis of systemic lupus erythematosus (SLE) and is therefore considered a potential therapeutic target. This study was undertaken ...
+
+### An interferon signature in the peripheral blood of dermatomyositis patients is associated with disease activity.
+**Authors:** Baechler EC, Bauer JW, Slattery CA, Ortmann WA, Espe KJ et al.  
+**Journal:** Molecular medicine (Cambridge, Mass.) (2007)  
+**PMID:** 17515957  
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Recent studies have shown increased expression of interferon (IFN)-regulated genes in the peripheral blood cells of patients with systemic lupus erythematosus. A similar interferon signature has been ...
+
+### Slamf1, the NKT cell control gene Nkt1.
+**Authors:** Jordan MA, Fletcher JM, Pellicci D, Baxter AG  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2007)  
+**PMID:** 17237411  
+**Entities:** SLE  
+**Abstract:** Invariant NKT cells play a critical role in controlling the strength and character of adaptive immune responses. We have previously reported deficiencies in the numbers and function of NKT cells in th...
+
+### Leukocyte gene expression signatures in antineutrophil cytoplasmic autoantibody and lupus glomerulonephritis.
+**Authors:** Alcorta DA, Barnes DA, Dooley MA, Sullivan P, Jonas B et al.  
+**Journal:** Kidney international (2007)  
+**PMID:** 17667990  
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** Leukocytes play a major role in the development and progression of autoimmune diseases. We measured gene expression differences in leukocytes from patients that were antineutrophil cytoplasmic autoant...
+
+### Dysregulated expression of interleukin-23 and interleukin-12 subunits in systemic lupus erythematosus patients.
+**Authors:** Huang X, Hua J, Shen N, Chen S  
+**Journal:** Modern rheumatology (2007)  
+**PMID:** 17564777  
+**Entities:** SLE  
+**Abstract:** The aim of this study was to investigate the regulation of interleukin (IL)-12 and IL-23 expression in the autoimmune disease, systemic lupus erythematosus (SLE). mRNA from healthy subjects and SLE pa...
+
+### Microarray analysis of microRNA expression in peripheral blood cells of systemic lupus erythematosus patients.
+**Authors:** Dai Y, Huang YS, Tang M, Lv TY, Hu CX et al.  
+**Journal:** Lupus (2007)  
+**PMID:** 18042587  
+**Entities:** SLE  
+**Abstract:** MicroRNAs (miRNAs) are noncoding RNA molecules of 21-24 nt that regulate the expression of target genes in a post-transcriptional manner. Evidence indicates that miRNAs play essential roles in embryog...
+
+### Serum protein oxidation and apolipoprotein CIII levels in people with systemic lupus erythematosus with and without nephritis.
+**Authors:** Morgan PE, Sturgess AD, Hennessy A, Davies MJ  
+**Journal:** Free radical research (2007)  
+**PMID:** 17957542  
+**Entities:** ROS, oxidative stress, SLE  
+**Abstract:** Increased oxidative stress is a hallmark of the autoimmune disease systemic lupus erythematosus (SLE). This study compares serum protein oxidation levels in SLE patients without and with renal involve...
+
+### Use of serum or buffer-changed EDTA-plasma in a rapid, inexpensive, and easy-to-perform hemolytic complement assay for differential diagnosis of systemic lupus erythematosus and monitoring of patients with the disease.
+**Authors:** Ekdahl KN, Norberg D, Bengtsson AA, Sturfelt G, Nilsson UR et al.  
+**Journal:** Clinical and vaccine immunology : CVI (2007)  
+**PMID:** 17344343  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** We previously described a simplified quantitative hemolytic assay for classical pathway (CP) hemolytic function in serum that has been shown to correlate with the 50% hemolytic complement (CH50) assay...
+
+### Urinary proteomic profiles distinguish between active and inactive lupus nephritis.
+**Authors:** Mosley K, Tam FW, Edwards RJ, Crozier J, Pusey CD et al.  
+**Journal:** Rheumatology (Oxford, England) (2006)  
+**PMID:** 17046860  
+**Entities:** SLE  
+**Abstract:** OBJECTIVES: Key aims of the treatment of lupus nephritis (LN) are to induce and maintain remission with minimal side effects. However, assessing ongoing renal inflammatory activity is poorly served by...
+
+### Elevated serum levels of interferon-regulated chemokines are biomarkers for active human systemic lupus erythematosus.
+**Authors:** Bauer JW, Baechler EC, Petri M, Batliwalla FM, Crawford D et al.  
+**Journal:** PLoS medicine (2006)  
+**PMID:** 17177599  
+**Entities:** SLE, interferon-alpha  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is a serious systemic autoimmune disorder that affects multiple organ systems and is characterized by unpredictable flares of disease. Recent evidence in...
+
+### DNA microarray gene expression profile of T cells with the splice variants of TCRzeta mRNA observed in systemic lupus erythematosus.
+**Authors:** Tsuzaka K, Nozaki K, Kumazawa C, Shiraishi K, Setoyama Y et al.  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2006)  
+**PMID:** 16393980  
+**Entities:** SLE  
+**Abstract:** We have reported that the TCRzeta mRNA with alternatively spliced 3' UTR (zeta mRNA/as-3'-untranslated region (UTR)) and zeta mRNA lacking exon 7 (zeta mRNA/exon 7-) observed in systemic lupus erythem...
+
+### Differential proteome profiles in E2F2-deficient T lymphocytes.
+**Authors:** Azkargorta M, Arizmendi JM, Elortza F, Alkorta N, Zubiaga AM et al.  
+**Journal:** Proteomics (2006)  
+**PMID:** 16544283  
+**Entities:** SLE  
+**Abstract:** E2F transcription factors are important regulators of proliferation, differentiation and apoptosis. We have previously shown that E2F2-/- mice develop late-onset autoimmune features, similar to system...
+
+### Type I interferon correlates with serological and clinical manifestations of SLE.
+**Authors:** Dall'era MC, Cardarelli PM, Preston BT, Witte A, Davis JC  
+**Journal:** Annals of the rheumatic diseases (2005)  
+**PMID:** 15843451  
+**Entities:** SLE, interferon-alpha, anti-dsDNA  
+**Abstract:** BACKGROUND: Systemic lupus erythematosus (SLE) is an autoimmune disease affecting multiple organ systems triggered by the production of autoantibodies. Previous clinical studies in humans and murine m...
+
+### Isolation and expression profiling of genes upregulated in the peripheral blood cells of systemic lupus erythematosus patients.
+**Authors:** Ishii T, Onda H, Tanigawa A, Ohshima S, Fujiwara H et al.  
+**Journal:** DNA research : an international journal for rapid publication of reports on genes and genomes (2005)  
+**PMID:** 16769699  
+**Entities:** SLE, interferon-alpha  
+**Abstract:** We have identified the genes whose expressions are augmented in the blood cells of the patients with systemic lupus erythematosus (SLE) using the 'stepwise subtraction' technique along with microarray...
+
+### Sle1ab mediates the aberrant activation of STAT3 and Ras-ERK signaling pathways in B lymphocytes.
+**Authors:** Liu K, Liang C, Liang Z, Tus K, Wakeland EK  
+**Journal:** Journal of immunology (Baltimore, Md. : 1950) (2005)  
+**PMID:** 15661926  
+**Entities:** IL-6, SLE  
+**Abstract:** The Sle1ab genomic interval on murine chromosome 1 mediates the loss of immune tolerance to chromatin resulting in antinuclear Abs (ANA) production in the lupus-prone NZM2410 mouse. Global gene expres...
+
+### Gene expression profiling in peripheral blood mononuclear cells from lupus patients with active and inactive disease.
+**Authors:** Rus V, Chen H, Zernetkina V, Magder LS, Mathai S et al.  
+**Journal:** Clinical immunology (Orlando, Fla.) (2004)  
+**PMID:** 15308115  
+**Entities:** TNF-α, SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is characterized by periods of flare and remission. The search for parameters associated with disease activity has been an area of intense investigation. To identify...
+
+### Multiplexed assays for identification of biomarkers and surrogate markers in systemic lupus erythematosus.
+**Authors:** Utz PJ  
+**Journal:** Lupus (2004)  
+**PMID:** 15230283  
+**Entities:** SLE  
+**Abstract:** Validated biomarkers and surrogate markers are badly needed for monitoring patients with systemic lupus erythematosus (SLE), both for routine clinical care and for clinical trials research. SLE is dif...
+
+### Interferon and granulopoiesis signatures in systemic lupus erythematosus blood.
+**Authors:** Bennett L, Palucka AK, Arce E, Cantrell V, Borvak J et al.  
+**Journal:** The Journal of experimental medicine (2003)  
+**PMID:** 12642603  
+**Entities:** SLE, interferon-alpha  
+**Abstract:** Systemic lupus erythematosus (SLE) is a prototype systemic autoimmune disease characterized by flares of high morbidity. Using oligonucleotide microarrays, we now show that active SLE can be distingui...
+
+### Roles of CCR2 and CXCR3 in the T cell-mediated response occurring during lupus flares.
+**Authors:** Amoura Z, Combadiere C, Faure S, Parizot C, Miyara M et al.  
+**Journal:** Arthritis and rheumatism (2003)  
+**PMID:** 14673999  
+**Entities:** SLE  
+**Abstract:** OBJECTIVE: Infiltrating lymphocytes have been demonstrated to play an important role in the tissue injury that occurs in systemic lupus erythematosus (SLE). Inflammatory chemokines control lymphocyte ...
+
+### Autoantibody profiling for the study and treatment of autoimmune disease.
+**Authors:** Hueber W, Utz PJ, Steinman L, Robinson WH  
+**Journal:** Arthritis research (2002)  
+**PMID:** 12223102  
+**Entities:** SLE, rheumatoid arthritis, anti-dsDNA  
+**Abstract:** Proteomics technologies enable profiling of autoantibody responses using biological fluids derived from patients with autoimmune disease. They provide a powerful tool to characterize autoreactive B-ce...
+
+### Autoimmune disease-associated lymphadenopathy with histological appearance of T-zone dysplasia with hyperplastic follicles. A clinicopathological analysis of nine cases.
+**Authors:** Kojima M, Nakamura S, Oyama T, Motoori T, Itoh H et al.  
+**Journal:** Pathology, research and practice (2001)  
+**PMID:** 11358009  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Autoimmune disease-associated lymphadenopathy shows marked histopathological and clinical diversity. We describe the clinicopathological and immunohistochemical findings of nine cases of autoimmune di...
+
+### HLA-DR expression on lymphocyte subsets as a marker of disease activity in patients with systemic lupus erythematosus.
+**Authors:** Viallard JF, Bloch-Michel C, Neau-Cransac M, Taupin JL, Garrigue S et al.  
+**Journal:** Clinical and experimental immunology (2001)  
+**PMID:** 11531958  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** A major problem in the management of SLE patients is to predict a flare or to distinguish between active and quiescent disease. Serological markers are widely used to assess disease activity, but many...
+
+### Decreased expression of signaling lymphocytic-activation molecule-associated protein (SAP) transcripts in T cells from patients with rheumatoid arthritis.
+**Authors:** Takei M, Ishiwata T, Mitamura K, Fujiwara S, Sasaki K et al.  
+**Journal:** International immunology (2001)  
+**PMID:** 11282995  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** The function of Epstein-Barr virus (EBV)-specific cytotoxic T cells is disturbed in rheumatoid arthritis (RA) patients but the mechanism for this disturbance has remained unknown. In a recent study se...
+
+### Increased interferon-gamma (IFN-gamma), IL-10 and decreased IL-4 mRNA expression in peripheral blood mononuclear cells (PBMC) from patients with systemic lupus erythematosus (SLE).
+**Authors:** Csiszár A, Nagy G, Gergely P, Pozsonyi T, Pócsik E  
+**Journal:** Clinical and experimental immunology (2000)  
+**PMID:** 11122256  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** Cytokines are important regulators of lymphocyte function in SLE. However, the profile of Th1 and Th2 cytokines produced by circulating lymphocytes in human SLE has not been clearly elucidated. The ai...
+
+### Autoreactive T cells to platelet GPIIb-IIIa in immune thrombocytopenic purpura. Role in production of anti-platelet autoantibody.
+**Authors:** Kuwana M, Kaburaki J, Ikeda Y  
+**Journal:** The Journal of clinical investigation (1998)  
+**PMID:** 9769332  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** T cell proliferative responses to platelet membrane GPIIb-IIIa were examined in 14 patients with chronic immune thrombocytopenic purpura (ITP), 7 systemic lupus erythematosus (SLE) patients with or wi...
+
+### Treatment of autoimmune disease by intense immunosuppressive conditioning and autologous hematopoietic stem cell transplantation.
+**Authors:** Burt RK, Traynor AE, Pope R, Schroeder J, Cohen B et al.  
+**Journal:** Blood (1998)  
+**PMID:** 9808541  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** Multiple sclerosis, systemic lupus erythematosus, and rheumatoid arthritis are immune-mediated diseases that are responsive to suppression or modulation of the immune system. For patients with severe ...
+
+### CD4-reactive antibodies in systemic lupus erythematosus.
+**Authors:** Lenert P, Lenert G, Senécal JL  
+**Journal:** Human immunology (1996)  
+**PMID:** 8839774  
+**Entities:** SLE, rheumatoid arthritis  
+**Abstract:** An important place in the immune network is reserved for specific interactions between regulatory antibodies (Ab) and their ligands on T and B lymphocytes. Several lines of evidence indicate that the ...
+
+### Antilymphocyte antibodies against CD4+2H4+ cell populations in patients with systemic lupus erythematosus.
+**Authors:** Tanaka S, Matsuyama T, Steinberg AD, Schlossman SF, Morimoto C  
+**Journal:** Arthritis and rheumatism (1989)  
+**PMID:** 2523219  
+**Entities:** SLE  
+**Abstract:** In previous studies, we demonstrated that patients with active systemic lupus erythematosus (SLE) had significantly decreased percentages of circulating CD4+2H4+ suppressor/inducer cells. The decrease...
+
+### Neuropsychological correlates of serum lymphocytotoxic antibodies in systemic lupus erythematosus.
+**Authors:** Denburg SD, Carbotte RM, Long AA, Denburg JA  
+**Journal:** Brain, behavior, and immunity (1988)  
+**PMID:** 3242655  
+**Entities:** SLE  
+**Abstract:** Systemic lupus erythematosus (SLE) is an autoimmune disease characterized by frequent neuropsychiatric (NP) manifestations. At least two different pathogenetic mechanisms have been proposed for NP-SLE...
+
+### Characterization of proliferating cell nuclear antigen recognized by autoantibodies in lupus sera.
+**Authors:** Takasaki Y, Fishwild D, Tan EM  
+**Journal:** The Journal of experimental medicine (1984)  
+**PMID:** 6142919  
+**Entities:** SLE, anti-dsDNA  
+**Abstract:** A nuclear antigen associated with cell proliferation (proliferating cell nuclear antigen [PCNA]) and blast transformation is recognized by autoantibodies in the sera of some patients with systemic lup...
+
+### Intensive immunosuppression versus prednisolone in the treatment of connective tissue diseases.
+**Authors:** Hollingworth P, de Vere Tyndall A, Ansell BM, Platts-Mills T, Gumpel JM et al.  
+**Journal:** Annals of the rheumatic diseases (1982)  
+**PMID:** 6128961  
+**Entities:** SLE  
+**Abstract:** Intensive immunosuppression (IIS) was compared with prednisolone alone over a 2-year period in the treatment of severe connective tissue diseases. IIS consisted of 15 daily infusions of 750 mg antilym...
+
+
 ## Cluster: nfl_tau
 
 ### The Pathophysiology of Concussive Brain Injury.
@@ -13087,7 +17678,7 @@
 **Authors:** To XV, Robinson B, Mitchell G, McDonald W, Cumming P et al.  
 **Journal:** BMJ open (2026)  
 **PMID:** 42208993  **DOI:** 10.1136/bmjopen-2025-107854
-**Entities:** NfL, tau, mTBI, TBI  
+**Entities:** NfL, tau, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Sports-related concussion (SRC) is an established research topic in the context of sport professionals suffering from mild traumatic brain injury (mTBI), but there is scant investigation...
 
 ### Factors associated with subjective cognitive complaints in former American football players.
@@ -13230,6 +17821,27 @@
 **Entities:** tau, mTBI  
 **Abstract:** The aim of this study is to determine if there is a difference in tau and amyloid beta (Aβ) deposition on positron emission tomography (PET) scans between former players and controls, and if there is ...
 
+### Sport-related concussion.
+**Authors:** Kalusková I, Hon P, Volný O  
+**Journal:** Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti (2026)  
+**PMID:** 43056193  **DOI:** 10.48095/ccrvch2026426
+**Entities:** GFAP, UCH-L1, NfL, tau, mTBI  
+**Abstract:** Sport-related concussion (SRC) is an issue affecting common clinical practice across medical specialties. Accurate diagnosis, therapy, and prevention are essential for acute management and the athlete...
+
+### Repetitive Mild Traumatic Brain Injury Causes Neuronal Damage in the APP/PS1 Mouse Model of Alzheimer's Disease Without an Enduring Impact on Amyloid Pathology, Sleep, or Epileptiform Activity.
+**Authors:** Yue J, Carriquiriborde V, Cheng WH, Yildirim T, Fan J et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 41834411  **DOI:** 10.1177/08977151261430301
+**Entities:** Aβ42, mTBI, TBI, Alzheimer  
+**Abstract:** Traumatic brain injury (TBI) is a known risk factor for Alzheimer's disease and related neurodegenerative diseases. Sleep disturbances and epileptiform abnormalities can appear after TBI and may contr...
+
+### Assessment value of blood pressure variability combined with serum tau protein for the prognosis of patients with traumatic brain injury.
+**Authors:** Lin F, Luo C, Gao Y  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 42158014  **DOI:** 10.3389/fneur.2026.1790987
+**Entities:** tau, TBI  
+**Abstract:** OBJECTIVE: To investigate the prognostic value of blood pressure variability (BPV) combined with serum tau protein in patients with traumatic brain injury (TBI). METHODS: A total of 205 TBI patients w...
+
 ### Post-traumatic headache phenotypes and clinical characteristics.
 **Authors:** Cortel-LeBlanc A, Cortel-LeBlanc M, Webster RJ, Chen K, Schytz HW et al.  
 **Journal:** Cephalalgia : an international journal of headache (2025)  
@@ -13276,7 +17888,7 @@
 **Authors:** Penner LC, Tabor JB, Burma JS, Godfrey H, Galarneau JM et al.  
 **Journal:** Journal of science and medicine in sport (2025)  
 **PMID:** 40617733  **DOI:** 10.1016/j.jsams.2025.06.008
-**Entities:** GFAP, NfL, tau, mTBI  
+**Entities:** GFAP, NfL, tau, mTBI, ubiquitin  
 **Abstract:** OBJECTIVES: Preliminary investigation of exercise and diurnal effects on neurofilament light, glial fibrillary acidic protein, ubiquitin carboxy-terminal hydrolase L1 and total tau. METHODS: Plasma bi...
 
 ### Effects of Selective Head-and-Neck Cooling on Brain Injury-Related Biomarker Levels and Symptom Rating Following a Boxing Bout: Protocol for an Exploratory Randomized Trial.
@@ -13388,7 +18000,7 @@
 **Authors:** Deleon, P.; Hattenberger, R.; Knollmann-Ritschel, B.; Bhomia, M.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.11.07.686794  **DOI:** 10.1101/2025.11.07.686794
-**Entities:** UCH-L1, tau, TBI  
+**Entities:** UCH-L1, tau, TBI, ubiquitin  
 **Abstract:** Current methods for isolating neuronal-derived extracellular vesicles (NDEVs) from human biofluids lack specificity. In addition, some of the reported markers for NDEV isolation are present as soluble...
 
 ### Isostere 18F-protein post-translational editing enables dynamic tracking of neurodegeneration biomarkers
@@ -13524,6 +18136,13 @@
 **Entities:** TBI  
 **Abstract:** The sports medicine community and society at large have recognized traumatic brain injury (TBI) as a major public health concern. It is estimated that more than 150 million youths have played football...
 
+### A Machine Learning Approach to Concussion Risk Estimation Among Players Exhibiting Visible Signs in Professional Hockey.
+**Authors:** Bruce JM, Riegler KE, Meeuwisse W, Comper P, Hutchison MG et al.  
+**Journal:** Sports medicine (Auckland, N.Z.) (2025)  
+**PMID:** 39287776  **DOI:** 10.1007/s40279-024-02112-2
+**Entities:** mTBI  
+**Abstract:** BACKGROUND: The identification of concussion risk factors, such as visible signs and mechanisms of injury, improves concussion identification. Exploring individual risk factors, such as concussion his...
+
 ### Duration of Ice Hockey Play and Chronic Traumatic Encephalopathy.
 **Authors:** Abdolmohammadi B, Tuz-Zahra F, Uretsky M, Nicks R, Mosaheb S et al.  
 **Journal:** JAMA network open (2024)  
@@ -13549,7 +18168,7 @@
 **Authors:** Jia X, Li X, Ji Q, Yin B, Pan Y et al.  
 **Journal:** Cerebral cortex (New York, N.Y. : 1991) (2024)  
 **PMID:** 37997466  **DOI:** 10.1093/cercor/bhad405
-**Entities:** NfL, neuroinflammation, mTBI, TBI  
+**Entities:** NfL, neuroinflammation, mTBI, TBI, ubiquitin  
 **Abstract:** Blood proteins are emerging as potential biomarkers for mild traumatic brain injury (mTBI). Molecular pathology of mTBI underscores the critical roles of neuronal injury, neuroinflammation, and vascul...
 
 ### Tau Imaging in Late Traumatic Brain Injury: A [18F]MK-6240 Positron Emission Tomography Study.
@@ -13668,7 +18287,7 @@
 **Authors:** O'Connell GC, Smothers CG, Wang J, Ruksakulpiwat S, Armentrout BL  
 **Journal:** Neuroscience (2024)  
 **PMID:** 38762083  **DOI:** 10.1016/j.neuroscience.2024.05.017
-**Entities:** UCH-L1, NfL, NSE  
+**Entities:** UCH-L1, NfL, NSE, ubiquitin  
 **Abstract:** It is increasingly evident that blood biomarkers have potential to improve the diagnosis and management of both acute and chronic neurological conditions. The most well-studied candidates, and arguabl...
 
 ### Repetitive head trauma and apoE4 induce chronic cerebrovascular alterations that impair tau elimination from the brain.
@@ -14221,7 +18840,7 @@
 **Authors:** Proces, A.; Alpizar, Y. A.; Halliez, S.; Brone, B.; SAUDOU, F.; Ris, L.; GABRIELE, S.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.03.24.534058  **DOI:** 10.1101/2023.03.24.534058
-**Entities:** Iba1, TNF-α  
+**Entities:** Iba1, TNF-α, LPS  
 **Abstract:** Microglial cells must act as the first line of defense of the central nervous system, but they can be exposed to various mechanical signals that may trigger their activation. While the impact of chemi...
 
 ### Mapping the multidimensional geometric landscape of graded phenotypic variation and progression in neurodegenerative syndromes
@@ -14363,6 +18982,13 @@
 **PMID:** 37732833  **DOI:** 10.1097/EDE.0000000000001657
 **Entities:** NfL, mTBI  
 **Abstract:** BACKGROUND: Artificial turf fields and environmental conditions may influence sports concussion risk, but existing research is limited by uncontrolled confounding factors, limited sample size, and the...
+
+### A dominance analysis of subjective cognitive complaint comorbidities in former professional football players with and without mild cognitive impairment.
+**Authors:** Brett BL, Kerr ZY, Chandran A, Walton S, Aggarwal NT et al.  
+**Journal:** Journal of the International Neuropsychological Society : JINS (2023)  
+**PMID:** 36039970  **DOI:** 10.1017/S135561772200056X
+**Entities:** NfL, mTBI  
+**Abstract:** OBJECTIVES: Subjective cognitive difficulties (SCDs) are associated with factors commonly reported in older adults and former contact sport athletes, regardless of objective cognitive decline. We inve...
 
 ### Neurofilaments in neurologic disorders and beyond.
 **Authors:** Mak G, Menon S, Lu JQ  
@@ -14669,7 +19295,7 @@
 **Authors:** Nowak MK, Ejima K, Quinn PD, Bazarian JJ, Mickleborough TD et al.  
 **Journal:** Journal of attention disorders (2022)  
 **PMID:** 33161816  **DOI:** 10.1177/1087054720969977
-**Entities:** GFAP, UCH-L1, NfL, tau  
+**Entities:** GFAP, UCH-L1, NfL, tau, ubiquitin  
 **Abstract:** OBJECTIVE: To test our hypothesis that individuals with ADHD would exhibit reduced resiliency to subconcussive head impacts induced by ten soccer headings. METHOD: We conducted a case-control interven...
 
 ### CSF and Blood Neurofilament Levels in Athletes Participating in Physical Contact Sports: A Systematic Review.
@@ -14872,7 +19498,7 @@
 **Authors:** Brett BL, Walton SR, Kerr ZY, Nelson LD, Chandran A et al.  
 **Journal:** Journal of neurology, neurosurgery, and psychiatry (2021)  
 **PMID:** 33483350  **DOI:** 10.1136/jnnp-2020-324244
-**Entities:** NfL, mTBI  
+**Entities:** NfL, mTBI, LPS  
 **Abstract:** OBJECTIVE: To identify subgroups of former National Football League (NFL) players using latent profile analysis (LPA) and examine their associations with total years of participation (TYP) and self-re...
 
 ### Mural cell dysfunction leads to altered cerebrovascular tau uptake following repetitive head trauma.
@@ -14895,6 +19521,13 @@
 **PMID:** 34560921  **DOI:** 10.1016/bs.pbr.2021.06.004
 **Entities:** tau, p-tau, IL-6, TNF-α, BBB  
 **Abstract:** Military personnel are the most susceptible to concussive head injury (CHI) caused by explosion, blast or missile or blunt head trauma. Mild to moderate CHI could induce lifetime functional and cognit...
+
+### Modifiable Risk Factors for Poor Cognitive Function in Former American-Style Football Players: Findings from the Harvard Football Players Health Study.
+**Authors:** Roberts AL, Zafonte RD, Speizer FE, Baggish A, Taylor HA et al.  
+**Journal:** Journal of neurotrauma (2021)  
+**PMID:** 32640866  **DOI:** 10.1089/neu.2020.7070
+**Entities:** NfL, mTBI  
+**Abstract:** Recent attention to consequences of head trauma among former professional American-style football players has increased the likelihood that former players and their healthcare providers attribute neur...
 
 ### Neurofilament light as a biomarker in traumatic brain injury.
 **Authors:** Shahim P, Politis A, van der Merwe A, Moore B, Chou YY et al.  
@@ -15477,6 +20110,13 @@
 **Entities:** tau, TBI  
 **Abstract:** UNLABELLED: It has been found that reduction of posttraumatic stress symptoms is positively associated with the reduction of postconcussive symptoms. Cortisol is commonly used as a biomarker of stress...
 
+### PTSD-Related Behavioral Traits in a Rat Model of Blast-Induced mTBI Are Reversed by the mGluR2/3 Receptor Antagonist BCI-838.
+**Authors:** Perez-Garcia G, De Gasperi R, Gama Sosa MA, Perez GM, Otero-Pagan A et al.  
+**Journal:** eNeuro (2018)  
+**PMID:** 29387781  **DOI:** 10.1523/ENEURO.0357-17.2018
+**Entities:** mTBI, TBI, neurogenesis  
+**Abstract:** Battlefield blast exposure related to improvised explosive devices (IEDs) has become the most common cause of traumatic brain injury (TBI) in the recent conflicts in Iraq and Afghanistan. Mental healt...
+
 ### A systematic review of potential long-term effects of sport-related concussion.
 **Authors:** Manley G, Gardner AJ, Schneider KJ, Guskiewicz KM, Bailes J et al.  
 **Journal:** British journal of sports medicine (2017)  
@@ -15750,6 +20390,13 @@
 **Entities:** mTBI, TBI  
 **Abstract:** Mild traumatic brain injury (mTBI) is the most common form of TBI (70-90%) with consequences of anxiety-like behavioral alterations in approximately 23% of mTBI cases. This study aimed to assess wheth...
 
+### Effect of Docosahexaenoic Acid on a Biomarker of Head Trauma in American Football.
+**Authors:** Oliver JM, Jones MT, Kirk KM, Gable DA, Repshas JT et al.  
+**Journal:** Medicine and science in sports and exercise (2016)  
+**PMID:** 26765633  **DOI:** 10.1249/MSS.0000000000000875
+**Entities:** NfL, TBI  
+**Abstract:** PURPOSE: American football athletes are exposed to subconcussive impacts over the course of the season resulting in elevations in serum neurofilament light (NFL), a biomarker of axonal injury. Docosah...
+
 ### Neurodegeneration and sport.
 **Authors:** Davis GA, Castellani RJ, McCrory P  
 **Journal:** Neurosurgery (2015)  
@@ -15854,6 +20501,13 @@
 **PMID:** 26058556  **DOI:** 10.1038/srep11178
 **Entities:** GFAP, tau, p-tau, mTBI, TBI  
 **Abstract:** Single and repeated sports-related mild traumatic brain injury (mTBI), also referred to as concussion, can result in chronic post-concussive syndrome (PCS), neuropsychological and cognitive deficits, ...
+
+### Monitoring concussion in a knocked-out boxer by CSF biomarker analysis.
+**Authors:** Neselius S, Brisby H, Granholm F, Zetterberg H, Blennow K  
+**Journal:** Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA (2015)  
+**PMID:** 24819180  **DOI:** 10.1007/s00167-014-3066-6
+**Entities:** NfL, mTBI  
+**Abstract:** Concussion is common in many sports, and the incidence is increasing. The medical consequences after a sport-related concussion have received increased attention in recent years since it is known that...
 
 ### Military-related traumatic brain injury and neurodegeneration.
 **Authors:** McKee AC, Robinson ME  
@@ -16135,7 +20789,7 @@
 **Authors:** Chen M, Yang C, Li X, Kong L, Weekley BH et al.  
 **Journal:** bioRxiv : the preprint server for biology (2026)  
 **PMID:** 41890023  **DOI:** 10.64898/2026.03.17.712426
-**Entities:** NQO2  
+**Entities:** NQO2, serotonylation, H3Q5ser  
 **Abstract:** Histone H3 Gln5 serotonylation (H3Q5ser) is a recently described posttranslational modification
 
 ### Melatonin Biosynthesis, Receptors, and the Microbiota-Tryptophan-Melatonin Axis: A Shared Dysbiosis Signature Across Cardiac Arrhythmias, Epilepsy, Malignant Proliferation, and Cognitive Trajectories.
@@ -16170,7 +20824,7 @@
 **Authors:** Sambath J, George IA, Manda SS, Ariyannur P, Dhawale ER et al.  
 **Journal:** Molecular oncology (2026)  
 **PMID:** 41586744  **DOI:** 10.1002/1878-0261.70108
-**Entities:** NQO2  
+**Entities:** NQO2, LPS  
 **Abstract:** Cervical cancer is highly prevalent in India, with most cases being diagnosed at advanced stages. Despite the standard concurrent chemoradiotherapy (CCRT), 30-40% of patients' experience treatment fai...
 
 ### Integrative transcriptomic and machine learning framework reveals candidate genes and potential mechanisms of aflatoxin B1 exposure in breast cancer.
@@ -16198,7 +20852,7 @@
 **Authors:** Yin H, Mei Y, Du J, Xiao L, Bian S  
 **Journal:** SLAS technology (2026)  
 **PMID:** 42285256  **DOI:** 10.1016/j.slast.2026.100444
-**Entities:** NQO2  
+**Entities:** NQO2, ubiquitin  
 **Abstract:** BACKGROUND: Osteoarthritis is the predominant joint ailment. Multiple studies demonstrate that the dysregulation of catalytic regulators of ubiquitination and deubiquitination disrupts cartilage imbal...
 
 ### Proteome profiling reveals NQO2 activity contributing to proteasome inhibitor resistance in multiple myeloma cell lines.
@@ -16242,6 +20896,41 @@
 **PMID:** 42617972  **DOI:** 10.1016/j.neuropharm.2026.111155
 **Entities:** NQO2, TBI  
 **Abstract:** Carbacetam is a synthetic β-carboline with clinical neuroprotective potential whose primary targets include quinone reductase 2 (QR2), neuronal L-type calcium channels (Cav1.2), DYRK1A kinase, and the...
+
+### Discovery of new 3-arylidene-2-oxindoles with anti-inflammatory and antiglaucoma properties.
+**Authors:** Bezsonova EN, Shatrov TD, Korolyov ED, Babkov DA, Danilov RD et al.  
+**Journal:** Bioorganic chemistry (2026)  
+**PMID:** 43103014  **DOI:** 10.1016/j.bioorg.2026.110793
+**Entities:** NQO2, melatonin, MT3  
+**Abstract:** Glaucoma is a chronic multifactorial neurodegenerative disease that leads to irreversible blindness. The established treatment of glaucoma is focused on lowering the intraocular pressure (IOP) in comb...
+
+### Whole genome sequencing identifies genetic variants associated with senescence-accelerated phenotype of OXYS rats.
+**Authors:** Petrova VM, Protasova MS, Manakhov AD, Stefanova NA, Kolosova NG et al.  
+**Journal:** Vavilovskii zhurnal genetiki i selektsii (2026)  
+**PMID:** 42908879  **DOI:** 10.18699/vjgb-26-90
+**Entities:** NQO2, ROS, oxidative stress, Alzheimer, aging  
+**Abstract:** Age is the primary risk factor for age-related diseases, the early onset of which manifests as premature aging, whereas delayed development forms the basis for healthy aging and longevity. Adverse gen...
+
+### Quinone Reductase 2 Dimerization is Dynamically Driven by Ligand Binding.
+**Authors:** Miller M, Loewenthal D, Kukura P, Gould N  
+**Journal:** Biochemistry (2026)  
+**PMID:** 42975153  **DOI:** 10.1021/acs.biochem.6c00461
+**Entities:** NQO2, FAD  
+**Abstract:** Human quinone reductase 2 is a cytosolic flavoprotein involved in cell physiology and metabolism, and implicated in several diseases. However, the mechanisms that govern its oligomeric assembly and di...
+
+### Near-infrared pre-irradiation is associated with a distinct transcriptional signature in rat gastric irreversible electroporation: an exploratory genome-wide analysis.
+**Authors:** Jeon HJ, Kim HB, Choi HS, Lee JM, Kim ES et al.  
+**Journal:** Bioelectrochemistry (Amsterdam, Netherlands) (2026)  
+**PMID:** 42913253  **DOI:** 10.1016/j.bioelechem.2026.109479
+**Entities:** NQO2, Nrf2  
+**Abstract:** Near-infrared (NIR) pre-irradiation before irreversible electroporation (IRE), or NIRE, augments apoptosis in rat stomach, but its transcriptional correlates are unknown. We profiled rat gastric corpu...
+
+### [Screening and in vivo validation of key targets for triclosan-associated intervertebral disc degeneration].
+**Authors:** Jiang A, Qin B, Li G, Liu J, Muhammad Y et al.  
+**Journal:** Zhong nan da xue xue bao. Yi xue ban = Journal of Central South University. Medical sciences (2026)  
+**PMID:** 42935200  **DOI:** 10.11817/j.issn.1672-7347.2026.260413
+**Entities:** NQO2  
+**Abstract:** OBJECTIVES: Intervertebral disc degeneration (IVDD) is an important pathological basis of chronic low back pain and various degenerative spinal disorders, and exposure to environmental pollutants may ...
 
 ### Insights into the cellular function and mechanism of action of quinone reductase 2 (NQO2).
 **Authors:** Islam F, Shilton B  
@@ -16296,7 +20985,7 @@
 **Authors:** Bezsonova EN, Dubar M, Melekhina DD, Salykina MA, Boichenko IV et al.  
 **Journal:** Bioorganic & medicinal chemistry letters (2025)  
 **PMID:** 40818726  **DOI:** 10.1016/j.bmcl.2025.130372
-**Entities:** NQO2, ROS  
+**Entities:** NQO2, ROS, LPS  
 **Abstract:** Quinone oxidoreductase II (NQO2) is a flavoprotein implicated in reactive oxygen species production which can be considered a potential target for anti-inflammatory drugs. Previously, we demonstrated ...
 
 ### Identification of Colorectal Cancer-Related RNA Markers from Whole Blood Using Integrated Bioinformatics Analysis.
@@ -16597,7 +21286,7 @@
 **Authors:** Zhao J, Zhao Z, Hou W, Jiang Y, Liu G et al.  
 **Journal:** Molecules (Basel, Switzerland) (2022)  
 **PMID:** 36014414  **DOI:** 10.3390/molecules27165175
-**Entities:** NQO2, chloroquine  
+**Entities:** NQO2, chloroquine, SLE, rheumatoid arthritis, hydroxychloroquine  
 **Abstract:** Hydroxychloroquine (HCQ) is an autophagy inhibitor that has been used for the treatment of many diseases, such as malaria, rheumatoid arthritis, systemic lupus erythematosus, and cancer. Despite the t...
 
 ### Synthesis and biological evaluation of thiosemicarbazone derivatives.
@@ -16716,7 +21405,7 @@
 **Authors:** Janda E, Martino C, Riillo C, Parafati M, Lascala A et al.  
 **Journal:** Antioxidants (Basel, Switzerland) (2021)  
 **PMID:** 34068281  **DOI:** 10.3390/antiox10050776
-**Entities:** NQO2, ROS, oxidative stress, NRH  
+**Entities:** NQO2, ROS, oxidative stress, NRH, autophagy  
 **Abstract:** Dietary flavonoids stimulate autophagy and prevent liver dysfunction, but the upstream signaling pathways triggered by these compounds are not well understood. Certain polyphenols bind directly to NRH...
 
 ### Association of NQO2 With UDP-Glucuronosyltransferases Reduces Menadione Toxicity in Neuroblastoma Cells.
@@ -16814,7 +21503,7 @@
 **Authors:** Moraes DS, Moreira DC, Andrade JMO, Santos SHS  
 **Journal:** IBRO reports (2020)  
 **PMID:** 33336103  **DOI:** 10.1016/j.ibror.2020.06.004
-**Entities:** resveratrol, aging  
+**Entities:** resveratrol, aging, NF-kB  
 **Abstract:** Sirtuins (SIRTs) are a protein family with high preservation degree among evolutionary scale. SIRTs are histone deacetylases regulatory enzymes of genetic material deeply involved in numerous physiolo...
 
 ### Genetic Polymorphisms Affecting Cardiac Biomarker Concentrations in Children with Cancer: an Analysis from the "European Paediatric Oncology Off-patents Medicines Consortium" (EPOC) Trial.
@@ -17031,7 +21720,7 @@
 **Authors:** Katayama K, Noguchi K, Sugimoto Y  
 **Journal:** Oncotarget (2018)  
 **PMID:** 30344940  **DOI:** 10.18632/oncotarget.26045
-**Entities:** NQO2, NQO1, GILTERITINIB  
+**Entities:** NQO2, NQO1, GILTERITINIB, autophagy  
 **Abstract:** Internal tandem duplication (ITD) in Fms-like tyrosine kinase 3 (FLT3) is frequently observed in acute myeloid leukemia (AML). Quizartinib, gilteritinib, and midostaurin are inhibitors against FLT3-IT...
 
 ### Green light inhibits GnRH-I expression by stimulating the melatonin-GnIH pathway in the chick brain.
@@ -17143,7 +21832,7 @@
 **Authors:** Groß CJ, Mishra R, Schneider KS, Médard G, Wettmarshausen J et al.  
 **Journal:** Immunity (2016)  
 **PMID:** 27692612  **DOI:** 10.1016/j.immuni.2016.08.010
-**Entities:** —  
+**Entities:** TLR  
 **Abstract:** Imiquimod is a small-molecule ligand of Toll-like receptor-7 (TLR7) that is licensed for the treatment of viral infections and cancers of the skin. Imiquimod has TLR7-independent activities that are m...
 
 ### Identification of KPNB1 as a Cellular Target of Aminothiazole Derivatives with Anticancer Activity.
@@ -17458,7 +22147,7 @@
 **Authors:** Martovetsky G, Tee JB, Nigam SK  
 **Journal:** Molecular pharmacology (2013)  
 **PMID:** 24038112  **DOI:** 10.1124/mol.113.088229
-**Entities:** NQO2, Nrf2  
+**Entities:** NQO2, Nrf2, POU2F1  
 **Abstract:** The transcriptional regulation of drug-metabolizing enzymes and transporters (here collectively referred to as DMEs) in the developing proximal tubule (PT) is not well understood. As in the liver, DME...
 
 ### Downregulation of quinone reductase 2 attenuates vascular smooth muscle cells proliferation and neointimal formation in balloon injured rat carotid artery.
@@ -17514,14 +22203,14 @@
 **Authors:** Zhang X, Wang Y, Yang W, Hou X, Zou J et al.  
 **Journal:** Journal of biomedical research (2012)  
 **PMID:** 23554738  **DOI:** 10.1016/S1674-8301(12)60019-0
-**Entities:** NQO2, ROS, resveratrol  
+**Entities:** NQO2, ROS, resveratrol, neurogenesis  
 **Abstract:** Our previous studies showed that resveratrol could inhibit the proliferation of vascular smooth muscle cells (VSMCs) and repress mRNA and protein expression of quinone reductase 2 (NQO2). This study f...
 
 ### Control of stability of cyclin D1 by quinone reductase 2 in CWR22Rv1 prostate cancer cells.
 **Authors:** Hsieh TC, Yang CJ, Lin CY, Lee YS, Wu JM  
 **Journal:** Carcinogenesis (2012)  
 **PMID:** 22266466  **DOI:** 10.1093/carcin/bgs016
-**Entities:** NQO2, resveratrol  
+**Entities:** NQO2, resveratrol, ubiquitin  
 **Abstract:** Aberrant expression of cyclin D1, frequently observed in human malignant disorders, has been linked to the control of G(1)→S cell cycle phase transition and development and progression in carcinogenes...
 
 ### Design, synthesis, and biological evaluation of potent quinoline and pyrroloquinoline ammosamide analogues as inhibitors of quinone reductase 2.
@@ -17801,7 +22490,7 @@
 **Authors:** Yang JH, Kondratyuk TP, Marler LE, Qiu X, Choi Y et al.  
 **Journal:** Phytochemistry (2010)  
 **PMID:** 20100622  **DOI:** 10.1016/j.phytochem.2010.01.002
-**Entities:** NQO2, TNF-α  
+**Entities:** NQO2, TNF-α, NF-kB  
 **Abstract:** Kaempferol glycosides, named palmatosides A (1), B (2) and C (3), together with three known kaempferol glycosides, multiflorins A (4) and B (5), and afzelin (6), were isolated from the roots of the fe...
 
 ### Imidazoacridin-6-ones as novel inhibitors of the quinone oxidoreductase NQO2.
@@ -17906,7 +22595,7 @@
 **Authors:** Carter CJ  
 **Journal:** Schizophrenia bulletin (2009)  
 **PMID:** 18552348  **DOI:** 10.1093/schbul/sbn054
-**Entities:** NQO2, TNF-α, IL-1β  
+**Entities:** NQO2, TNF-α, IL-1β, lysosome  
 **Abstract:** Many genes implicated in schizophrenia can be related to glutamatergic transmission and neuroplasticity, oligodendrocyte function, and other families clearly related to neurobiology and schizophrenia ...
 
 ### The structure of the leukemia drug imatinib bound to human quinone reductase 2 (NQO2).
@@ -17969,7 +22658,7 @@
 **Authors:** Hsieh TC  
 **Journal:** Anticancer research (2009)  
 **PMID:** 19661309  
-**Entities:** NQO2, resveratrol  
+**Entities:** NQO2, resveratrol, NF-kB  
 **Abstract:** Trans-resveratrol, a polyphenol present in red wines and various human foods, was first reported to exhibit chemopreventive properties based on studies using a mouse skin cancer model. Our laboratory ...
 
 ### 5-MCA-NAT does not act through NQO2 to reduce intraocular pressure in New-Zealand white rabbit.
@@ -17983,7 +22672,7 @@
 **Authors:** Zmijewski MA, Sweatman TW, Slominski AT  
 **Journal:** Molecular and cellular endocrinology (2009)  
 **PMID:** 19409957  **DOI:** 10.1016/j.mce.2009.04.010
-**Entities:** NQO2, oxidative stress, melatonin  
+**Entities:** NQO2, oxidative stress, melatonin, serotonin  
 **Abstract:** Since melatonin production has been documented in extrapineal and extraneuronal tissues, we investigated the expression of molecular elements of the melatoninergic system in human RPE cells (ARPE-19)....
 
 ### The role of c-Jun phosphorylation in EpRE activation of phase II genes.
@@ -18088,7 +22777,7 @@
 **Authors:** Cai JB, Zhang ZH, Xu DJ, Qian ZY, Wang ZR et al.  
 **Journal:** Clinical and experimental pharmacology & physiology (2008)  
 **PMID:** 18671725  **DOI:** 10.1111/j.1440-1681.2008.05006.x
-**Entities:** NQO2, resveratrol  
+**Entities:** NQO2, resveratrol, neurogenesis  
 **Abstract:** 1. Resveratrol, a polyphenol in red wine, has a cardioprotective effect. Resveratrol-targeting protein (RTP) has been purified using a resveratrol affinity column (RAC) and has been identified as quin...
 
 ### Melatonin receptors, heterodimerization, signal transduction and binding sites: what's new?
@@ -18130,7 +22819,7 @@
 **Authors:** Ujike H  
 **Journal:** Nihon shinkei seishin yakurigaku zasshi = Japanese journal of psychopharmacology (2008)  
 **PMID:** 18411704  
-**Entities:** NQO2, dopamine, SOD  
+**Entities:** NQO2, dopamine, SOD, serotonin  
 **Abstract:** Development of substance dependence is influenced by multiple factors, e.g. pharmacological effects on mental status, environmental and individual factors. Among them genetic factors were found to hav...
 
 ### Association analysis among polymorphisms of the various genes and chronic alcoholic pancreatitis.
@@ -18193,7 +22882,7 @@
 **Authors:** Gong X, Kole L, Iskander K, Jaiswal AK  
 **Journal:** Cancer research (2007)  
 **PMID:** 17545619  
-**Entities:** NQO2, NQO1, NRH  
+**Entities:** NQO2, NQO1, NRH, ubiquitin  
 **Abstract:** Tumor suppressor p53 is either lost or mutated in several types of cancer. MDM2 interaction with p53 results in ubiquitination and 26S proteasomal degradation of p53. Chronic DNA damage leads to inact...
 
 ### Cellular knock-down of quinone reductase 2: a laborious road to successful inhibition by RNA interference.
@@ -18284,7 +22973,7 @@
 **Authors:** Iskander K, Li J, Han S, Zheng B, Jaiswal AK  
 **Journal:** The Journal of biological chemistry (2006)  
 **PMID:** 16905546  
-**Entities:** NQO2, NQO1, NRH  
+**Entities:** NQO2, NQO1, NRH, NF-kB  
 **Abstract:** NAD(P)H:quinone oxidoreductase 1 (NQO1) and NRH:quinone oxidoreductase 2 (NQO2) are cytosolic enzymes that catalyze metabolic reduction of quinones and derivatives. NQO1-null and NQO2-null mice were g...
 
 ### Update of the NAD(P)H:quinone oxidoreductase (NQO) gene family.
@@ -18508,7 +23197,7 @@
 **Authors:** Graves PR, Kwiek JJ, Fadden P, Ray R, Hardeman K et al.  
 **Journal:** Molecular pharmacology (2002)  
 **PMID:** 12435804  
-**Entities:** NQO2, chloroquine, primaquine  
+**Entities:** NQO2, chloroquine, primaquine, SLE, hydroxychloroquine  
 **Abstract:** The quinolines have been used in the treatment of malaria, arthritis, and lupus for many years, yet the precise mechanism of their action remains unclear. In this study, we used a functional proteomic...
 
 ### Differential gene expression of NAD(P)H:quinone oxidoreductase and NRH:quinone oxidoreductase in human hepatocellular and biliary tissue.
@@ -18767,7 +23456,7 @@
 **Authors:** Chamberland S, Bayer AS, Schollaardt T, Wong SA, Bryan LE  
 **Journal:** Antimicrobial agents and chemotherapy (1989)  
 **PMID:** 2502066  
-**Entities:** —  
+**Entities:** LPS  
 **Abstract:** Mechanisms of resistance to quinolones were characterized in Pseudomonas aeruginosa strains isolated after Tn5 insertional mutagenesis and in resistant strains that emerged during pefloxacin therapy o...
 
 ### Reactions between primary and secondary acceptors of photosystem II in Chlorella pyrenoidosa under anaerobic conditions as studied by chlorophyll fluorescence.
@@ -18968,6 +23657,27 @@
 **PMID:** 41920292  **DOI:** 10.1007/s40279-026-02421-8
 **Entities:** mTBI, TBI, PPCS  
 **Abstract:** BACKGROUND: Persistent postconcussive symptoms (PPCS) are associated with prolonged functional impairment and physiological dysregulation following mild traumatic brain injury, yet objective markers o...
+
+### Treatment of Persisting Symptoms after Concussion with Repetitive Transcranial Magnetic Stimulation: A Double-Blinded, Randomized, Controlled Trial.
+**Authors:** Campbell C, Wilson AJ, Du Plessis S, Vergeer MH, Jobin K et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 41968688  **DOI:** 10.1177/08977151261440773
+**Entities:** mTBI, TBI  
+**Abstract:** Following a mild traumatic brain injury (mTBI), up to 30% of individuals will experience persisting symptoms beyond 3 months. Repetitive transcranial magnetic stimulation (rTMS) is a noninvasive neuro...
+
+### The performance ceiling: why clinical data is insufficient for precision prognosis in concussion.
+**Authors:** Napora Z, Griffith O, Slobounov S  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 42158004  **DOI:** 10.3389/fneur.2026.1801044
+**Entities:** mTBI, PPCS  
+**Abstract:** The transition to active rehabilitation in concussion care requires precise tools to identify patients at risk of persistent post-concussive symptoms (PPCS). While machine learning (ML) offers the pot...
+
+### Repetitive Transcranial Magnetic Stimulation in Adolescents With Persistent Postconcussion Symptoms After Mild Traumatic Brain Injury: An Open Label Safety and Feasibility Study.
+**Authors:** Thorstensen J, Godfrey H, King R, Zewdie E, Kirton A et al.  
+**Journal:** Pediatric neurology (2026)  
+**PMID:** 41406911  **DOI:** 10.1016/j.pediatrneurol.2025.11.015
+**Entities:** mTBI, TBI, PPCS  
+**Abstract:** BACKGROUND: Although most children and adolescents with a mild traumatic brain injury recover quickly, a significant minority develop intractable headaches, cognitive difficulties, and/or mood disturb...
 
 ### Persistent post-concussion syndrome: pathophysiology, diagnosis, current and evolving treatment strategies.
 **Authors:** Hadanny A, Efrati S  
@@ -20156,7 +24866,7 @@
 **Authors:** Kim K, Priefer R  
 **Journal:** Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2020)  
 **PMID:** 32768934  **DOI:** 10.1016/j.biopha.2020.110406
-**Entities:** ROS, mTBI, PPCS  
+**Entities:** ROS, mTBI, PPCS, serotonin  
 **Abstract:** The growing number of concussions and mild traumatic brain injuries (mTBI) with the lack of evidence-based treatment options is a continuous health concern. This creates problems when evaluating and p...
 
 ### Prognosis for Persistent Post Concussion Symptoms using a Multifaceted Objective Gait and Balance Assessment Approach.
@@ -20457,7 +25167,7 @@
 **Authors:** Hanas JS, Hocker JRS, Lerner MR, Couch JR  
 **Journal:** PloS one (2019)  
 **PMID:** 31026304  **DOI:** 10.1371/journal.pone.0215762
-**Entities:** mTBI, TBI, PPCS, Alzheimer  
+**Entities:** mTBI, TBI, PPCS, Alzheimer, autophagy  
 **Abstract:** Traumatic Brain Injury (TBI) and persistent post-concussion syndrome (PCS) including chronic migraine (CM) are major health issues for civilians and the military. It is important to understand underly...
 
 ### Pediatric Head Trauma: A Review and Update.
@@ -20592,6 +25302,13 @@
 **PMID:** 30950414  **DOI:** 10.4103/2045-9912.254636
 **Entities:** mTBI, TBI  
 **Abstract:** The National Brain Injury Rescue and Rehabilitation Project was established as a preliminary study to test the safety and practicality of multi-center hyperbaric oxygen administration for the post-con...
+
+### Telephone Follow-Up of Mild Traumatic Brain Injury; A Feasibility Study.
+**Authors:** Underwood S, Campbell S, Deasy C  
+**Journal:** Irish medical journal (2019)  
+**PMID:** 31650788  
+**Entities:** mTBI, TBI, PPCS  
+**Abstract:** Background This study investigates the prevalence of Post-Concussion Syndrome (PCS) one-year post-injury in patients that were treated for Mild Traumatic Brain Injury (mTBI) in the Clinical Decision U...
 
 ### Prognostic Factors in Pediatric Sport-Related Concussion.
 **Authors:** Zuckerman SL, Brett BL, Jeckell AS, Yengo-Kahn AM, Solomon GS  
@@ -22274,6 +26991,16 @@
 **Abstract:** OBJECTIVE: After a concussion, 1 in 3 patients report persistent symptoms and experience long-term consequences interfering with daily functioning, known as persistent concussion symptoms (PCS). Evide...
 
 
+## Cluster: qr2_autoimmune
+
+### Integrative multi-omics analysis prioritizes compartment-specific candidate targets of gut microbiota metabolites in diabetic kidney disease.
+**Authors:** Xie F, He X, Chen W, Li J, Lin S et al.  
+**Journal:** Frontiers in immunology (2026)  
+**PMID:** 42756821  **DOI:** 10.3389/fimmu.2026.1925910
+**Entities:** NQO2  
+**Abstract:** OBJECTIVE: The gut-kidney axis has emerged as a critical area of investigation. However, the compartment-specific regulatory mechanisms of gut microbiota metabolites within the glomerular and tubuloin...
+
+
 ## Cluster: qr2_inhibitors
 
 ### Epistatic contributions to human traits via transcription factor mechanisms
@@ -22294,7 +27021,7 @@
 **Authors:** Hollingsworth, L. R.; Veeraraghavan, P.; Paulo, J. A.; Harper, J. W.  
 **Journal:** bioRxiv (2024)  
 **PMID:** biorxiv:10.1101/2024.04.19.590338  **DOI:** 10.1101/2024.04.19.590338
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Nucleotide-binding domain and leucine-rich repeat pyrin-domain containing protein 3 (NLRP3) is an innate immune sensor that forms an inflammasome in response to various cellular stressors. Gain-of-fun...
 
 ### Precise blood proteome profiling in an undiagnosed population with COVID-19
@@ -22388,7 +27115,7 @@
 **Authors:** Osmić-Husni A, Jadrić R, Jović-Lacković S, Žabić A, Čamdžić-Smajić S  
 **Journal:** Medicinski glasnik : official publication of the Medical Association of Zenica-Doboj Canton, Bosnia and Herzegovina (2026)  
 **PMID:** 42047078  **DOI:** 10.17392/2045-23-01
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** AIM: Mild traumatic brain injury (mTBI) presents diagnostic challenges, with head computed tomography (head CT) often overutilized in emergency settings. Blood biomarkers such as glial fibrillary acid...
 
 ### Development of a neurologic deterioration risk score in pediatric mild traumatic brain injury and intracranial injuries.
@@ -22444,7 +27171,7 @@
 **Authors:** Elkhodair S, Lalor J, Altaher M, Limbad C, Pradhan-Bhatt S et al.  
 **Journal:** The American journal of emergency medicine (2026)  
 **PMID:** 41707328  **DOI:** 10.1016/j.ajem.2026.02.013
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Computed tomography (CT) is the standard imaging modality for evaluating mild traumatic brain injury (mTBI) in emergency settings. However, most CT scans reveal no intracranial injury, r...
 
 ### Asymptomatic arachnoid cysts turning symptomatic after sports-related concussion injury: a report of two cases.
@@ -22507,7 +27234,7 @@
 **Authors:** Malmi K, Pisică D, Hossain I, Mohammadian M, van Essen T et al.  
 **Journal:** Journal of neurotrauma (2026)  
 **PMID:** 41870014  **DOI:** 10.1177/08977151261430239
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Triage of patients with mild traumatic brain injury (mTBI) and possible isolated epidural hematoma (iEDH) remains a clinical challenge. Blood-based biomarkers are being integrated into mTBI management...
 
 ### The study of epigenetic clocks in former professional contact sports athletes with repetitive head impacts.
@@ -22521,7 +27248,7 @@
 **Authors:** Brüning-Wolter F, Wolff N, Schrader M, Musaelyan K, Chandran R et al.  
 **Journal:** European journal of trauma and emergency surgery : official publication of the European Trauma Society (2026)  
 **PMID:** 42599452  **DOI:** 10.1007/s00068-026-03303-4
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVES: Blood biomarkers glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) were recently introduced into clinical practice for mild traumatic brain injury (mTBI...
 
 ### Postconcussion physical activity frequency and plasma biomarker associations among adolescents.
@@ -22535,7 +27262,7 @@
 **Authors:** Wang Z, Liu Q, Nemes J, Kranfli A, Sullan M et al.  
 **Journal:** Military medicine (2026)  
 **PMID:** 41048049  **DOI:** 10.1093/milmed/usaf478
-**Entities:** mTBI, TBI  
+**Entities:** mTBI, TBI, LPS  
 **Abstract:** INTRODUCTION: Military members are exposed in combat and training to recognized traumatic brain injury (TBI)-causing events and other sub-concussive events that result in physical, psychological, and ...
 
 ### Sex Differences in Severity and Recovery Following Mild Traumatic Brain Injury: A Systematic Review.
@@ -22633,7 +27360,7 @@
 **Authors:** Menacho-Roman M, Morales Rodríguez A, Penedo Alonso JR, Pecharromán de Las Heras I, Vicente Bartulos A et al.  
 **Journal:** The journal of applied laboratory medicine (2026)  
 **PMID:** 42474046  **DOI:** 10.1093/jalm/jfag110
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Excessive use of head computed tomography (CT) in mild traumatic brain injury (TBI) increases radiation exposure and contributes to emergency department crowding. Blood biomarkers glial fi...
 
 ### Risk factors associated with significant posttraumatic brain hemorrhage as per the QueBIC categories: A retrospective multicenter study.
@@ -22649,6 +27376,62 @@
 **PMID:** 42665398  **DOI:** 10.21873/invivo.14461
 **Entities:** mTBI, TBI, aging  
 **Abstract:** BACKGROUND/AIM: Traumatic intracranial hemorrhage after mild traumatic brain injury (mTBI) remains a major clinical challenge, particularly in aging societies. This study characterized the incidence, ...
+
+### Neuropathological and Behavioral Effects of Mild Traumatic Brain Injury at High Altitude.
+**Authors:** Browne CA, Korotcov A, Cramer NP, Gangolli M, Xu X et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 42116682  **DOI:** 10.1177/08977151261438726
+**Entities:** mTBI, TBI  
+**Abstract:** OBJECTIVE: In lowlanders, ascent to and prolonged stay at high altitude (HA) can trigger maladaptive changes in neurovascularization, immune function, and hippocampal-dependent cognitive impairment. M...
+
+### Clinical course of mild traumatic brain injury in polytrauma patients admitted to intensive care.
+**Authors:** El Bendary Y, Hounkonnou C, Jeantrelle C, Moyer JD, Iakovlev G et al.  
+**Journal:** Journal of neurosurgery (2026)  
+**PMID:** 42628123  **DOI:** 10.3171/2026.1.JNS251936
+**Entities:** mTBI, TBI  
+**Abstract:** OBJECTIVE: Mild traumatic brain injury (mTBI) accounts for the majority of TBI cases. In polytrauma patients admitted to intensive care units (ICUs), mTBI may be associated with more severe clinical p...
+
+### Multimodal brain imaging of mild traumatic brain injuries in athletes: a systematic review with narrative synthesis.
+**Authors:** Bergauer AE, Richlan F  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 43054943  **DOI:** 10.3389/fneur.2026.1929474
+**Entities:** mTBI, TBI  
+**Abstract:** UNLABELLED: Mild traumatic brain injury (mTBI) is a neurological event caused by external mechanical force to the head. Athletes in contact sports are at particular risk for repeated mTBI, which may r...
+
+### Determining Acute-Phase Biomarkers for Mild Traumatic Brain Injury Through Exploratory Data Analysis: A Preliminary Report.
+**Authors:** de Barros JLVM, de Freitas Cardoso MG, de Souza Almeida DE, da Silva AS, Machado CA et al.  
+**Journal:** Molecular neurobiology (2026)  
+**PMID:** 42791438  **DOI:** 10.1007/s12035-026-06130-1
+**Entities:** S100B, BDNF, IL-1β, mTBI, TBI  
+**Abstract:** The purpose of this study is to identify acute-phase serum biomarkers for mild traumatic brain injury (mTBI) within 24 h of trauma and evaluate their discriminatory value versus orthopedic trauma and ...
+
+### Initial management of mild traumatic brain injury in emergency departments and walk-in clinics in Argentina. Proposal by the Emergency Council of the Argentine Medical Society (SAM) and the Argentine Scientific Society of Emergency Medicine (SCEA).
+**Authors:** Valdez P, Savia A, Aguilar L  
+**Journal:** Medicina (2026)  
+**PMID:** 43002187  
+**Entities:** mTBI, TBI  
+**Abstract:** Mild traumatic brain injury (MTBI) has traditionally been defined by a Glasgow Coma Scale (GCS) score between 13 and 15 points. It accounts for 80-90% of head injuries treated in emergency departments...
+
+### Circulating oligodendrocyte-derived extracellular vesicle surface markers in athletes exposed to repetitive head impacts: an exploratory study.
+**Authors:** Mitsuhashi M, Sun H, Xing L, Hirata A, Oguma Y et al.  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 42851541  **DOI:** 10.3389/fneur.2026.1915481
+**Entities:** IL-1β, neuroinflammation, mTBI, MBP  
+**Abstract:** BACKGROUND AND OBJECTIVES: Repetitive head impacts (RHI) are increasingly recognized as potential contributors to long-term neurological consequences. Current clinical assessments rely primarily on sy...
+
+### Development and validation of an adjunctive diagnostic tool for Canadian CT head rule-positive patients: a pilot study.
+**Authors:** Lampros M, Symeou S, Vlachodimitropoulou L, Alexiou G, Voulgaris S  
+**Journal:** Neurosurgical review (2026)  
+**PMID:** 43000583  **DOI:** 10.1007/s10143-026-04572-8
+**Entities:** mTBI, TBI  
+**Abstract:** Mild traumatic brain injury (mTBI) is among the most frequent causes of emergency department visits worldwide. Although the Canadian CT Head Rule (CCHR) and similar algorithms provide high sensitivity...
+
+### Reassessing the risk of hemorrhage progression in mild traumatic brain injury: the role of anticoagulant and antiplatelet therapy.
+**Authors:** Harland TA, Topp G, Prabhala T, Bandlamuri S, Thiets R et al.  
+**Journal:** Journal of neurosurgery (2026)  
+**PMID:** 42537244  **DOI:** 10.3171/2026.2.JNS252985
+**Entities:** mTBI, TBI  
+**Abstract:** OBJECTIVE: In patients with mild traumatic brain injury (TBI; Glasgow Coma Scale scores 13-15), the presence of anticoagulant or antiplatelet therapy, collectively referred to as blood thinners (BTs),...
 
 ### Diagnostic Accuracy of S100B in Predicting Intracranial Abnormalities on CT Imaging Following Mild Traumatic Brain Injury: A Systematic Review and Meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Karamian A et al.  
@@ -22885,7 +27668,7 @@
 **Authors:** Kohlhase K, Vollmann V, Bohmann FO, Grefkes C, Heuser A et al.  
 **Journal:** Molecular neurobiology (2025)  
 **PMID:** 41420097  **DOI:** 10.1007/s12035-025-05507-y
-**Entities:** GFAP, UCH-L1, NfL, tau  
+**Entities:** GFAP, UCH-L1, NfL, tau, ubiquitin  
 **Abstract:** Neuronal and glial biomarkers like glial fibrillary acidic protein (GFAP), ubiquitin C-terminal hydrolase-L1 (UCH-L1), tau protein, and neurofilament light chain (NfL) in serum are reported to be bene...
 
 ### Are isolated linear fractures over major dural venous sinuses a risk factor for sinus thrombosis in mild TBI?
@@ -22906,14 +27689,14 @@
 **Authors:** Welch RD, Bazarian JJ, Chen JY, Chandran R, Datwyler SA et al.  
 **Journal:** The American journal of emergency medicine (2025)  
 **PMID:** 39708460  **DOI:** 10.1016/j.ajem.2024.12.005
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** BACKGROUND: A glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UCH-L1) blood biomarker panel can reliably eliminate the need to perform a head computed tomography (...
 
 ### Accuracy of GFAP and UCH-L1 in predicting brain abnormalities on CT scans after mild traumatic brain injury: a systematic review and meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Rohatgi S et al.  
 **Journal:** European journal of trauma and emergency surgery : official publication of the European Trauma Society (2025)  
 **PMID:** 39856327  **DOI:** 10.1007/s00068-024-02697-3
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** PURPOSE: Traumatic brain injury (TBI) is a leading cause of death and disability worldwide. In recent years, blood biomarkers including glial fibrillary acidic protein (GFAP) and ubiquitin carboxy-ter...
 
 ### Resting-state EEG and machine learning to investigate cortical connectivity as a biomarker in chronic mTBI
@@ -22934,7 +27717,7 @@
 **Authors:** McCulloch DE, Larsen K, Johansen A, Reveles Jensen KH, Nykjaer CH, Holze F, Falck N, Neufeld VAB, Steenstrup E, Skov-Andersen PM, Spangaard A, Geisler M, Randrup PP, Jensen PS, Shulganov V, Johansen SS, Nielsen MKK, Andersen TL, Stenbaek DS, Svarer C, Fisher PM, Knudsen GM.  
 **Journal:** bioRxiv (2025)  
 **PMID:** biorxiv:10.1101/2025.06.17.25329677  **DOI:** 10.1101/2025.06.17.25329677
-**Entities:** —  
+**Entities:** serotonin  
 **Abstract:** In this study, we provide the first study to integrate molecular and functional neuroimaging during psychedelic drug effects in humans. Using simultaneous PET-MRI technology, we describe multiple brai...
 
 ### External validation of the modified Brain Injury Guidelines: an observational study.
@@ -23228,7 +28011,7 @@
 **Authors:** de Lima Filho NM, Fernandes SGG, Costa V, Araujo D, Godeiro C et al.  
 **Journal:** PeerJ (2024)  
 **PMID:** 39221265  **DOI:** 10.7717/peerj.17752
-**Entities:** GFAP, UCH-L1, BDNF, mTBI  
+**Entities:** GFAP, UCH-L1, BDNF, mTBI, ubiquitin  
 **Abstract:** BACKGROUND: Concussion and the damage resulting from this event related to brain function have been widely studied; however, little is known about subconcussive impacts, especially in Mixed Martial Ar...
 
 ### The relationship of cognitive functions with brain damage markers, myokines and neurotrophic factors in amateur soccer players.
@@ -23809,7 +28592,7 @@
 **Authors:** Papa L, Rosenthal K, Cook L, Caire M, Thundiyil JG et al.  
 **Journal:** Brain injury (2022)  
 **PMID:** 35904331  **DOI:** 10.1080/02699052.2022.2106383
-**Entities:** GFAP, UCH-L1, mTBI  
+**Entities:** GFAP, UCH-L1, mTBI, ubiquitin  
 **Abstract:** This prospective multicenter study evaluated differences in concussion severity and functional outcome using glial and neuronal biomarkers glial Fibrillary Acidic (GFAP) and Ubiquitin C-terminal Hydro...
 
 ### A Novel Decision-Support Tool (IniCT Score) for Repeat Head Computed Tomography in Pediatric Mild Traumatic Brain Injury.
@@ -23886,7 +28669,7 @@
 **Authors:** Harrell JO, Morgan JE, Beck SD, Scobercea IC, Baker JS et al.  
 **Journal:** Scientific reports (2022)  
 **PMID:** 35851288  **DOI:** 10.1038/s41598-022-16447-1
-**Entities:** UCH-L1, mTBI, TBI  
+**Entities:** UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Concussion diagnosis is complicated by a lack of objective measures. Ubiquitin carboxyl-terminal esterase L1 (UCHL1) is a biomarker that has been shown to increase following traumatic brain injury but...
 
 ### UCH-L1 and GFAP Testing (i-STAT TBI Plasma) for the Detection of Intracranial Injury Following Mild Traumatic Brain Injury.
@@ -23921,7 +28704,7 @@
 **Authors:** Solomon JJ, Danoff S, Woodhead F, Hurwitz S, Maurer R, Glaspole I, Dellaripa PF, Gooptu B, Vassallo R, Cox PG, Flaherty KR, Adamali HI, Gibbons MA, Troy L, Forrest I, Lasky JA, Spencer LG, Golden J, Scholand MB, Chaudhuri N, Perella MA, Lynch D, Chambers DC, Kolb M, Spino C, Raghu G, Goldberg H, Rosas IO, the TRAIL1 Network Investigators.  
 **Journal:** bioRxiv (2022)  
 **PMID:** biorxiv:10.1101/2022.04.01.22273270  **DOI:** 10.1101/2022.04.01.22273270
-**Entities:** —  
+**Entities:** rheumatoid arthritis  
 **Abstract:** <h4>ABSTRACT</h4> <h4>Background</h4> Interstitial lung disease (ILD) is a known complication of rheumatoid arthritis (RA) with a lifetime risk in any individual of 7.7%. The TRAIL1 trial was a random...
 
 ### Extracellular vesicle-associated cytokines in sport-related concussion.
@@ -24166,7 +28949,7 @@
 **Authors:** Sun Y, Wang S, Gan S, Niu X, Yin B et al.  
 **Journal:** Journal of neurotrauma (2021)  
 **PMID:** 33687275  **DOI:** 10.1089/neu.2020.7372
-**Entities:** mTBI, TBI, NSE  
+**Entities:** mTBI, TBI, NSE, ubiquitin  
 **Abstract:** Mild traumatic brain injury (mTBI) is the most prevalent neurological insult and leads to long-lasting cognitive impairment. Neuroimaging studies have discovered abnormalities in brain network connect...
 
 ### Diagnostic accuracy of prehospital serum S100B and GFAP in patients with mild traumatic brain injury: a prospective observational multicenter cohort study - "the PreTBI I study".
@@ -24278,7 +29061,7 @@
 **Authors:** Richard M, Lagares A, Bondanese V, de la Cruz J, Mejan O et al.  
 **Journal:** BMJ open (2021)  
 **PMID:** 33632753  **DOI:** 10.1136/bmjopen-2020-043635
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** INTRODUCTION: Mild traumatic brain injury (mTBI) is a common cause of clinical consultation in the emergency department. Patients with mTBI may undergo brain CT scans based on clinical criteria. Howev...
 
 ### Rapid antifouling nanocomposite coating enables highly sensitive multiplexed electrochemical detection of myocardial infarction and concussion markers
@@ -24460,7 +29243,7 @@
 **Authors:** Meier TB, Huber DL, Bohorquez-Montoya L, Nitta ME, Savitz J et al.  
 **Journal:** Annals of neurology (2020)  
 **PMID:** 32215965  **DOI:** 10.1002/ana.25725
-**Entities:** GFAP, IL-6, mTBI, TBI  
+**Entities:** GFAP, IL-6, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVE: Prospectively characterize changes in serum proteins following sport-related concussion and determine whether candidate biomarkers discriminate concussed athletes from controls and are asso...
 
 ### Cerebral Blood Flow and Its Connectivity Deficits in Mild Traumatic Brain Injury at the Acute Stage.
@@ -24761,14 +29544,14 @@
 **Authors:** Gagiannis D, Steinestel J, Hackenbroch C, Hannemann M, Umathum V, Gebauer N, Stahl M, Witte H, Steinestel K.  
 **Journal:** bioRxiv (2020)  
 **PMID:** biorxiv:10.1101/2020.04.27.20077180  **DOI:** 10.1101/2020.04.27.20077180
-**Entities:** —  
+**Entities:** anti-dsDNA  
 **Abstract:** <h4>ABSTRACT</h4> <h4>Background</h4> Understanding the pathophysiology of respiratory failure (ARDS) in coronavirus disease 2019 (COVID-19) patients is of utmost importance for the development of the...
 
 ### SalivaDirect: A simplified and flexible platform to enhance SARS-CoV-2 testing capacity
 **Authors:** Vogels CB, Watkins AE, Harden CA, Brackney DE, Shafer J, Wang J, Caraballo C, Kalinich CC, Ott IM, Fauver JR, Kudo E, Lu P, Venkataraman A, Tokuyama M, Moore AJ, Muenker MC, Casanovas-Massana A, Fournier J, Bermejo S, Campbell M, Datta R, Nelson A, Yale IMPACT Research Team, Dela Cruz CS, Dela Cruz CS, Ko AI, Iwasaki A, Krumholz HM, Matheus J, Hui P, Liu C, Farhadian SF, Sikka R, Wyllie AL, Grubaugh ND.  
 **Journal:** bioRxiv (2020)  
 **PMID:** biorxiv:10.1101/2020.08.03.20167791  **DOI:** 10.1101/2020.08.03.20167791
-**Entities:** —  
+**Entities:** neurogenesis  
 **Abstract:** Current bottlenecks for improving accessibility and scalability of SARS-CoV-2 testing include diagnostic assay costs, complexity, and supply chain shortages. To resolve these issues, we developed Sali...
 
 ### Inflammatory Cytokines Associate With Neuroimaging After Acute Mild Traumatic Brain Injury.
@@ -25118,7 +29901,7 @@
 **Authors:** Papa L, Zonfrillo MR, Welch RD, Lewis LM, Braga CF et al.  
 **Journal:** BMJ paediatrics open (2019)  
 **PMID:** 31531405  **DOI:** 10.1136/bmjpo-2019-000473
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** OBJECTIVES: To evaluate the ability of glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase (UCH-L1) to detect concussion in children and adult trauma patients with a normal menta...
 
 ### Measurement of S100B protein: evaluation of a new prototype on a bioMérieux Vidas® 3 analyzer.
@@ -25558,6 +30341,20 @@
 
 ## Cluster: tbi_panel_poc
 
+### Concussion in the Emergency Department.
+**Authors:** Bonilla A, Legome E, Taylor S  
+**Journal:** Emergency medicine clinics of North America (2027)  
+**PMID:** 43039511  **DOI:** 10.1016/j.emc.2026.07.008
+**Entities:** mTBI, TBI  
+**Abstract:** Traumatic brain injuries (TBIs) account for a significant number of emergency department (ED) visits each year. Concussions, a type of mild TBI, represent the majority of these cases; however, there i...
+
+### CRISPR-AMPED: A CRISPR/Cas-based immunoassay with attomolar sensitivity enabled by magnetic proximity extension and detection.
+**Authors:** Shao F, Hu J, Traylor A, Lei H, Zhang P et al.  
+**Journal:** Biosensors & bioelectronics (2027)  
+**PMID:** 42764010  **DOI:** 10.1016/j.bios.2026.119227
+**Entities:** TBI, Alzheimer, Olink  
+**Abstract:** Clustered regularly interspaced short palindromic repeats (CRISPR)/Cas-associated systems have emerged as powerful tools for next-generation molecular diagnostics, particularly for nucleic acid detect...
+
 ### Hardware Technology for Point-of-Care EEG: A Comprehensive Review.
 **Authors:** Herman ST  
 **Journal:** Journal of clinical neurophysiology : official publication of the American Electroencephalographic Society (2026)  
@@ -25674,7 +30471,7 @@
 **Authors:** Wetmore GC, Beyeler JT, Becker ER, Wakefield D, Black T et al.  
 **Journal:** Journal of the American College of Surgeons (2026)  
 **PMID:** 42311103  **DOI:** 10.1097/XCS.0000000000002073
-**Entities:** GFAP, UCH-L1, TBI  
+**Entities:** GFAP, UCH-L1, TBI, ubiquitin  
 **Abstract:** BACKGROUND: Rapid discrimination of traumatic brain injury (TBI) from hemorrhagic shock remains challenging during initial trauma evaluation. Ubiquitin carboxyl-terminal hydrolase L1 (UCHL1) and glial...
 
 ### Diagnostic performance of point-of-care ultrasound for pediatric skull fractures: A systematic review and meta-analysis.
@@ -25767,6 +30564,83 @@
 **PMID:** 42699344  **DOI:** 10.7759/cureus.114013
 **Entities:** TBI  
 **Abstract:** Background Traumatic brain injury (TBI) is a major cause of morbidity and mortality worldwide, necessitating early identification of high-risk patients for timely management. Elevated intracranial pre...
+
+### Whole-blood point of care biomarker testing following traumatic brain injury.
+**Authors:** Whitehouse DP, Richter S, Newcombe VFJ  
+**Journal:** Lancet regional health. Americas (2026)  
+**PMID:** 42746292  **DOI:** 10.1016/j.lana.2026.101554
+**Entities:** —  
+**Abstract:** 
+
+### Reframing traumatic brain injury and spinal cord injury as chronic multisystem disorders: toward integrated, long-term care.
+**Authors:** Marini S, Schneider ALC, Alshaya A, Bragge P, Corrigan JD et al.  
+**Journal:** The Lancet. Neurology (2026)  
+**PMID:** 42874605  **DOI:** 10.1016/S1474-4422(26)00297-8
+**Entities:** TBI, aging  
+**Abstract:** Traumatic brain injury (TBI) and spinal cord injury (SCI) affect more than 220 million people worldwide and are associated with cardiometabolic, endocrine, neurological, and psychiatric sequelae for y...
+
+### Mild Traumatic Brain Injury: A Narrative Review of Blood-Based Biomarkers and Detection Methods.
+**Authors:** Gometz A, Ezzat B, Durbin J, Hannah T, Schupper AJ et al.  
+**Journal:** Neurotrauma reports (2026)  
+**PMID:** 43036479  **DOI:** 10.1177/2689288X261477535
+**Entities:** GFAP, tau, mTBI, TBI, NSE  
+**Abstract:** Given the prevalence of mild traumatic brain injury (mTBI) and sports-related concussion, the development of efficient diagnosis methods is essential. Although magnetic resonance imaging (MRI) and com...
+
+### DTI-Associated Blood Biomarkers in a Human Perioperative Brain Perturbation Model.
+**Authors:** Liu J, Wang Y, Gao Z, Bao X, Han C et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 42908436  **DOI:** 10.1177/08977151261500365
+**Entities:** —  
+**Abstract:** Circulating biomarkers of brain perturbation are rarely evaluated against anatomically localized
+
+### Concordance Between Bedside and Electronic Detection of Intracranial Pressure Crises: Insights From the Brain Tissue Oxygen Monitoring and Management in Severe Traumatic Brain Injury II Trial.
+**Authors:** Chesnut RM, Temkin N, Barber J, Park C, Bonow RH et al.  
+**Journal:** Critical care medicine (2026)  
+**PMID:** 42302399  **DOI:** 10.1097/CCM.0000000000007223
+**Entities:** TBI  
+**Abstract:** OBJECTIVE: Traumatic brain injury (TBI) research and intracranial pressure (ICP) management depends on bedside ICP (B-ICP) crisis identification. We analyzed background-collected electronic ICP (E-ICP...
+
+### Serum neutrophil extracellular trap-related biomarkers for identifying cognitive impairment after mild traumatic brain injury.
+**Authors:** Zhang M, Zhang W, Su C, Xia H, Dong S et al.  
+**Journal:** Irish journal of medical science (2026)  
+**PMID:** 42776453  **DOI:** 10.1007/s11845-026-04608-4
+**Entities:** TNF-α, IL-1β, neuroinflammation, mTBI, TBI  
+**Abstract:** BACKGROUND: Cognitive impairment is a common sequela of mild traumatic brain injury (mTBI), but early blood-based predictors remain limited. Neutrophil extracellular traps (NETs) have been implicated ...
+
+### Readying Asia-Pacific health systems for integration of blood-based biomarkers in mild traumatic brain injury assessment: An expert opinion review.
+**Authors:** Yokobori S, Lee CC, Cordero J, Musaad SM, Liao KH et al.  
+**Journal:** Neurotrauma reports (2026)  
+**PMID:** 43048212  **DOI:** 10.1177/2689288X261494895
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
+**Abstract:** Rapid screening tests incorporating brain biomarkers offer a practical solution to some persistent challenges in acute mild traumatic brain injury (mTBI) assessment by functioning as high-negative pre...
+
+### Comparison of Prognostic Performance, Sensitivity, Specificity, and Long-Term Outcome Prediction in Biomarkers for Pediatric Traumatic Brain Injuries: A Review.
+**Authors:** Fracasso JL, Russo L, Ahmed N  
+**Journal:** Medicina (Kaunas, Lithuania) (2026)  
+**PMID:** 43091682  **DOI:** 10.3390/medicina62112285
+**Entities:** —  
+**Abstract:** 
+
+### Feasibility of a prehospital point-of-care bioassay in patients with mild traumatic brain injury (GFAP-TBI): a pilot simulation study.
+**Authors:** Quinlan M, Levy MJ, Vetreno KG, Meyer T, Ziai WC  
+**Journal:** Trauma surgery & acute care open (2026)  
+**PMID:** 43061366  **DOI:** 10.1136/tsaco-2026-002383
+**Entities:** GFAP, mTBI, TBI, ubiquitin  
+**Abstract:** BACKGROUND: Rapid prehospital identification of intracranial hemorrhage (ICH) after traumatic brain injury (TBI) remains a challenge. Point-of-care (POC) bioassays of biomarkers of ICH, glial fibrilla...
+
+### [Mild traumatic brain injury in prehospital primary care emergency services: care pathway and the opportunity of point-of-care biomarkers].
+**Authors:** Almenara Abellán JL, Gragera Hidalgo M, Fernández Natera A, Gracia Romero MÁ, Paños Maturana E et al.  
+**Journal:** Semergen (2026)  
+**PMID:** 42950372  **DOI:** 10.1016/j.semerg.2026.102854
+**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Abstract:** OBJECTIVE: To describe the initial management of adult patients with mild traumatic brain injury attended by mobile primary care emergency units and to explore the potential role of point-of-care biom...
+
+### Infectious complications are preceded by specific longitudinal neutrophil cell surface patterns after polytrauma: Preliminary results of a prospective analysis.
+**Authors:** Hübner CT, Klingebiel FK, Kalbas Y, de Fraiture E, Shehu A et al.  
+**Journal:** The journal of trauma and acute care surgery (2026)  
+**PMID:** 43084405  **DOI:** 10.1097/TA.0000000000005211
+**Entities:** TBI  
+**Abstract:** BACKGROUND: Alterations in neutrophil receptors provide valuable insights into the immune response after polytrauma. Point-of-care (POC) technologies enable rapid on-site analysis of neutrophils. Prev...
 
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  
@@ -26052,14 +30926,14 @@
 **Authors:** Sperry JL, Luther JF, Okonkwo DO, Vincent LE, Agarwal V et al.  
 **Journal:** Journal of neurosurgery (2024)  
 **PMID:** 39076152  **DOI:** 10.3171/2024.1.JNS232569
-**Entities:** GFAP, UCH-L1, TBI, GOS-E  
+**Entities:** GFAP, UCH-L1, TBI, GOS-E, ubiquitin  
 **Abstract:** OBJECTIVE: Traumatic brain injury (TBI) and hemorrhage are responsible for the largest proportion of all trauma-related deaths. In polytrauma patients at risk of hemorrhage and TBI, the diagnosis, pro...
 
 ### Development and Analytical Validation of a Surface-Enhanced Raman Scattering Paper Lateral Flow Immunoassay for Detection of the Ubiquitin C-Terminal Hydrolase-L1 Traumatic Brain Injury Biomarker.
 **Authors:** Tan W, Hang Y, Wang A, Wang J, Wigginton JG et al.  
 **Journal:** ACS omega (2024)  
 **PMID:** 39281897  **DOI:** 10.1021/acsomega.4c04685
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Paper lateral flow immunoassays combined with surface-enhanced Raman scattering (SERS) technology have gained increasing attention due to their high sensitivity characteristics resulting from the ampl...
 
 ### Point-of-care, goal-directed management of bleeding in trauma patients.
@@ -26346,7 +31220,7 @@
 **Authors:** Korley FK, Datwyler SA, Jain S, Sun X, Beligere G et al.  
 **Journal:** Neurotrauma reports (2021)  
 **PMID:** 33937911  **DOI:** 10.1089/neur.2020.0037
-**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI  
+**Entities:** GFAP, UCH-L1, TBI, i-STAT TBI, ubiquitin  
 **Abstract:** Glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UCH-L1) may aid in the evaluation of traumatic brain injury (TBI). The objective of this analysis was to compare GF...
 
 ### Diagnosing skull fracture in children with closed head injury using point-of-care ultrasound vs. computed tomography scan.
@@ -26731,7 +31605,7 @@
 **Authors:** Jones A, Jarvis P  
 **Journal:** Clinical and experimental emergency medicine (2017)  
 **PMID:** 29026884  **DOI:** 10.15441/ceem.17.226
-**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Entities:** GFAP, UCH-L1, mTBI, TBI, ubiquitin  
 **Abstract:** Head injury is a common presenting complaint amongst emergency department patients. To date, there has been no widespread utilization of neuro-biomarkers to aid the diagnosis of traumatic brain injury...
 
 ### Paper-Based Surface-Enhanced Raman Scattering Lateral Flow Strip for Detection of Neuron-Specific Enolase in Blood Plasma.
@@ -27290,11 +32164,18 @@
 
 ## Cluster: tbi_proteomics
 
+### Sustained delivery of 3D-bioprinted stem cell-derived small extracellular vesicles promotes neural regeneration following traumatic brain injury via the CREB1/PGC-1α/FNDC5 axis.
+**Authors:** Ai Y, Zhang Q, Chen T, Lin L, Chen Z et al.  
+**Journal:** Bioactive materials (2027)  
+**PMID:** 42999541  **DOI:** 10.1016/j.bioactmat.2026.10.030
+**Entities:** TBI, neurogenesis  
+**Abstract:** BACKGROUND: Clinical translation of stem cell-derived small extracellular vesicles (sEVs) for traumatic brain injury (TBI) is restricted by low yield in 2D culture and rapid in vivo clearance. OBJECTI...
+
 ### Multi-omics profiling uncovers LINC00486-associated lncRNA regulation in human traumatic brain injury.
 **Authors:** Al-Rubaye T, Isa Z, Erenkol D, Tarahomi E, Erdogan NS  
 **Journal:** Genes & genomics (2026)  
 **PMID:** 41055884  **DOI:** 10.1007/s13258-025-01687-y
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, serotonin  
 **Abstract:** BACKGROUND: Traumatic brain injury (TBI) induces broad molecular changes in the human brain, altering gene expression in diverse neural and glial cells. While the transcriptional effects of TBI on pro...
 
 ### CCL5/RANTES signaling in inflammation dysregulation after mild traumatic brain injury.
@@ -27343,7 +32224,7 @@
 **Authors:** Qiu Y, Chen Y, Hu M, Zhu W, Guo X et al.  
 **Journal:** Journal of ethnopharmacology (2026)  
 **PMID:** 42119634  **DOI:** 10.1016/j.jep.2026.121852
-**Entities:** TBI  
+**Entities:** TBI, autophagy, beclin-1  
 **Abstract:** ETHNOPHARMACOLOGICAL RELEVANCE: Traumatic brain injury (TBI) is a major cause of death and long-term disability in humans. Xuefu Zhuyu Decoction (XFZYD) has potential therapeutic effects on TBI, but i...
 
 ### Inflammatory-neurodegenerative crosstalk in pediatric severe traumatic brain injury: a multi-domain plasma proteomic study.
@@ -27357,7 +32238,7 @@
 **Authors:** Zhang HW, Wang XJ, Chu MM, Xing GY, Qiu K et al.  
 **Journal:** Journal of neuroinflammation (2026)  
 **PMID:** 42129771  **DOI:** 10.1186/s12974-026-03826-y
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, TLR  
 **Abstract:** Peri-lesional microglia are particularly sensitive to traumatic brain injury (TBI)-induced disruption of brain lipid homeostasis. This disruption is characterized by elevated levels of acylcarnitines ...
 
 ### How gut microbiota contribute to neuropsychiatric disorders: evidence from neuroimaging studies.
@@ -27455,7 +32336,7 @@
 **Authors:** Zhou D, Shi M, Kilgore MD, Xiu Y, Wang Y et al.  
 **Journal:** Molecular neurobiology (2026)  
 **PMID:** 41764101  **DOI:** 10.1007/s12035-026-05767-2
-**Entities:** TBI, Alzheimer  
+**Entities:** TBI, Alzheimer, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) causes lasting neurological impairments, particularly learning and memory deficits associated with hippocampal damage. Emerging evidence suggests that hippocampal vulnerab...
 
 ### Plasma Proteomic Signatures of Coagulopathy Following Traumatic Injury: Links to Biomechanics and Patient Outcomes.
@@ -27532,7 +32413,7 @@
 **Authors:** Liu W, He T, Zhou D, Guo L, Liang J  
 **Journal:** Molecular neurobiology (2026)  
 **PMID:** 41888430  **DOI:** 10.1007/s12035-026-05822-y
-**Entities:** GFAP, TBI  
+**Entities:** GFAP, TBI, ubiquitin  
 **Abstract:** Severe traumatic brain injury (sTBI) is a major global health issue associated with significant morbidity and socioeconomic burden. Although proteomic approaches have identified potential sTBI biomark...
 
 ### Peptide-nanoparticle platforms for antisense therapeutics: A coarse-grained modeling approach to brain delivery.
@@ -27567,21 +32448,21 @@
 **Authors:** Li CH, Wang B, Gao RB, Peng Y, Chen K et al.  
 **Journal:** Frontiers in pharmacology (2026)  
 **PMID:** 42064811  **DOI:** 10.3389/fphar.2026.1744031
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, TLR, LPS  
 **Abstract:** INTRODUCTION: Traumatic brain injury (TBI) is a major risk factor for major depressive disorder (MDD), yet the underlying mechanisms remain poorly defined. This study demonstrates that toll-like recep...
 
 ### Anti-PD-L1 therapy to prevent systemic immune suppression after polytraumatic brain injury in rats.
 **Authors:** Bahader GA, Fimbres JC, Blum SD, Hall MW, Sribnick EA et al.  
 **Journal:** The journal of trauma and acute care surgery (2026)  
 **PMID:** 41870894  **DOI:** 10.1097/TA.0000000000004935
-**Entities:** TBI  
+**Entities:** TBI, LPS  
 **Abstract:** BACKGROUND: Trauma is a leading cause of pediatric morbidity and mortality. Children with traumatic brain injury (TBI), especially with extracranial injuries, can develop immune suppression and subseq...
 
 ### Repeated Mild Head Injury Establishes a Senescent Cranial Bone Marrow Niche that Impairs Brain Metabolism.
 **Authors:** Devlin PJ, Khan R, Do TH, West BE, Korf JM et al.  
 **Journal:** bioRxiv : the preprint server for biology (2026)  
 **PMID:** 41648607  **DOI:** 10.64898/2026.01.12.699107
-**Entities:** IL-6, mTBI, TBI, aging  
+**Entities:** IL-6, mTBI, TBI, aging, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) of any severity is associated with long-term systemic inflammation and increased risk of peripheral comorbidities, yet the mechanisms driving immune dysregulation and acce...
 
 ### Network-based prediction and real-world patient data observation identify doxycycline as a repurposable drug in Alzheimer's disease.
@@ -27595,7 +32476,7 @@
 **Authors:** Jiang X, Xia C, Zhao R, Xiong C, Duan X et al.  
 **Journal:** Current neurovascular research (2026)  
 **PMID:** 41588594  **DOI:** 10.2174/0115672026430179251224095358
-**Entities:** ROS, oxidative stress, TBI  
+**Entities:** ROS, oxidative stress, TBI, mitophagy  
 **Abstract:** Brain injury is a leading cause of mortality and long-term disability worldwide, characterized by energy metabolism dysfunction, oxidative stress, inflammatory responses, and programmed cell death, wi...
 
 ### Neural Stem Cell-Derived Extracellular Vesicles: The Next Frontier in Neurological and Neurodegenerative Diseases.
@@ -27616,7 +32497,7 @@
 **Authors:** Thapa S, Mehrabani-Tabari A, Pettyjohn-Robin O, Nguyen DP, Weldemariam MM et al.  
 **Journal:** bioRxiv : the preprint server for biology (2026)  
 **PMID:** 41867877  **DOI:** 10.64898/2026.03.04.709622
-**Entities:** ROS, neuroinflammation, oxidative stress, TBI  
+**Entities:** ROS, neuroinflammation, oxidative stress, TBI, autophagy  
 **Abstract:** Traumatic brain injury (TBI) elicits robust neuroinflammation and oxidative stress, coupled with an acute inhibition of macro-autophagy (autophagy) in neurons and microglia. Rubicon (
 
 ### Integrated miRNA-proteomic profiling identifies chronic vesicle-trafficking and proteostasis disruptions after mild traumatic brain injury.
@@ -27637,7 +32518,7 @@
 **Authors:** Chang WC, Chen WC, Wu KY, Deng SM, Chiang MH et al.  
 **Journal:** Experimental neurology (2026)  
 **PMID:** 42173231  **DOI:** 10.1016/j.expneurol.2026.115846
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) is a leading cause of disability and death worldwide. Despite its significant impact, effective treatments for TBI remain limited, and the resulting damage is largely irre...
 
 ### Transcranial direct current stimulation promotes functional recovery in rats with traumatic brain injury by inhibiting SLC7A11-mediated Disulfidptosis and Neuroinflammation.
@@ -27658,7 +32539,7 @@
 **Authors:** Devlin PJ, Khan R, Do TH, West BE, Korf JM et al.  
 **Journal:** Journal of neuroinflammation (2026)  
 **PMID:** 42204700  **DOI:** 10.1186/s12974-026-03846-8
-**Entities:** IL-6, TBI, aging  
+**Entities:** IL-6, TBI, aging, neurogenesis  
 **Abstract:** BACKGROUND: Traumatic brain injury (TBI) of any severity is associated with long-term systemic inflammation and increased risk of peripheral comorbidities, yet the mechanisms driving immune dysregulat...
 
 ### Protein Predictors of Worsening Cerebral Edema in Traumatic Brain Injury in Critically Ill Patients.
@@ -27777,7 +32658,7 @@
 **Authors:** Trivedi A, Miyazawa B, Fields AT, Matthews M, Vivona L et al.  
 **Journal:** Journal of translational medicine (2026)  
 **PMID:** 42472813  **DOI:** 10.1186/s12967-026-08638-5
-**Entities:** neuroinflammation, BBB, TBI  
+**Entities:** neuroinflammation, BBB, TBI, microparticles  
 **Abstract:** BACKGROUND: Hemorrhage is the leading cause of preventable death world-wide. Traumatic brain injury (TBI) is the primary driver of mortality and morbidity among individuals aged 1-44 years worldwide, ...
 
 ### Specific serum metabolites can differentiate severe and mild human traumatic brain injury.
@@ -27889,7 +32770,7 @@
 **Authors:** Yu S, Pan L, Yang T, Chen X, Ma Y et al.  
 **Journal:** Frontiers in bioscience (Landmark edition) (2026)  
 **PMID:** 42689994  **DOI:** 10.31083/FBL45754
-**Entities:** BDNF, TBI, aging  
+**Entities:** BDNF, TBI, aging, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) remains a leading cause of chronic neurological impairment across the lifespan, with significant disparities in clinical recovery trajectories between pediatric and adult ...
 
 ### Evaluation of a novel high-capacity dry plasma biosampling-lateral flow device for the testing of traumatic brain injury protein biomarkers.
@@ -27919,6 +32800,90 @@
 **PMID:** 42700807  **DOI:** 10.1016/j.ejps.2026.107651
 **Entities:** ROS, IL-1β, neuroinflammation, oxidative stress, TBI  
 **Abstract:** Traumatic brain injury (TBI) induces secondary neuroinflammation driven by oxidative stress, inflammasome activation, and immune remodeling, yet specific mechanism-guided pharmacological interventions...
+
+### Fumarate Hydratase Lactylation Exacerbates Traumatic Brain Injury Pathology via Mitochondrial Dysfunction and Neuroinflammation.
+**Authors:** Tian Y, Ma S, Yang B, Gao F, Guo H et al.  
+**Journal:** Advanced science (Weinheim, Baden-Wurttemberg, Germany) (2026)  
+**PMID:** 42801604  **DOI:** 10.1002/advs.77698
+**Entities:** neuroinflammation, TBI  
+**Abstract:** Traumatic brain injury (TBI) induces brain tissue ischemia, hypoxia, and heightened glycolysis, leading to lactate accumulation. Lactate exerts multiple pathophysiological effects in the aftermath of ...
+
+### Precision Nanomedicine for Traumatic Neural Injury: Functional Paradigms and Translational Frameworks.
+**Authors:** Sun M, Li S, He Z, Xie J, Luo Y et al.  
+**Journal:** Advanced science (Weinheim, Baden-Wurttemberg, Germany) (2026)  
+**PMID:** 42919461  **DOI:** 10.1002/advs.78308
+**Entities:** ROS, neuroinflammation, oxidative stress, TBI  
+**Abstract:** Traumatic neural injuries, including traumatic brain injury (TBI), spinal cord injury (SCI), and peripheral nerve injury (PNI), impose a substantial global burden. These injuries converge on oxidative...
+
+### Metabolomics in Mild Traumatic Brain Injury: A Scoping Review.
+**Authors:** Rashid L, Pimentel E, Bishtawi N, Banoei MM, Lee CH et al.  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 42817746  **DOI:** 10.1177/08977151261492647
+**Entities:** ROS, neuroinflammation, oxidative stress, mTBI, TBI  
+**Abstract:** Mild traumatic brain injury (mTBI) accounts for around 80-90% of TBI cases, is increasing in incidence, and represents a major public health concern. Despite its high incidence, mTBI lacks reliable mo...
+
+### Post-Translational Modifications in Traumatic Brain Injury: Decoding the Proteomic Landscape and Molecular Mechanisms of Secondary Injury.
+**Authors:** Shen P, Li L, Zhang Z, Zong L  
+**Journal:** FASEB journal : official publication of the Federation of American Societies for Experimental Biology (2026)  
+**PMID:** 42731085  **DOI:** 10.1096/fj.202602218RR
+**Entities:** neuroinflammation, BBB, TBI, resveratrol, ubiquitin  
+**Abstract:** Traumatic brain injury (TBI) initiates a complex secondary injury cascade that significantly contributes to long-term neurological deficits, with post-translational modifications (PTMs) emerging as pi...
+
+### USP18/DDX5 axis ameliorates mitochondrial morphofunctional damage via OPA1 to inhibit neuronal apoptosis after traumatic brain injury.
+**Authors:** Zhao Y, Lei P, Li Y, Liu C, Zhang Y et al.  
+**Journal:** Redox biology (2026)  
+**PMID:** 42822390  **DOI:** 10.1016/j.redox.2026.104416
+**Entities:** ROS, oxidative stress, TBI, ubiquitin  
+**Abstract:** BACKGROUND: Traumatic brain injury (TBI) is a leading cause of mortality and morbidity and a major contributor to loss of working capacity in young adults. Current therapeutic options for TBI remain l...
+
+### Metabolomics in the First Hour After Experimental Rotational Traumatic Brain Injury.
+**Authors:** Andersson D, Elmsjö A, Alkass K, Druid H  
+**Journal:** Journal of neurotrauma (2026)  
+**PMID:** 43099782  **DOI:** 10.1177/08977151261510638
+**Entities:** GFAP, NfL, TBI  
+**Abstract:** To understand the pathophysiology of traumatic brain injury (TBI), it is important to characterize the earliest events of injury, which provide the foundation for subsequent biochemical, structural, a...
+
+### Metabolomic and behavioral changes in a traumatic brain injury adult zebrafish model.
+**Authors:** Leonardos ID, Barka F, Lampros M, Anagnostou PC, Takis PG et al.  
+**Journal:** Neurosurgical review (2026)  
+**PMID:** 43099203  **DOI:** 10.1007/s10143-026-04613-2
+**Entities:** TBI, neurogenesis  
+**Abstract:** Traumatic brain injury (TBI) is a leading cause of morbidity and mortality, affecting millions of people globally. Despite the progress of modern medicine, the management and prognosis of patients wit...
+
+### Pyrroloquinoline Quinone Attenuates Traumatic Brain Injury-Induced Secondary Damage by Activating PINK1/Parkin-Mediated Mitophagy and Suppressing ASS1/CPS1-Driven Arginine Biosynthesis.
+**Authors:** He Y, Yu L, Lu Y, Zhou Z, Li A et al.  
+**Journal:** CNS neuroscience & therapeutics (2026)  
+**PMID:** 42717556  **DOI:** 10.1002/cns.71146
+**Entities:** ROS, oxidative stress, TBI, mitophagy  
+**Abstract:** AIMS: Pyrroloquinoline quinone (PQQ) was reported to be neuroprotective after experimental traumatic brain injury (TBI), but its mechanisms remain undefined. We tested whether PQQ protects against TBI...
+
+### Post-translational modifications in Neuroimmune cells during neuroinflammation: integrated regulatory networks and therapeutic opportunities.
+**Authors:** Li W, Liu Y, Zhang H, Zhang H, Shao W et al.  
+**Journal:** Biology direct (2026)  
+**PMID:** 42728596  **DOI:** 10.1186/s13062-026-00974-2
+**Entities:** neuroinflammation, BBB, TBI, ubiquitin  
+**Abstract:** Neuroinflammation represents a common pathological mechanism underlying a wide range of central nervous system (CNS) disorders, encompassing neurodegenerative disorders (NDDs), ischemic stroke (IS), t...
+
+### Metabolomics Profiling of Serum Small Extracellular Vesicle-Enriched Fractions Across Early Post-Injury Intervals Following Severe Traumatic Brain Injury.
+**Authors:** Fowowe M, Oluokun O, Daramola O, Oluokun A, Adeniyi M et al.  
+**Journal:** ACS chemical neuroscience (2026)  
+**PMID:** 43046857  **DOI:** 10.1021/acschemneuro.6c00634
+**Entities:** TBI, Alzheimer  
+**Abstract:** Severe traumatic brain injury (sTBI) induces metabolic disturbances that remain difficult to assess non-invasively. This exploratory study compared metabolomics profiles of serum small extracellular v...
+
+### Metabolomic signatures of augmented renal clearance in traumatic brain injury and aneurysmal subarachnoid hemorrhage: A Neuro-Metabolome study.
+**Authors:** Altobelli A, Kharouba M, Aboelezz A, Kutsogiannis DJ, Mahmoud SH  
+**Journal:** Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia (2026)  
+**PMID:** 43097873  **DOI:** 10.1016/j.jocn.2026.112411
+**Entities:** TBI, Arc  
+**Abstract:** BACKGROUND: Augmented renal clearance (ARC), defined as a creatinine clearance (CrCl) ≥ 130 mL/min/1.73 m2, occurs commonly in critically ill patients and accelerates elimination of renally cleared dr...
+
+### Mesenchymal Stromal Cell Secretome Reduces Chronic Neurodegeneration and Improves Functional Recovery in Aged Mice Following Traumatic Brain Injury.
+**Authors:** Pischiutta F, Bertani C, Magatti M, Tribuzio F, Real G et al.  
+**Journal:** Aging cell (2026)  
+**PMID:** 43113567  **DOI:** 10.1111/acel.70864
+**Entities:** NfL, TBI, Alzheimer, aging  
+**Abstract:** Aging is associated with impaired repair responses and poor outcome after traumatic brain injury (TBI), yet whether regenerative therapies retain efficacy in the aged brain remains unclear. We previou...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
@@ -28015,7 +32980,7 @@
 **Authors:** Cai Y, Zhang X, Zhang Q, Zhou L, Huang Y et al.  
 **Journal:** Phytotherapy research : PTR (2025)  
 **PMID:** 40132996  **DOI:** 10.1002/ptr.8450
-**Entities:** TBI  
+**Entities:** TBI, TLR  
 **Abstract:** Traumatic brain injury (TBI) is a severe condition with a high mortality rate, affecting multiple organs, including the gastrointestinal (GI) tract. Ghrelin is a brain-gut peptide that regulates the m...
 
 ### Previous exposure to traumatic brain injury alters acute stress responses in mice.
@@ -28043,7 +33008,7 @@
 **Authors:** Yelkenci HE, Degirmenci Z, Koc HI, Bayirli S, Baltaci SB et al.  
 **Journal:** Molecular neurobiology (2025)  
 **PMID:** 39361199  **DOI:** 10.1007/s12035-024-04515-8
-**Entities:** BBB, TBI  
+**Entities:** BBB, TBI, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI), also known as intracranial injury, is a common condition with the highest incidence rate among neurodegenerative disorders and poses a significant public health burden. V...
 
 ### The Fluidic Connectome in Brain Disease: Integrating Aquaporin-4 Polarity with Multisystem Pathways in Neurodegeneration.
@@ -28148,7 +33113,7 @@
 **Authors:** Liron T, Pasmanik-Chor M, Pick CG  
 **Journal:** Experimental neurology (2025)  
 **PMID:** 41067491  **DOI:** 10.1016/j.expneurol.2025.115495
-**Entities:** BBB, mTBI, TBI  
+**Entities:** BBB, mTBI, TBI, neurogenesis  
 **Abstract:** Mild traumatic brain injury (mTBI) poses a significant clinical challenge, often resulting in persistent cognitive and neurological impairments. This study investigates the therapeutic effects of a 17...
 
 ### Dynamic proteomic and phosphoproteomic analysis reveals key pathways and targets in the early stages of high-altitude traumatic brain injury.
@@ -28169,7 +33134,7 @@
 **Authors:** Chen GH, Sia KC, Liu SW, Kao YC, Yang PC et al.  
 **Journal:** Biomaterials (2025)  
 **PMID:** 39515193  **DOI:** 10.1016/j.biomaterials.2024.122941
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) presents substantial clinical challenges, as existing treatments are unable to reverse damage or effectively promote brain tissue regeneration. Although implantable biomat...
 
 ### A long-lived Human Neurovascular PENTA Culture Model Reveals Incomplete Vascular Repair and Glial-Mediated Signaling After Traumatic Brain Injury.
@@ -28225,7 +33190,7 @@
 **Authors:** Browning M, McCartan R, Gratkowski A, Paris D, Pearson A et al.  
 **Journal:** Experimental eye research (2025)  
 **PMID:** 41077347  **DOI:** 10.1016/j.exer.2025.110690
-**Entities:** mTBI, TBI  
+**Entities:** mTBI, TBI, TLR  
 **Abstract:** Traumatic optic neuropathy (TON), often resulting from repetitive mild traumatic brain injury (r-mTBI), is a major contributor to irreversible visual impairment, with few preventive therapeutic option...
 
 ### An Interplay Between Hypothalamic Microstructure, Systemic Metabolism and Gut Microbiome Composition in Male Rats at Hyperacute Timepoint Post TBI.
@@ -28253,7 +33218,7 @@
 **Authors:** Rotunno MS, Fowler-Magaw M, Zhong J, O'Hara K, Wiggin EA et al.  
 **Journal:** bioRxiv : the preprint server for biology (2025)  
 **PMID:** 41280089  **DOI:** 10.1101/2025.10.20.683438
-**Entities:** TBI, Alzheimer  
+**Entities:** TBI, Alzheimer, ubiquitin  
 **Abstract:** BACKGROUND: Pathological TAR DNA-binding protein 43 (TDP-43) dysfunction is associated with multiple neurodegenerative disorders. However, the mechanistic link between TDP-43 dysfunction and neurodege...
 
 ### Cisternostomy facilitates clearance of metabolic waste from cerebrospinal fluid in patients with traumatic brain injury
@@ -28274,7 +33239,7 @@
 **Authors:** Tang X, Huang L, Ma W, Huang M, Zeng Z et al.  
 **Journal:** Phytomedicine : international journal of phytotherapy and phytopharmacology (2025)  
 **PMID:** 40058316  **DOI:** 10.1016/j.phymed.2025.156580
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, autophagy, mitophagy, neurogenesis  
 **Abstract:** BACKGROUND: traumatic brain injury (TBI) is irreversible brain damage, leading to inflammation and cognitive dysfunction. Microglia involved in the inflammatory response after TBI. The gut microbiota,...
 
 ### GsMTx4 Mitigates Neuroinflammation and Promotes Functional Recovery by Maintaining Microenvironmental Homeostasis During the Acute Phase After Traumatic Brain Injury in Mice.
@@ -28316,7 +33281,7 @@
 **Authors:** Li T, Zhang L, Cheng M, Hu E, Yan Q et al.  
 **Journal:** Chinese medicine (2024)  
 **PMID:** 39327620  **DOI:** 10.1186/s13020-024-01001-0
-**Entities:** TBI  
+**Entities:** TBI, mTOR  
 **Abstract:** BACKGROUND: Xuefu Zhuyu decoction (XFZYD) has been extensively utilized to treat traumatic brain injury (TBI). However, the bioactive compounds and the underlying mechanisms have not yet been elucidat...
 
 ### FOXO1 reshapes neutrophils to aggravate acute brain damage and promote late depression after traumatic brain injury.
@@ -28428,7 +33393,7 @@
 **Authors:** Wang W, Li Z, Yan Y, Wu S, Yao X et al.  
 **Journal:** Experimental neurology (2024)  
 **PMID:** 37907126  **DOI:** 10.1016/j.expneurol.2023.114588
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) precipitates cellular membrane degeneration, phospholipid degradation, neuronal demise, impaired brain electrical activity, and compromised neuroplasticity, ultimately lea...
 
 ### Multiplexed Quantitative Proteomics Reveals Proteomic Alterations in Two Rodent Traumatic Brain Injury Models.
@@ -28477,14 +33442,14 @@
 **Authors:** Maity S, Huang Y, Kilgore MD, Thurmon AN, Vaasjo LO et al.  
 **Journal:** Clinical proteomics (2024)  
 **PMID:** 38735925  **DOI:** 10.1186/s12014-024-09485-6
-**Entities:** GFAP, TBI, CTE  
+**Entities:** GFAP, TBI, CTE, neurogenesis  
 **Abstract:** BACKGROUND: Traumatic brain injury (TBI) often results in diverse molecular responses, challenging traditional proteomic studies that measure average changes at tissue levels and fail to capture the c...
 
 ### Curcumin alleviates traumatic brain injury induced by gas explosion through modulating gut microbiota and suppressing the LPS/TLR4/MyD88/NF-κB pathway.
 **Authors:** Dong X, Deng L, Su Y, Han X, Yao S et al.  
 **Journal:** Environmental science and pollution research international (2024)  
 **PMID:** 38032526  **DOI:** 10.1007/s11356-023-30708-0
-**Entities:** IL-6, neuroinflammation, TBI, NSE  
+**Entities:** IL-6, neuroinflammation, TBI, NSE, TLR  
 **Abstract:** Gas explosions (GE) are a prevalent and widespread cause of traumatic brain injury (TBI) in coal miners. However, the impact and mechanism of curcumin on GE-induced TBI in rats remain unclear. In this...
 
 ### Comparing Brain and Blood Lipidome Changes following Single and Repetitive Mild Traumatic Brain Injury in Rats.
@@ -28540,7 +33505,7 @@
 **Authors:** Li J, Li X, Li X, Liang Z, Wang Z et al.  
 **Journal:** ACS applied materials & interfaces (2024)  
 **PMID:** 38980910  **DOI:** 10.1021/acsami.4c05004
-**Entities:** TBI  
+**Entities:** TBI, DCX  
 **Abstract:** Traumatic brain injury poses serious physical, psychosocial, and economic threats. Although systemic administration of stem cell-derived exosomes has recently been proven to be a promising modality fo...
 
 ### Neuroinflammation Plays a Potential Role in the Medulla Oblongata After Moderate Traumatic Brain Injury in Mice as Revealed by Nontargeted Metabonomics Analysis.
@@ -28624,7 +33589,7 @@
 **Authors:** Zhao P, Shi W, Ye Y, Xu K, Hu J et al.  
 **Journal:** Redox biology (2024)  
 **PMID:** 38640584  **DOI:** 10.1016/j.redox.2024.103156
-**Entities:** ROS, oxidative stress, TBI  
+**Entities:** ROS, oxidative stress, TBI, mitophagy  
 **Abstract:** Regulation of the oxidative stress response is crucial for the management and prognosis of traumatic brain injury (TBI). The copper chaperone Antioxidant 1 (Atox1) plays a crucial role in regulating i...
 
 ### Spatial Lipidomics Maps Brain Alterations Associated with Mild Traumatic Brain Injury
@@ -28722,7 +33687,7 @@
 **Authors:** Puhakka N, Das Gupta S, Leskinen S, Heiskanen M, Nättinen J et al.  
 **Journal:** Neurotrauma reports (2023)  
 **PMID:** 37284699  **DOI:** 10.1089/neur.2023.0008
-**Entities:** TBI  
+**Entities:** TBI, autophagy  
 **Abstract:** Traumatic brain injury (TBI) damages the glymphatic-lymphatic system. We hypothesized that brain injury associated with trauma results in the enrichment of brain-relevant proteins in deep cervical lym...
 
 ### The proteomic and metabolomic signatures of isolated and polytrauma traumatic brain injury.
@@ -28785,7 +33750,7 @@
 **Authors:** Hu E, Li T, Li Z, Su H, Yan Q et al.  
 **Journal:** Pharmaceutical biology (2023)  
 **PMID:** 37416997  **DOI:** 10.1080/13880209.2023.2229379
-**Entities:** BDNF, TBI  
+**Entities:** BDNF, TBI, DCX, neurogenesis  
 **Abstract:** CONTEXT: Hydroxysafflor yellow A (HSYA) is the main bioactive ingredient of safflower (Carthamus tinctorius L., [Asteraceae]) for traumatic brain injury (TBI) treatment. OBJECTIVE: To explore the ther...
 
 ### Whole-Blood Metabolomics of a Rat Model of Repetitive Concussion.
@@ -28799,7 +33764,7 @@
 **Authors:** Dong JQ, Ge QQ, Lu SH, Yang MS, Zhuang Y et al.  
 **Journal:** Neural regeneration research (2023)  
 **PMID:** 35799536  
-**Entities:** TBI  
+**Entities:** TBI, NF-kB  
 **Abstract:** Proteomics is a powerful tool that can be used to elucidate the underlying mechanisms of diseases and identify new biomarkers. Therefore, it may also be helpful for understanding the detailed patholog...
 
 ### TRPM4 Drives Cerebral Edema by Switching to Alternative Splicing Isoform After Experimental Traumatic Brain Injury.
@@ -28946,7 +33911,7 @@
 **Authors:** Van Houcke J, Mariën V, Zandecki C, Ayana R, Pepermans E et al.  
 **Journal:** NPJ Regenerative medicine (2023)  
 **PMID:** 37328477  **DOI:** 10.1038/s41536-023-00304-4
-**Entities:** TBI, quercetin, aging  
+**Entities:** TBI, quercetin, aging, neurogenesis  
 **Abstract:** The young African turquoise killifish has a high regenerative capacity, but loses it with advancing age, adopting several aspects of the limited form of mammalian regeneration. We deployed a proteomic...
 
 ### Serum lipidome associates with neuroimaging features in patients with traumatic brain injury
@@ -28960,7 +33925,7 @@
 **Authors:** Abdul Rehman, S. A.; Di Nisio, E.; Cazzaniga, C.; Antico, O.; Knebel, A.; Johnson, C.; Lamoliatte, F.; Negri, R.; Muqit, M.; De Cesare, V.  
 **Journal:** bioRxiv (2023)  
 **PMID:** biorxiv:10.1101/2023.03.05.531151  **DOI:** 10.1101/2023.03.05.531151
-**Entities:** —  
+**Entities:** ubiquitin  
 **Abstract:** E2 conjugating enzymes (E2s) play a central role in the enzymatic cascade that leads to the attachment of ubiquitin to a substrate. This process, termed ubiquitylation is fundamental for maintaining c...
 
 ### Fetuin-A alleviates neuroinflammation against traumatic brain injury-induced microglial necroptosis by regulating Nrf-2/HO-1 pathway.
@@ -29030,7 +33995,7 @@
 **Authors:** Gier EC, Pulliam AN, Gaul DA, Moore SG, LaPlaca MC et al.  
 **Journal:** Metabolites (2022)  
 **PMID:** 35208224  **DOI:** 10.3390/metabo12020150
-**Entities:** mTBI, TBI  
+**Entities:** mTBI, TBI, autophagy  
 **Abstract:** Traumatic brain injury (TBI) poses a major health challenge, with tens of millions of new cases reported globally every year. Brain damage resulting from TBI can vary significantly due to factors incl...
 
 ### Serum metabolome associated with severity of acute traumatic brain injury.
@@ -29114,7 +34079,7 @@
 **Authors:** Muhammad SA, Abbas AY, Imam MU, Saidu Y, Bilbis LS  
 **Journal:** Molecular neurobiology (2022)  
 **PMID:** 35230664  **DOI:** 10.1007/s12035-022-02759-w
-**Entities:** neuroinflammation, TBI  
+**Entities:** neuroinflammation, TBI, microparticles  
 **Abstract:** Traumatic brain injury (TBI) remains a public health challenge and represents one of the major contributors to disability and mortality worldwide among all trauma-related injuries. This study aimed to...
 
 ### 3D printing of injury-preconditioned secretome/collagen/heparan sulfate scaffolds for neurological recovery after traumatic brain injury in rats.
@@ -29177,7 +34142,7 @@
 **Authors:** Dunn CS, Ferreira LA, Venier SM, Ali SF, Wolchok JC et al.  
 **Journal:** Neurotrauma reports (2022)  
 **PMID:** 35919509  **DOI:** 10.1089/neur.2021.0059
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** The pathological effects of repeated traumatic brain injuries (TBIs) are largely unknown. To gain a detailed understanding of the cortical tissue acute biological response after one or two TBIs, we ut...
 
 ### Cell cycle exit and neuronal differentiation 1-engineered embryonic neural stem cells enhance neuronal differentiation and neurobehavioral recovery after experimental traumatic brain injury.
@@ -29247,14 +34212,14 @@
 **Authors:** Arruri V, Vemuganti R  
 **Journal:** Experimental neurology (2022)  
 **PMID:** 35259350  **DOI:** 10.1016/j.expneurol.2022.114032
-**Entities:** TBI  
+**Entities:** TBI, autophagy  
 **Abstract:** Autophagy is an evolutionarily conserved intracellular system that routes distinct cytoplasmic cargo to lysosomes for degradation and recycling. Accumulating evidence highlight the mechanisms of autop...
 
 ### Astrocytic IGF-1 and IGF-1R Orchestrate Mitophagy in Traumatic Brain Injury via Exosomal miR-let-7e.
 **Authors:** Dabin R, Wei C, Liang S, Ke C, Zhihan W et al.  
 **Journal:** Oxidative medicine and cellular longevity (2022)  
 **PMID:** 36062186  **DOI:** 10.1155/2022/3504279
-**Entities:** TBI, Alzheimer  
+**Entities:** TBI, Alzheimer, autophagy, mitophagy  
 **Abstract:** Defective brain hormonal signaling and autophagy have been associated with neurodegeneration after brain insults, characterized by neuronal loss and cognitive dysfunction. However, few studies have li...
 
 ### Repetitive mild traumatic brain injury impairs resting state fMRI connectivity and alters protein profile signaling networks
@@ -29408,7 +34373,7 @@
 **Authors:** Wu J, Vodovotz Y, Abdelhamid S, Guyette FX, Yaffe MB et al.  
 **Journal:** Cell reports. Medicine (2021)  
 **PMID:** 35028617  **DOI:** 10.1016/j.xcrm.2021.100478
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Trauma is a leading cause of death and morbidity worldwide. Here, we present the analysis of a longitudinal multi-omic dataset comprising clinical, cytokine, endotheliopathy biomarker, lipidome, metab...
 
 ### Fluid proteomics of CSF and serum reveal important neuroinflammatory proteins in blood-brain barrier disruption and outcome prediction following severe traumatic brain injury: a prospective, observational study.
@@ -29499,7 +34464,7 @@
 **Authors:** Bsat S, Chanbour H, Bsat A, Alomari S, Moussalem C et al.  
 **Journal:** Journal of integrative neuroscience (2021)  
 **PMID:** 34258951  **DOI:** 10.31083/j.jin2002052
-**Entities:** TBI  
+**Entities:** TBI, ubiquitin  
 **Abstract:** Most of the debilitating conditions following aneurysmal subarachnoid hemorrhage result from symptomatic cerebral vasospasm and delayed cerebral ischemia. Several scales are being used, but they still...
 
 ### Near Infrared Spectroscopy for High-Temporal Resolution Cerebral Physiome Characterization in TBI: A Narrative Review of Techniques, Applications, and Future Directions.
@@ -29513,7 +34478,7 @@
 **Authors:** Xu L, Sun H, Zhang Y, Guo Z, Xiao X et al.  
 **Journal:** Chinese neurosurgical journal (2021)  
 **PMID:** 33952343  **DOI:** 10.1186/s41016-021-00241-5
-**Entities:** tau, TBI, Alzheimer  
+**Entities:** tau, TBI, Alzheimer, TGM2  
 **Abstract:** BACKGROUND: The human brain is the most complex organ in the body, and it is important to have a better understanding of how the protein composition in the brain regions contributes to the pathogenesi...
 
 ### Valproic Acid Protects Against Acute Kidney Injury in Hemorrhage and Trauma.
@@ -29779,7 +34744,7 @@
 **Authors:** Hook V, Yoon M, Mosier C, Ito G, Podvin S et al.  
 **Journal:** Biochimica et biophysica acta. Proteins and proteomics (2020)  
 **PMID:** 32305689  **DOI:** 10.1016/j.bbapap.2020.140428
-**Entities:** TBI, Alzheimer  
+**Entities:** TBI, Alzheimer, lysosome  
 **Abstract:** Investigations of Alzheimer's disease (AD), traumatic brain injury (TBI), and related brain disorders have provided extensive evidence for involvement of cathepsin B, a lysosomal cysteine protease, in...
 
 ### Simultaneous Determination of Eight Urinary Metabolites by HPLC-MS/MS for Noninvasive Assessment of Traumatic Brain Injury.
@@ -29856,7 +34821,7 @@
 **Authors:** Jones JW, Sarkar C, Lipinski MM, Kane MA  
 **Journal:** Proteomics (2019)  
 **PMID:** 30790445  **DOI:** 10.1002/pmic.201800297
-**Entities:** TBI  
+**Entities:** TBI, lysosome  
 **Abstract:** The use of ultra performance liquid chromatography coupled to data independent tandem mass spectrometry with traveling wave ion mobility for detection and structural identification of ether-linked gly...
 
 ### Repeated mild traumatic brain injuries induce persistent changes in plasma protein and magnetic resonance imaging biomarkers in the rat.
@@ -29933,7 +34898,7 @@
 **Authors:** Kamnaksh A, Puhakka N, Ali I, Smith G, Aniceto R et al.  
 **Journal:** Epilepsy research (2019)  
 **PMID:** 30553097  **DOI:** 10.1016/j.eplepsyres.2018.11.009
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** The Epilepsy Bioinformatics Study for Antiepileptogenic Therapy (EpiBioS4Rx) is an international, multicenter, multidisciplinary study aimed at preventing epileptogenesis (EpiBioS4Rx: https://epibios....
 
 ### Analyzing Cerebrospinal Fluid Proteomes to Characterize Central Nervous System Disorders: A Highly Automated Mass Spectrometry-Based Pipeline for Biomarker Discovery.
@@ -30045,7 +35010,7 @@
 **Authors:** Anada RP, Wong KT, Jayapalan JJ, Hashim OH, Ganesan D  
 **Journal:** Electrophoresis (2018)  
 **PMID:** 29570807  **DOI:** 10.1002/elps.201700407
-**Entities:** TBI  
+**Entities:** TBI, LPS  
 **Abstract:** The Glasgow Coma Scale (GCS), which classifies patients into mild, moderate or severe traumatic brain injury (TBI), is a system used to prioritize treatment and prognosticate the severity of head inju...
 
 ### Potential Metabolomic Linkage in Blood between Parkinson's Disease and Traumatic Brain Injury.
@@ -30087,7 +35052,7 @@
 **Authors:** Song H, Fang S, Gao J, Wang J, Cao Z et al.  
 **Journal:** Journal of proteome research (2018)  
 **PMID:** 29215295  **DOI:** 10.1021/acs.jproteome.7b00618
-**Entities:** mTBI, TBI, cAMP  
+**Entities:** mTBI, TBI, cAMP, autophagy  
 **Abstract:** Traumatic brain injury (TBI), as a neurological injury, becomes a leading cause of disability and mortality due to lacking effective therapy. About 75% of TBI is mild traumatic brain injury (mTBI). Ho...
 
 ### Cross-talk between monocyte invasion and astrocyte proliferation regulates scarring in brain injury.
@@ -30255,7 +35220,7 @@
 **Authors:** Attilio PJ, Flora M, Kamnaksh A, Bradshaw DJ, Agoston D et al.  
 **Journal:** Oxidative medicine and cellular longevity (2017)  
 **PMID:** 28626499  **DOI:** 10.1155/2017/8398072
-**Entities:** ROS, GFAP, oxidative stress, TBI  
+**Entities:** ROS, GFAP, oxidative stress, TBI, rheumatoid arthritis  
 **Abstract:** Oxidative stress and calcium excitotoxicity are hallmarks of traumatic brain injury (TBI). While these early disruptions may be corrected over a relatively short period of time, long-lasting consequen...
 
 ### Altered metabolites of the rat hippocampus after mild and moderate traumatic brain injury - a combined in vivo and in vitro 1 H-MRS study.
@@ -30311,7 +35276,7 @@
 **Authors:** Kimball BA, Cohen AS, Gordon AR, Opiekun M, Martin T et al.  
 **Journal:** Chemical senses (2016)  
 **PMID:** 26926034  **DOI:** 10.1093/chemse/bjw014
-**Entities:** TBI  
+**Entities:** TBI, LPS  
 **Abstract:** Chemical signals arising from body secretions and excretions communicate information about health status as have been reported in a range of animal models of disease. A potential common pathway for di...
 
 ### Lipid peroxidation and tyrosine nitration in traumatic brain injury: Insights into secondary injury from redox proteomics.
@@ -30493,14 +35458,14 @@
 **Authors:** Lazarus RC, Buonora JE, Flora MN, Freedy JG, Holstein GR et al.  
 **Journal:** Frontiers in neurology (2015)  
 **PMID:** 26441823  **DOI:** 10.3389/fneur.2015.00204
-**Entities:** GFAP, TBI, Alzheimer  
+**Entities:** GFAP, TBI, Alzheimer, rheumatoid arthritis  
 **Abstract:** Protein citrullination is a calcium-driven post-translational modification proposed to play a causative role in the neurodegenerative disorders of Alzheimer's disease, multiple sclerosis (MS), and pri...
 
 ### Characterization of traumatic brain injury in human brains reveals distinct cellular and molecular changes in contusion and pericontusion.
 **Authors:** Harish G, Mahadevan A, Pruthi N, Sreenivasamurthy SK, Puttamallesh VN et al.  
 **Journal:** Journal of neurochemistry (2015)  
 **PMID:** 25712633  **DOI:** 10.1111/jnc.13082
-**Entities:** neuroinflammation, oxidative stress, TBI, glutathione  
+**Entities:** neuroinflammation, oxidative stress, TBI, glutathione, neurogenesis  
 **Abstract:** Traumatic brain injury (TBI) contributes to fatalities and neurological disabilities worldwide. While primary injury causes immediate damage, secondary events contribute to long-term neurological defe...
 
 ### Proteomics of Cerebrospinal Fluid: Throughput and Robustness Using a Scalable Automated Analysis Pipeline for Biomarker Discovery.
@@ -30584,7 +35549,7 @@
 **Authors:** Wu CC, Tsai TH, Chang C, Lee TT, Lin C et al.  
 **Journal:** PloS one (2014)  
 **PMID:** 24926785  **DOI:** 10.1371/journal.pone.0097902
-**Entities:** TBI  
+**Entities:** TBI, neurogenesis  
 **Abstract:** Upon injury, the direct damage and the subsequent secondary injury in the brain often result in chronic neurological disorders. Due to multifactorial nature of secondary injury and subsequent complex ...
 
 ### Serum amyloid A is increased in children with abusive head trauma: a gel-based proteomic analysis.
@@ -30633,7 +35598,7 @@
 **Authors:** Sun D, McGinn M, Hankins JE, Mays KM, Rolfe A et al.  
 **Journal:** Frontiers in aging neuroscience (2013)  
 **PMID:** 24385964  **DOI:** 10.3389/fnagi.2013.00095
-**Entities:** TBI, aging  
+**Entities:** TBI, aging, neurogenesis  
 **Abstract:** The elderly are among the most vulnerable to traumatic brain injury (TBI) with poor functional outcomes and impaired cognitive recovery. Of the pathological changes that occur following TBI, apoptosis...
 
 ### Detection of structural and metabolic changes in traumatically injured hippocampus by quantitative differential proteomics.
@@ -30689,7 +35654,7 @@
 **Authors:** Raad M, El Tal T, Gul R, Mondello S, Zhang Z et al.  
 **Journal:** Electrophoresis (2012)  
 **PMID:** 23161464  **DOI:** 10.1002/elps.201200470
-**Entities:** TBI, Alzheimer, FASUDIL  
+**Entities:** TBI, Alzheimer, FASUDIL, neurogenesis  
 **Abstract:** Several common degenerative mechanisms and mediators underlying the neuronal injury pathways characterize several neurodegenerative diseases including Alzheimer's, Parkinson's, and Huntington's diseas...
 
 ### Acute minocycline treatment mitigates the symptoms of mild blast-induced traumatic brain injury.
@@ -30710,7 +35675,7 @@
 **Authors:** Boutté AM, Yao C, Kobeissy F, May Lu XC, Zhang Z et al.  
 **Journal:** Electrophoresis (2012)  
 **PMID:** 23161467  **DOI:** 10.1002/elps.201200196
-**Entities:** UCH-L1, TBI  
+**Entities:** UCH-L1, TBI, ubiquitin  
 **Abstract:** Proteomics and systems biology have significantly contributed to biomarker discovery in the field of brain injury. This study utilized 2D-DIGE-PMF-MS as a preliminary screen to detect biomarkers in a ...
 
 ### Identification of plasma biomarkers of TBI outcome using proteomic approaches in an APOE mouse model.

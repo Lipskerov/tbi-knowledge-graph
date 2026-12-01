@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 4442,
+  "n_papers": 5150,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -60,39 +60,47 @@
         "entities": "aging"
       },
       {
-        "pmid": "42661704",
-        "title": "Editorial: Exploring miRNA roles in neuroinflammation and brain aging: mechanisms and therapeutic potential.",
-        "authors": "Fukuchi KI, Yang J, Williams J",
-        "year": 2026,
-        "journal": "Frontiers in immunology",
-        "entities": null
-      },
-      {
-        "pmid": "42654174",
-        "title": "Food-Derived Omega-3 Fatty Acids and Cognitive Aging: Integrating Nutritional Neuroscience and Geroscience.",
-        "authors": "M\u00f3zes N, Lip\u00e9cz \u00c1, Cs\u00edp\u0151 T, Fazekas-Pongor V, Major D et al.",
-        "year": 2026,
-        "journal": "Nutrients",
-        "entities": "ROS, neuroinflammation, oxidative stress, Alzheimer, aging"
-      },
-      {
-        "pmid": "42650840",
-        "title": "Polycomb Repressive Complex 2 (PRC2): A Context-Dependent Epigenetic Regulator of Brain Aging.",
-        "authors": "Katsianou MA, Vetsika EK, Markouli M, Piperi C, Gargalionis AN",
+        "pmid": "43089951",
+        "title": "Single-Cell and Spatial Transcriptomic Perspectives on Brain Ageing and Alzheimer Disease Neuroinflammation: Shared Programs and Disease-Related Reorganization.",
+        "authors": "Guan J, Li X, Huang L",
         "year": 2026,
         "journal": "Biomolecules",
+        "entities": "tau, neuroinflammation, Alzheimer, MBP, aging"
+      },
+      {
+        "pmid": "43079928",
+        "title": "Cognitive, imaging, and proteomic signatures of MRI-based brain aging in the Chariot Pro Study.",
+        "authors": "Korologou-Linden R, Kang S, Han J, Ford J, Alexopoulou Z et al.",
+        "year": 2026,
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
         "entities": "Alzheimer, aging"
       },
       {
-        "pmid": "42640575",
-        "title": "Central Sensitization and Cognitive Vulnerability: A Neurobiological Framework for CNS Resilience and Brain Aging.",
-        "authors": "Hackshaw KV",
+        "pmid": "43030267",
+        "title": "Mapping the Oral-Nutrition-Brain Axis in Aging: A Scoping Review of Evidence Linking Oral Health, Nutrition, and Cognitive Outcomes.",
+        "authors": "Chamut S, Nowak H, Dadras S, Kumari R, Castrej\u00f3n-P\u00e9rez RC et al.",
         "year": 2026,
-        "journal": "Pain medicine (Malden, Mass.)",
+        "journal": "Nutrients",
+        "entities": "aging"
+      },
+      {
+        "pmid": "43022635",
+        "title": "Neurovascular-immune-clearance remodeling in brain aging.",
+        "authors": "Liu Y, Yang R, Chang H",
+        "year": 2026,
+        "journal": "Frontiers in immunology",
         "entities": "Alzheimer, aging"
       }
     ],
     "exosomal_rna": [
+      {
+        "pmid": "42716132",
+        "title": "Astragalus membranaceus-derived exosomes alleviate traumatic brain injury by inhibiting SERPINE1/HIF-1\u03b1/NLRP3-mediated pyroptosis.",
+        "authors": "Lyu J, Sun P, Liao Z, Li C",
+        "year": 2027,
+        "journal": "Behavioural brain research",
+        "entities": "IL-1\u03b2, BBB, TBI"
+      },
       {
         "pmid": "biorxiv:10.1101/2025.08.15.670511",
         "title": "Visualizing and Quantifying microRNA Induced DNA Origami Separation at the Nanoscale",
@@ -100,6 +108,38 @@
         "year": 2026,
         "journal": "bioRxiv",
         "entities": null
+      },
+      {
+        "pmid": "43091851",
+        "title": "Urinary Biomarkers in Traumatic Brain Injury: A Systematic Review.",
+        "authors": "Ding X, Deng Y, Gao G, Wu L",
+        "year": 2026,
+        "journal": "International journal of molecular sciences",
+        "entities": "S100B, mTBI, TBI"
+      },
+      {
+        "pmid": "42975241",
+        "title": "Exosomes in Traumatic Brain Injury: From Secondary Injury Mechanisms to Cell-Free Neurorepair.",
+        "authors": "Gu G, Tang H, Fan H",
+        "year": 2026,
+        "journal": "Brain and behavior",
+        "entities": "neuroinflammation, BBB, TBI"
+      },
+      {
+        "pmid": "42928551",
+        "title": "Epigenetics in Traumatic Brain Injury.",
+        "authors": "Doumit M, Liu Q, Pulliam AN, Hammamieh R, Wang KK et al.",
+        "year": 2026,
+        "journal": "Journal of neurotrauma",
+        "entities": "TBI"
+      },
+      {
+        "pmid": "42800508",
+        "title": "[Blood biomarkers of mild traumatic brain injury in 2026].",
+        "authors": "Sapin V",
+        "year": 2026,
+        "journal": "Annales pharmaceutiques francaises",
+        "entities": "GFAP, S100B, IL-6, mTBI, TBI, ubiquitin"
       },
       {
         "pmid": "42646564",
@@ -132,46 +172,6 @@
         "year": 2026,
         "journal": "Frontiers in neuroscience",
         "entities": "TBI"
-      },
-      {
-        "pmid": "42530052",
-        "title": "Neurotrophic Factors in Stroke, Traumatic Brain Injury, and Neurodegeneration: A Convergent Pathophysiological and Translational Perspective.",
-        "authors": "Shcheblykina OV, Kostina DA, Pokrovskii MV, Korokin MV",
-        "year": 2026,
-        "journal": "Journal of integrative neuroscience",
-        "entities": "ROS, BDNF, neuroinflammation, oxidative stress, BBB, TBI, Alzheimer"
-      },
-      {
-        "pmid": "42421562",
-        "title": "Cannabidiol alleviates ferroptosis after traumatic brain injury via the miR3203p/Negr1/ERK signaling axis.",
-        "authors": "Li J, Cao Y, Ling T, Luo X, Li H et al.",
-        "year": 2026,
-        "journal": "Acta biochimica et biophysica Sinica",
-        "entities": "TBI"
-      },
-      {
-        "pmid": "42303152",
-        "title": "Comprehensive analysis of brain tissue transcriptome and serum miRNA reveals molecular signatures of cognitive impairment after traumatic brain injury.",
-        "authors": "Ou Z, Tan T, Liang F",
-        "year": 2026,
-        "journal": "Brain research",
-        "entities": "TNF-\u03b1, TBI"
-      },
-      {
-        "pmid": "42274834",
-        "title": "Serum miR-197-3p as a diagnostic and prognostic biomarker in traumatic brain injury: involvement in MyD88-dependent microglial polarization.",
-        "authors": "Xu Y, Tian Y, Wang L, Du Z",
-        "year": 2026,
-        "journal": "Molecular and cellular biochemistry",
-        "entities": "neuroinflammation, TBI"
-      },
-      {
-        "pmid": "42239156",
-        "title": "Microglia modulate concussion biomarkers and cognitive recovery in male mice.",
-        "authors": "Anderson ED, Augustin DV, Georges AP, Kim T, Issadore DA et al.",
-        "year": 2026,
-        "journal": "bioRxiv : the preprint server for biology",
-        "entities": "neuroinflammation, mTBI, TBI, AMPA receptor"
       }
     ],
     "gfap_uchl1": [
@@ -192,12 +192,44 @@
         "entities": "TBI, dopamine"
       },
       {
+        "pmid": "42903416",
+        "title": "Post-traumatic cognitive decline and neurodegenerative disease: a narrative review and proposed framework for etiologic assessment.",
+        "authors": "Park JJ, Chung SY, Kim SM, Yoo HD",
+        "year": 2026,
+        "journal": "Frontiers in neurology",
+        "entities": "GFAP, NfL, tau, neuroinflammation, TBI, Alzheimer"
+      },
+      {
+        "pmid": "42822098",
+        "title": "Clinical Utility of Structural Blood-Based Biomarkers in Pediatric Traumatic Brain Injury: A Focused Review of Glial Fibrillary Acidic Protein, Ubiquitin C-Terminal Hydrolase L1, and S100 Calcium-Binding Protein B.",
+        "authors": "Fu AY, Elguindy MM, Tang-Tan A, Caldwell DJ, Letchuman V et al.",
+        "year": 2026,
+        "journal": "Pediatric neurology",
+        "entities": "GFAP, UCH-L1, TBI, ubiquitin"
+      },
+      {
+        "pmid": "42746312",
+        "title": "Whole-blood point-of-care glial fibrillary acidic protein and ubiquitin C-terminal hydrolase L1 biomarkers after traumatic brain injury in the US: a prospective diagnostic prediction of intracranial injury on head CT.",
+        "authors": "Puccio AM, McCrea MA, Okonkwo DO, Pradhan-Bhatt S, Curley K et al.",
+        "year": 2026,
+        "journal": "Lancet regional health. Americas",
+        "entities": "GFAP, UCH-L1, TBI, ubiquitin"
+      },
+      {
+        "pmid": "42733982",
+        "title": "Research Progress of Traumatic Brain Injury and Its Related Markers.",
+        "authors": "Zhou Y, Lu X, Bu Z, Wang K, Yang P et al.",
+        "year": 2026,
+        "journal": "Clinical laboratory",
+        "entities": "GFAP, UCH-L1, NfL, tau, TBI, Alzheimer"
+      },
+      {
         "pmid": "42676354",
         "title": "Nanomaterial-enhanced biosensors for traumatic brain injury biomarker detection: a review of analytical performance, machine learning integration, clinical validation, and point-of-care translation.",
         "authors": "Wekalao J, Topisia T",
         "year": 2026,
         "journal": "Frontiers in neurology",
-        "entities": "GFAP, UCH-L1, S100B, NfL, TBI"
+        "entities": "GFAP, UCH-L1, S100B, NfL, TBI, ubiquitin"
       },
       {
         "pmid": "42642675",
@@ -205,7 +237,7 @@
         "authors": "Papini MG, Thorne J, Gozt AK, Avila ANC, Ellery CS et al.",
         "year": 2026,
         "journal": "Journal of neurology",
-        "entities": "GFAP, NfL, tau, mTBI, TBI"
+        "entities": "GFAP, NfL, tau, mTBI, TBI, ubiquitin"
       },
       {
         "pmid": "42610888",
@@ -221,39 +253,171 @@
         "authors": "Milevoj Kop\u010dinovi\u0107 L, Di Resta C, Stankovi\u0107 S, Ladang A, Chiollaz AC et al.",
         "year": 2026,
         "journal": "Critical reviews in clinical laboratory sciences",
-        "entities": "GFAP, UCH-L1, S100B, NfL, mTBI, TBI, NSE"
+        "entities": "GFAP, UCH-L1, S100B, NfL, mTBI, TBI, NSE, ubiquitin"
+      }
+    ],
+    "histone_serotonylation": [
+      {
+        "pmid": "43099144",
+        "title": "Tissue stiffening induces histone serotonylation and primes migratory cell states in vivo.",
+        "authors": "Saraiva JE, Wei X, Espina JA, Ribeiro M, Ramos AP et al.",
+        "year": 2026,
+        "journal": "Nature cell biology",
+        "entities": "serotonylation, TGM2, H3Q5ser, serotonin"
       },
       {
-        "pmid": "42535238",
-        "title": "Clinical Effectiveness of a Blood-Based Biomarker in Patients with Mild Traumatic Brain Injury.",
-        "authors": "Laovanantaphun K, Musikatavorn K, Bunyaratavej K",
+        "pmid": "43006913",
+        "title": "Epigenome, Microbiome, and Metabolites: Unraveling the Complex Pathogenesis of Celiac Disease.",
+        "authors": "Atoom AM, Allela OQB, Nayak PP, Arora V, Singla S et al.",
         "year": 2026,
-        "journal": "Asian journal of neurosurgery",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
+        "journal": "Cell biology international",
+        "entities": "TGM2"
       },
       {
-        "pmid": "42475131",
-        "title": "[Mild Traumatic Brain Injury: National Consensus Clinical Recommendations].",
-        "authors": "Ferreira F, Lopes A, Freitas C, Domingues C, Silva H et al.",
+        "pmid": "42996063",
+        "title": "Transglutaminase 3 is a Histone Monoaminylation Writer.",
+        "authors": "Ritsema Y, Li H, Ma X, Leaman AA, Zheng Q",
         "year": 2026,
-        "journal": "Acta medica portuguesa",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
+        "journal": "bioRxiv : the preprint server for biology",
+        "entities": "serotonylation, dopaminylation, H3Q5ser, H3Q5dop, H3Q5his, monoaminylation"
       },
       {
-        "pmid": "42405663",
-        "title": "Diagnostic Value of Neurofilament Light Chain and Glial Fibrillary Acidic Protein in Differentiating Primary From Serious Secondary Headache.",
-        "authors": "Camerin SJ, Atila C, Blum CA, Sandgren S, Maleska A et al.",
+        "pmid": "42968083",
+        "title": "The serotonin axis in cancer: metabolism, epigenetics, and immune regulation.",
+        "authors": "Zhu J, Bai J, An L, Zhang C",
         "year": 2026,
-        "journal": "European journal of neurology",
-        "entities": "GFAP, NfL"
+        "journal": "Molecular cancer",
+        "entities": "serotonylation, H3Q5ser, serotonin"
       },
       {
-        "pmid": "42399783",
-        "title": "Consensus statements for the diagnosis of mild traumatic brain injury and clinical integration of blood-based biomarkers in the Asia-Pacific region: a modified Delphi study.",
-        "authors": "Kuan WS, Veerasarn K, Joseph M, Musikatavorn K, Chung K et al.",
+        "pmid": "42864905",
+        "title": "Melatonin Suppresses Colorectal Cancer Alongside Coordinated Changes in H3K4me3Q5ser and m6A Modifications.",
+        "authors": "Zhang W, Yuan L, Yu D, Qi S, Liu C et al.",
         "year": 2026,
-        "journal": "International journal of emergency medicine",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
+        "journal": "Journal of pineal research",
+        "entities": "melatonin, serotonylation, TGM2, H3Q5ser, H3K4me3Q5ser"
+      },
+      {
+        "pmid": "42818218",
+        "title": "KMT2E recruitment by H3 serotonylation regulates neurodevelopmental chromatin dynamics.",
+        "authors": "O'Chan JC, Weekley BH, Yang C, Chen M, Cunningham AM et al.",
+        "year": 2026,
+        "journal": "bioRxiv : the preprint server for biology",
+        "entities": "serotonylation, H3Q5ser, KMT2E"
+      },
+      {
+        "pmid": "42653077",
+        "title": "Mating-Induced Behavioral Changes in Female Drosophila Are Modulated by Serotonin.",
+        "authors": "Guerra-Ayala S, Cort\u00e9s-Henott A, Amado-Hinojosa P, Gonz\u00e1lez-Teuber M, Gajardo I et al.",
+        "year": 2026,
+        "journal": "International journal of molecular sciences",
+        "entities": "serotonin"
+      },
+      {
+        "pmid": "42606390",
+        "title": "FBXO6 ubiquitinates MAOA to promote monoamine neurotransmitter accumulation and tumor growth in HCC.",
+        "authors": "Li C, Zhang Y, Lin XT, Zhang J, Zhang LD et al.",
+        "year": 2026,
+        "journal": "Journal of molecular cell biology",
+        "entities": "dopamine, mTOR, ubiquitin, serotonylation, TGM2, dopaminylation, H3Q5ser, H3Q5dop, monoaminylation, serotonin"
+      },
+      {
+        "pmid": "42584645",
+        "title": "Chemical Proteomic Profiling of the Histaminylation Proteome in Cancer Cells Unveils Uncharted Epigenetic Marks on Core Histones.",
+        "authors": "Ma X, Leaman AA, Lin Z, Li H, Cai Z et al.",
+        "year": 2026,
+        "journal": "Journal of the American Chemical Society",
+        "entities": "TGM2, H3Q5his"
+      },
+      {
+        "pmid": "42533042",
+        "title": "Platelet-derived serotonin epigenetically programs macrophage alternative activation to orchestrate type 2 airway inflammation.",
+        "authors": "Tang R, Xia G, Zhu Y, Shen J, Liu Z et al.",
+        "year": 2026,
+        "journal": "Cellular & molecular immunology",
+        "entities": "TGM2, serotonin"
+      }
+    ],
+    "lupus_biomarkers": [
+      {
+        "pmid": "43038752",
+        "title": "Exploring the NETosis-associated immune microenvironment in lupus nephritis: Identification of hub genes, molecular subtypes, and potential diagnostic biomarkers.",
+        "authors": "Chen S, Wang L, Chen T, Pan P, Tang Y et al.",
+        "year": 2026,
+        "journal": "Biochemical and biophysical research communications",
+        "entities": "ROS, SLE, TLR"
+      },
+      {
+        "pmid": "42988976",
+        "title": "ISG15 links type I interferon pathway to cardiovascular risk in systemic lupus erythematosus.",
+        "authors": "Wang C, Liu X, Fu X, Yu X, Li M et al.",
+        "year": 2026,
+        "journal": "Clinical and experimental medicine",
+        "entities": "SLE, interferon-alpha"
+      },
+      {
+        "pmid": "42973874",
+        "title": "Molecular endotyping in systemic lupus erythematosus: an integrative framework toward precision therapy.",
+        "authors": "Terajima Y, Matsumoto Y, Nawachi S, Asano Y, Hayashi K et al.",
+        "year": 2026,
+        "journal": "Frontiers in immunology",
+        "entities": "SLE, anti-dsDNA"
+      },
+      {
+        "pmid": "42743348",
+        "title": "Type I interferon signature strength correlates with alloimmunization-associated transcriptomic programs in systemic lupus erythematosus: A multi-cohort analysis.",
+        "authors": "Yoo J",
+        "year": 2026,
+        "journal": "PloS one",
+        "entities": "SLE, interferon-alpha"
+      },
+      {
+        "pmid": "42717737",
+        "title": "The Multi-Omics Landscape of Enzymatic Alterations in Systemic Lupus Erythematosus.",
+        "authors": "Zhou L, Zhang Q, Zhang W, Dai Y",
+        "year": 2026,
+        "journal": "Proteomics. Clinical applications",
+        "entities": "SLE"
+      },
+      {
+        "pmid": "42715859",
+        "title": "Disease-activity-linked complement-coagulation interactions and persistent platelet activation in treatment-na\u00efve systemic lupus erythematosus.",
+        "authors": "Larsen ML, Demir F, Langkilde HZ, Linge P, Grenmyr E et al.",
+        "year": 2026,
+        "journal": "Journal of autoimmunity",
+        "entities": "SLE"
+      },
+      {
+        "pmid": "42678612",
+        "title": "Role of IFIT1 and IFIT3 in systemic lupus erythematosus: modeling a diagnosis and exploring immune regulation.",
+        "authors": "Huang L, Shi J",
+        "year": 2026,
+        "journal": "Clinical and experimental medicine",
+        "entities": "SLE"
+      },
+      {
+        "pmid": "42674558",
+        "title": "Peripheral Blood Neutrophil-to-Lymphocyte Ratio Combined With Fibrinogen-to-Albumin Ratio Assists in Identifying Systemic Lupus Erythematosus Activity and Lupus Nephritis.",
+        "authors": "Wang S, Xue Y, Zhou L",
+        "year": 2026,
+        "journal": "APMIS : acta pathologica, microbiologica, et immunologica Scandinavica",
+        "entities": "SLE, anti-dsDNA"
+      },
+      {
+        "pmid": "42669218",
+        "title": "Unveiling the role of abnormal copper metabolism in systemic lupus erythematosus.",
+        "authors": "Chen Z, Yan S, Deng C, Wang W, Guo Y et al.",
+        "year": 2026,
+        "journal": "Journal of autoimmunity",
+        "entities": "SLE, MRL/lpr"
+      },
+      {
+        "pmid": "42656727",
+        "title": "T cell, M2 macrophage infiltration and collagen, fibronectin, VCAM-1 expression portend poor outcome in lupus nephritis.",
+        "authors": "Tay SH, Louis Sam Titus ASC, Maruvada V, Lee BTK, Chan GC et al.",
+        "year": 2026,
+        "journal": "Frontiers in immunology",
+        "entities": "SLE"
       }
     ],
     "nfl_tau": [
@@ -272,6 +436,14 @@
         "year": 2026,
         "journal": "bioRxiv",
         "entities": "tau, p-tau, Alzheimer"
+      },
+      {
+        "pmid": "43056193",
+        "title": "Sport-related concussion.",
+        "authors": "Kaluskov\u00e1 I, Hon P, Voln\u00fd O",
+        "year": 2026,
+        "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+        "entities": "GFAP, UCH-L1, NfL, tau, mTBI"
       },
       {
         "pmid": "42491719",
@@ -303,7 +475,7 @@
         "authors": "Croghan AE, Churchill R, Brett BL, Huber DL, Harezlak J et al.",
         "year": 2026,
         "journal": "Sports medicine (Auckland, N.Z.)",
-        "entities": "GFAP, UCH-L1, NfL, tau, IL-6, TNF-\u03b1, mTBI"
+        "entities": "GFAP, UCH-L1, NfL, tau, IL-6, TNF-\u03b1, mTBI, ubiquitin"
       },
       {
         "pmid": "42341996",
@@ -328,17 +500,49 @@
         "year": 2026,
         "journal": "Seminars in pediatric neurology",
         "entities": "GFAP, UCH-L1, S100B, NfL, tau, mTBI"
-      },
-      {
-        "pmid": "42208993",
-        "title": "TACKLE concussion study: an observational study of post-concussion biomarker and neuroimaging progression in adolescent male school sports-related concussion.",
-        "authors": "To XV, Robinson B, Mitchell G, McDonald W, Cumming P et al.",
-        "year": 2026,
-        "journal": "BMJ open",
-        "entities": "NfL, tau, mTBI, TBI"
       }
     ],
     "nqo2": [
+      {
+        "pmid": "43103014",
+        "title": "Discovery of new 3-arylidene-2-oxindoles with anti-inflammatory and antiglaucoma properties.",
+        "authors": "Bezsonova EN, Shatrov TD, Korolyov ED, Babkov DA, Danilov RD et al.",
+        "year": 2026,
+        "journal": "Bioorganic chemistry",
+        "entities": "NQO2, melatonin, MT3"
+      },
+      {
+        "pmid": "42975153",
+        "title": "Quinone Reductase 2 Dimerization is Dynamically Driven by Ligand Binding.",
+        "authors": "Miller M, Loewenthal D, Kukura P, Gould N",
+        "year": 2026,
+        "journal": "Biochemistry",
+        "entities": "NQO2, FAD"
+      },
+      {
+        "pmid": "42935200",
+        "title": "[Screening and in vivo validation of key targets for triclosan-associated intervertebral disc degeneration].",
+        "authors": "Jiang A, Qin B, Li G, Liu J, Muhammad Y et al.",
+        "year": 2026,
+        "journal": "Zhong nan da xue xue bao. Yi xue ban = Journal of Central South University. Medical sciences",
+        "entities": "NQO2"
+      },
+      {
+        "pmid": "42913253",
+        "title": "Near-infrared pre-irradiation is associated with a distinct transcriptional signature in rat gastric irreversible electroporation: an exploratory genome-wide analysis.",
+        "authors": "Jeon HJ, Kim HB, Choi HS, Lee JM, Kim ES et al.",
+        "year": 2026,
+        "journal": "Bioelectrochemistry (Amsterdam, Netherlands)",
+        "entities": "NQO2, Nrf2"
+      },
+      {
+        "pmid": "42908879",
+        "title": "Whole genome sequencing identifies genetic variants associated with senescence-accelerated phenotype of OXYS rats.",
+        "authors": "Petrova VM, Protasova MS, Manakhov AD, Stefanova NA, Kolosova NG et al.",
+        "year": 2026,
+        "journal": "Vavilovskii zhurnal genetiki i selektsii",
+        "entities": "NQO2, ROS, oxidative stress, Alzheimer, aging, neurogenesis"
+      },
       {
         "pmid": "42617972",
         "title": "The \u03b2-Carboline Derivative Carbacetam Attenuates Mortality and Neuroendocrine Dysfunction in a Rodent Model of Traumatic Brain Injury: A Multi-Target Pharmacological and Molecular Docking Study.",
@@ -378,46 +582,6 @@
         "year": 2026,
         "journal": "Frontiers in plant science",
         "entities": null
-      },
-      {
-        "pmid": "42362189",
-        "title": "Proteome profiling reveals NQO2 activity contributing to proteasome inhibitor resistance in multiple myeloma cell lines.",
-        "authors": "Lee CY, Han S, Haertle L, Munawar U, Vogt C et al.",
-        "year": 2026,
-        "journal": "Molecular & cellular proteomics : MCP",
-        "entities": "NQO2, NQO1, imatinib"
-      },
-      {
-        "pmid": "42285256",
-        "title": "Identification of ubiquitination-related biomarkers in osteoarthritis: combining transcriptome and Mendelian randomization analysis.",
-        "authors": "Yin H, Mei Y, Du J, Xiao L, Bian S",
-        "year": 2026,
-        "journal": "SLAS technology",
-        "entities": "NQO2"
-      },
-      {
-        "pmid": "42180593",
-        "title": "Regioselective triclocarban-catalyzed synthesis of spiroindeno- and spirooxindolo-pyrrolizidines with apoptosis induction in MCF-7 cells.",
-        "authors": "Rukyanaik V, Pradhan S, Godugu C, Tothadi S, Krishna KR et al.",
-        "year": 2026,
-        "journal": "RSC medicinal chemistry",
-        "entities": null
-      },
-      {
-        "pmid": "41890023",
-        "title": "Quinone reductase 2 reads H3 serotonylation to support neuronal maturation.",
-        "authors": "Chen M, Yang C, Li X, Kong L, Weekley BH et al.",
-        "year": 2026,
-        "journal": "bioRxiv : the preprint server for biology",
-        "entities": "NQO2"
-      },
-      {
-        "pmid": "41884841",
-        "title": "Comprehensive methylome and transcriptome profiling reveals specific biomarkers for bovine viral diarrhea virus persistent infection in calves.",
-        "authors": "Wang J, Chen S, Lai W, Feng X, Zhao Q et al.",
-        "year": 2026,
-        "journal": "Frontiers in immunology",
-        "entities": "NQO2, IL-1\u03b2"
       }
     ],
     "ppcs_prognosis": [
@@ -435,7 +599,7 @@
         "authors": "Gill J, Lim A, Dennis E, Bickart K, Yun S et al.",
         "year": 2026,
         "journal": "Frontiers in neurology",
-        "entities": "GFAP, UCH-L1, NfL, tau, p-tau, TNF-\u03b1, mTBI, PPCS, Olink, Quanterix"
+        "entities": "GFAP, UCH-L1, NfL, tau, p-tau, TNF-\u03b1, mTBI, PPCS, Olink, Quanterix, ubiquitin"
       },
       {
         "pmid": "42435097",
@@ -478,6 +642,14 @@
         "entities": "mTBI"
       },
       {
+        "pmid": "42158004",
+        "title": "The performance ceiling: why clinical data is insufficient for precision prognosis in concussion.",
+        "authors": "Napora Z, Griffith O, Slobounov S",
+        "year": 2026,
+        "journal": "Frontiers in neurology",
+        "entities": "mTBI, PPCS"
+      },
+      {
         "pmid": "42019192",
         "title": "Feasibility and preliminary efficacy of telehealth interdisciplinary rehabilitation for concussion recovery: a single-case experimental design.",
         "authors": "Macheras S, Ponsford J, Peverill T, Davies K, Brusco N et al.",
@@ -492,14 +664,16 @@
         "year": 2026,
         "journal": "Brain injury",
         "entities": "mTBI, PPCS"
-      },
+      }
+    ],
+    "qr2_autoimmune": [
       {
-        "pmid": "42003267",
-        "title": "Effects of cognitive-vocational rehabilitation on post-concussion symptoms and emotional distress: a secondary RCT analysis.",
-        "authors": "Andelic N, Lu J, Fure SCR, Brunborg C, L\u00f8vstad M et al.",
+        "pmid": "42756821",
+        "title": "Integrative multi-omics analysis prioritizes compartment-specific candidate targets of gut microbiota metabolites in diabetic kidney disease.",
+        "authors": "Xie F, He X, Chen W, Li J, Lin S et al.",
         "year": 2026,
-        "journal": "Brain injury",
-        "entities": "tau, mTBI, TBI, PPCS"
+        "journal": "Frontiers in immunology",
+        "entities": "NQO2"
       }
     ],
     "qr2_inhibitors": [
@@ -517,7 +691,7 @@
         "authors": "Hollingsworth, L. R.; Veeraraghavan, P.; Paulo, J. A.; Harper, J. W.",
         "year": 2024,
         "journal": "bioRxiv",
-        "entities": null
+        "entities": "neurogenesis"
       },
       {
         "pmid": "biorxiv:10.1101/2024.02.27.24303421",
@@ -546,6 +720,46 @@
     ],
     "tbi_mild_blood": [
       {
+        "pmid": "43054943",
+        "title": "Multimodal brain imaging of mild traumatic brain injuries in athletes: a systematic review with narrative synthesis.",
+        "authors": "Bergauer AE, Richlan F",
+        "year": 2026,
+        "journal": "Frontiers in neurology",
+        "entities": "mTBI, TBI"
+      },
+      {
+        "pmid": "43002187",
+        "title": "Initial management of mild traumatic brain injury in emergency departments and walk-in clinics in Argentina. Proposal by the Emergency Council of the Argentine Medical Society (SAM) and the Argentine Scientific Society of Emergency Medicine (SCEA).",
+        "authors": "Valdez P, Savia A, Aguilar L",
+        "year": 2026,
+        "journal": "Medicina",
+        "entities": "mTBI, TBI"
+      },
+      {
+        "pmid": "43000583",
+        "title": "Development and validation of an adjunctive diagnostic tool for Canadian CT head rule-positive patients: a pilot study.",
+        "authors": "Lampros M, Symeou S, Vlachodimitropoulou L, Alexiou G, Voulgaris S",
+        "year": 2026,
+        "journal": "Neurosurgical review",
+        "entities": "mTBI, TBI"
+      },
+      {
+        "pmid": "42851541",
+        "title": "Circulating oligodendrocyte-derived extracellular vesicle surface markers in athletes exposed to repetitive head impacts: an exploratory study.",
+        "authors": "Mitsuhashi M, Sun H, Xing L, Hirata A, Oguma Y et al.",
+        "year": 2026,
+        "journal": "Frontiers in neurology",
+        "entities": "IL-1\u03b2, neuroinflammation, mTBI, MBP"
+      },
+      {
+        "pmid": "42791438",
+        "title": "Determining Acute-Phase Biomarkers for Mild Traumatic Brain Injury Through Exploratory Data Analysis: A Preliminary Report.",
+        "authors": "de Barros JLVM, de Freitas Cardoso MG, de Souza Almeida DE, da Silva AS, Machado CA et al.",
+        "year": 2026,
+        "journal": "Molecular neurobiology",
+        "entities": "S100B, BDNF, IL-1\u03b2, mTBI, TBI"
+      },
+      {
         "pmid": "42665398",
         "title": "Predictors of Intracranial Hemorrhage on Initial Head Computed Tomography After Mild Traumatic Brain Injury.",
         "authors": "Lin CY, Hsieh MH, Yen TL, Liu CC, Hsieh CT",
@@ -554,12 +768,20 @@
         "entities": "mTBI, TBI, aging"
       },
       {
+        "pmid": "42628123",
+        "title": "Clinical course of mild traumatic brain injury in polytrauma patients admitted to intensive care.",
+        "authors": "El Bendary Y, Hounkonnou C, Jeantrelle C, Moyer JD, Iakovlev G et al.",
+        "year": 2026,
+        "journal": "Journal of neurosurgery",
+        "entities": "mTBI, TBI"
+      },
+      {
         "pmid": "42599452",
         "title": "Impact of routine use of the GFAP and UCH-L1 TBI blood test for management of mild TBI on patient care in a European emergency department.",
         "authors": "Br\u00fcning-Wolter F, Wolff N, Schrader M, Musaelyan K, Chandran R et al.",
         "year": 2026,
         "journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
+        "entities": "GFAP, UCH-L1, mTBI, TBI, ubiquitin"
       },
       {
         "pmid": "42592764",
@@ -576,218 +798,170 @@
         "year": 2026,
         "journal": "Surgical neurology international",
         "entities": "mTBI, TBI"
-      },
-      {
-        "pmid": "42517055",
-        "title": "Association between early cognitive rehabilitation and long-term cognitive recovery in patients with mild traumatic brain injury: a retrospective cohort study.",
-        "authors": "Ren Y, Wu H, Lu Y, Zeng Q, Su Q",
-        "year": 2026,
-        "journal": "Frontiers in human neuroscience",
-        "entities": "GFAP, NfL, IL-6, mTBI, TBI, GOS-E"
-      },
-      {
-        "pmid": "42489732",
-        "title": "Acute-on-chronic versus isolated acute subdural hematoma in complicated mild traumatic brain injury: association with radiological mass effect markers in a multicenter cohort.",
-        "authors": "Cromb\u00e9 A, Benhamed A, Seux M, Frassin L, Matichard R et al.",
-        "year": 2026,
-        "journal": "European journal of trauma and emergency surgery : official publication of the European Trauma Society",
-        "entities": "mTBI, TBI, Alzheimer"
-      },
-      {
-        "pmid": "42474046",
-        "title": "Diagnostic Accuracy and Prognostic Value of the Dual GFAP/UCH-L1 Test in Patients Presenting to the Emergency Department with Mild Traumatic Brain Injury.",
-        "authors": "Menacho-Roman M, Morales Rodr\u00edguez A, Penedo Alonso JR, Pecharrom\u00e1n de Las Heras I, Vicente Bartulos A et al.",
-        "year": 2026,
-        "journal": "The journal of applied laboratory medicine",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
-      },
-      {
-        "pmid": "42452320",
-        "title": "GFAP and UCH-L1 for Ruling out Intracranial Lesions After Mild Traumatic Brain Injury: A Systematic Review and Meta-Analysis.",
-        "authors": "San Miguel L, Jespers V, Roberfroid D",
-        "year": 2026,
-        "journal": "Journal of clinical medicine",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
-      },
-      {
-        "pmid": "42444259",
-        "title": "Blood-Based Mechanistic Biomarkers Improve Prognostication of Functional Outcome After Mild Traumatic Brain Injury.",
-        "authors": "Visser K, de Koning ME, Jacobs B, Bourgonje AR, Chayoua W et al.",
-        "year": 2026,
-        "journal": "Journal of neurotrauma",
-        "entities": "ROS, GFAP, UCH-L1, NfL, oxidative stress, mTBI, TBI, GOS-E"
-      },
-      {
-        "pmid": "42436359",
-        "title": "Progression of mild traumatic brain injury with intracranial hemorrhage: a retrospective study of associated factors in patients managed conservatively in the emergency department.",
-        "authors": "Chingthongkham S, Tienpratarn W, Thongpuntair P, Chingthongkham S, Wongwaisayawan S",
-        "year": 2026,
-        "journal": "International journal of emergency medicine",
-        "entities": "mTBI, TBI"
       }
     ],
     "tbi_panel_poc": [
       {
-        "pmid": "42699344",
-        "title": "An Eye on Survival: Association Between Initial Optic Nerve Sheath Diameter and 30-Day Mortality in Patients With Traumatic Brain Injury.",
-        "authors": "C A, Karmegam G, Raja M C S, R P, K S et al.",
-        "year": 2026,
-        "journal": "Cureus",
-        "entities": "TBI"
-      },
-      {
-        "pmid": "42676860",
-        "title": "Integration of GFAP/UCH-L1 Testing into an Emergency Department Concussion Pathway and Calculator to Model TBI Biomarker Impact on Time.",
-        "authors": "Wilson JW, Bailey G, Baker M, Balen C, Holbrook EA et al.",
-        "year": 2026,
-        "journal": "Neurotrauma reports",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
-      },
-      {
-        "pmid": "42628128",
-        "title": "Biomarker-informed prediction of neurosurgical intervention in pediatric traumatic brain injury: a proof-of-concept study.",
-        "authors": "Reisner A, Alawieh AM, Lepard JR, Baer AV, Zohdy YM et al.",
-        "year": 2026,
-        "journal": "Journal of neurosurgery. Pediatrics",
-        "entities": "GFAP, UCH-L1, NfL, tau, TBI, Simoa, Quanterix"
-      },
-      {
-        "pmid": "42603320",
-        "title": "DYNAMIC BIOMARKERS FOR PREDICTING POST-TRAUMATIC EPILEPSY AFTER TRAUMATIC BRAIN INJURY.",
-        "authors": "Kurbanov A, Abdullaeva Y, Badritdinova M, Abdullaeva V, Khalimova F et al.",
-        "year": 2026,
-        "journal": "Georgian medical news",
-        "entities": "GFAP, NfL, IL-6, TNF-\u03b1, IL-1\u03b2, neuroinflammation, TBI"
-      },
-      {
-        "pmid": "42582391",
-        "title": "Implementing whole blood TBI point-of-care testing in Level 1 trauma centers: protocol for emergency department implementation for TBI (EDI for TBI) hybrid type II effectiveness-implementation trial.",
-        "authors": "Eagle S, McNett M, Madhok D, Bazarian J, Barton D et al.",
-        "year": 2026,
-        "journal": "Frontiers in health services",
-        "entities": "TBI"
-      },
-      {
-        "pmid": "42550737",
-        "title": "Evaluating Point-of-Care Electroencephalogram for Mild Traumatic Brain Injury Triage and Referral Pathways Within the Emergency Department: A Mixed-Design Cohort Quality Improvement Study.",
-        "authors": "Lesko JD, Bogdan DA, Saxman Z, Boschee M, Koch EJ",
-        "year": 2026,
-        "journal": "Military medicine",
+        "pmid": "43039511",
+        "title": "Concussion in the Emergency Department.",
+        "authors": "Bonilla A, Legome E, Taylor S",
+        "year": 2027,
+        "journal": "Emergency medicine clinics of North America",
         "entities": "mTBI, TBI"
       },
       {
-        "pmid": "42513588",
-        "title": "Transient Association Between Elevated NSE and Reduced fT3 Levels Following Mild Traumatic Brain Injury: A 12-Month Prospective Pilot Study.",
-        "authors": "Ka\u0142as M, Siemi\u0144ski M, St\u0119pniewska E",
-        "year": 2026,
-        "journal": "Journal of clinical medicine",
-        "entities": "mTBI, TBI, NSE"
+        "pmid": "42764010",
+        "title": "CRISPR-AMPED: A CRISPR/Cas-based immunoassay with attomolar sensitivity enabled by magnetic proximity extension and detection.",
+        "authors": "Shao F, Hu J, Traylor A, Lei H, Zhang P et al.",
+        "year": 2027,
+        "journal": "Biosensors & bioelectronics",
+        "entities": "TBI, Alzheimer, Olink"
       },
       {
-        "pmid": "42510405",
-        "title": "Assessment of Sport-Related Brain Injuries with Rapid Objective Perimetry.",
-        "authors": "Rai BB, Sabeti F, Rohan EMF, van Kleef JP, Carle CF et al.",
+        "pmid": "43091682",
+        "title": "Comparison of Prognostic Performance, Sensitivity, Specificity, and Long-Term Outcome Prediction in Biomarkers for Pediatric Traumatic Brain Injuries: A Review.",
+        "authors": "Fracasso JL, Russo L, Ahmed N",
         "year": 2026,
-        "journal": "Bioengineering (Basel, Switzerland)",
-        "entities": "mTBI, TBI"
-      },
-      {
-        "pmid": "42484943",
-        "title": "Point-of-care biomarkers for mild traumatic brain injury: implications for Canadian emergency departments.",
-        "authors": "Khorsand S, Nolan B",
-        "year": 2026,
-        "journal": "CJEM",
+        "journal": "Medicina (Kaunas, Lithuania)",
         "entities": null
       },
       {
-        "pmid": "42426813",
-        "title": "Ocular ultrasound in the evaluation of anisocoria following head injury: a case report.",
-        "authors": "Ganesh MMS, Amrithanand VT, Raman KG, Muthanikkatt AM",
+        "pmid": "43084405",
+        "title": "Infectious complications are preceded by specific longitudinal neutrophil cell surface patterns after polytrauma: Preliminary results of a prospective analysis.",
+        "authors": "H\u00fcbner CT, Klingebiel FK, Kalbas Y, de Fraiture E, Shehu A et al.",
         "year": 2026,
-        "journal": "Journal of medical case reports",
+        "journal": "The journal of trauma and acute care surgery",
         "entities": "TBI"
+      },
+      {
+        "pmid": "43061366",
+        "title": "Feasibility of a prehospital point-of-care bioassay in patients with mild traumatic brain injury (GFAP-TBI): a pilot simulation study.",
+        "authors": "Quinlan M, Levy MJ, Vetreno KG, Meyer T, Ziai WC",
+        "year": 2026,
+        "journal": "Trauma surgery & acute care open",
+        "entities": "GFAP, mTBI, TBI, ubiquitin"
+      },
+      {
+        "pmid": "43048212",
+        "title": "Readying Asia-Pacific health systems for integration of blood-based biomarkers in mild traumatic brain injury assessment: An expert opinion review.",
+        "authors": "Yokobori S, Lee CC, Cordero J, Musaad SM, Liao KH et al.",
+        "year": 2026,
+        "journal": "Neurotrauma reports",
+        "entities": "GFAP, UCH-L1, mTBI, TBI, ubiquitin"
+      },
+      {
+        "pmid": "43036479",
+        "title": "Mild Traumatic Brain Injury: A Narrative Review of Blood-Based Biomarkers and Detection Methods.",
+        "authors": "Gometz A, Ezzat B, Durbin J, Hannah T, Schupper AJ et al.",
+        "year": 2026,
+        "journal": "Neurotrauma reports",
+        "entities": "GFAP, tau, mTBI, TBI, NSE"
+      },
+      {
+        "pmid": "42950372",
+        "title": "[Mild traumatic brain injury in prehospital primary care emergency services: care pathway and the opportunity of point-of-care biomarkers].",
+        "authors": "Almenara Abell\u00e1n JL, Gragera Hidalgo M, Fern\u00e1ndez Natera A, Gracia Romero M\u00c1, Pa\u00f1os Maturana E et al.",
+        "year": 2026,
+        "journal": "Semergen",
+        "entities": "GFAP, UCH-L1, mTBI, TBI"
+      },
+      {
+        "pmid": "42908436",
+        "title": "DTI-Associated Blood Biomarkers in a Human Perioperative Brain Perturbation Model.",
+        "authors": "Liu J, Wang Y, Gao Z, Bao X, Han C et al.",
+        "year": 2026,
+        "journal": "Journal of neurotrauma",
+        "entities": null
+      },
+      {
+        "pmid": "42874605",
+        "title": "Reframing traumatic brain injury and spinal cord injury as chronic multisystem disorders: toward integrated, long-term care.",
+        "authors": "Marini S, Schneider ALC, Alshaya A, Bragge P, Corrigan JD et al.",
+        "year": 2026,
+        "journal": "The Lancet. Neurology",
+        "entities": "TBI, aging"
       }
     ],
     "tbi_proteomics": [
       {
-        "pmid": "42700807",
-        "title": "Artificial Intelligence-Driven Multi-Omics Analysis Reveals Hydroxytyrosol Targeting of the TXNIP-NLRP3 Inflammasome Axis in Traumatic Brain Injury.",
-        "authors": "Qin Y, Zhang W, Wei Q",
-        "year": 2026,
-        "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
-        "entities": "ROS, IL-1\u03b2, neuroinflammation, oxidative stress, TBI"
+        "pmid": "42999541",
+        "title": "Sustained delivery of 3D-bioprinted stem cell-derived small extracellular vesicles promotes neural regeneration following traumatic brain injury via the CREB1/PGC-1\u03b1/FNDC5 axis.",
+        "authors": "Ai Y, Zhang Q, Chen T, Lin L, Chen Z et al.",
+        "year": 2027,
+        "journal": "Bioactive materials",
+        "entities": "TBI, neurogenesis"
       },
       {
-        "pmid": "42698755",
-        "title": "Multi-omics integration reveals TIM-4 as a master regulatory hub of neuroinflammation and neuronal cell death.",
-        "authors": "Chen L, Li YY, Han L, Lu S",
+        "pmid": "43113567",
+        "title": "Mesenchymal Stromal Cell Secretome Reduces Chronic Neurodegeneration and Improves Functional Recovery in Aged Mice Following Traumatic Brain Injury.",
+        "authors": "Pischiutta F, Bertani C, Magatti M, Tribuzio F, Real G et al.",
         "year": 2026,
-        "journal": "Frontiers in cell and developmental biology",
-        "entities": "neuroinflammation, TBI"
+        "journal": "Aging cell",
+        "entities": "NfL, TBI, Alzheimer, aging"
       },
       {
-        "pmid": "42697480",
-        "title": "Evaluation of a novel high-capacity dry plasma biosampling-lateral flow device for the testing of traumatic brain injury protein biomarkers.",
-        "authors": "Kobeissy F, Elbayoumi E, Arja RD, Cai G, Boukholda K et al.",
-        "year": 2026,
-        "journal": "Journal of advanced research",
-        "entities": "GFAP, UCH-L1, NfL, tau, TBI, Quanterix"
-      },
-      {
-        "pmid": "42695900",
-        "title": "Development of a High-Sensitivity Glycoproteomics Approach for Fc-Specific Quantification of IgG Core Fucosylation in Traumatic Brain Injury.",
-        "authors": "Onigbinde S, Solomon J, Sandilya V, Daramola O, Fowowe M et al.",
-        "year": 2026,
-        "journal": "Journal of proteome research",
-        "entities": "neuroinflammation, TBI"
-      },
-      {
-        "pmid": "42689994",
-        "title": "From an Age-Stratified Perspective: Divergent Adaptive Mechanisms of the Traumatic Brain Injury Repair Network Between Pediatric and Adult Patients.",
-        "authors": "Yu S, Pan L, Yang T, Chen X, Ma Y et al.",
-        "year": 2026,
-        "journal": "Frontiers in bioscience (Landmark edition)",
-        "entities": "BDNF, TBI, aging"
-      },
-      {
-        "pmid": "42660464",
-        "title": "Traumatic Brain Injury: Multi-Omics Insights into Brain Aging, Neurodegeneration, and Precision Therapeutics.",
-        "authors": "Shafie A, Ashour AA, Alhujaily MM, Anjum F, Akhtar F et al.",
-        "year": 2026,
-        "journal": "Ageing research reviews",
-        "entities": "ROS, neuroinflammation, oxidative stress, BBB, TBI, Alzheimer, aging"
-      },
-      {
-        "pmid": "42648802",
-        "title": "Advanced glycomics approach for characterization of IgG glycan alterations and immune modulation in traumatic brain injury.",
-        "authors": "Onigbinde S, Solomon J, Sandilya V, Daramola O, Fowowe M et al.",
-        "year": 2026,
-        "journal": "Analytica chimica acta",
-        "entities": "neuroinflammation, TBI"
-      },
-      {
-        "pmid": "42617790",
-        "title": "Multi-omics integration identifies VIM and LGALS3 as apoptosis-associated genes in astrocytes after traumatic brain injury.",
-        "authors": "Wang B, Wang Y, Cao W, Wang P, Yang X et al.",
-        "year": 2026,
-        "journal": "Neuroscience",
-        "entities": "GFAP, TBI"
-      },
-      {
-        "pmid": "42600764",
-        "title": "Seawater immersion reshapes the temporal dynamics of traumatic brain injury and reveals mitochondrial oxidative stress as a modifiable therapeutic target.",
-        "authors": "Li W, He R, Xie S, Li M, Liu J et al.",
-        "year": 2026,
-        "journal": "Experimental neurology",
-        "entities": "ROS, oxidative stress, TBI, MBP"
-      },
-      {
-        "pmid": "42581635",
-        "title": "Exploring Pericontusional Temporal Metabolomic Changes after Controlled Cortical Impact in Mice.",
-        "authors": "Dave AM, Oft HC, Sinha S, Janesko-Feldman K, Vagni V et al.",
+        "pmid": "43099782",
+        "title": "Metabolomics in the First Hour After Experimental Rotational Traumatic Brain Injury.",
+        "authors": "Andersson D, Elmsj\u00f6 A, Alkass K, Druid H",
         "year": 2026,
         "journal": "Journal of neurotrauma",
-        "entities": "TBI"
+        "entities": "GFAP, NfL, TBI"
+      },
+      {
+        "pmid": "43099203",
+        "title": "Metabolomic and behavioral changes in a traumatic brain injury adult zebrafish model.",
+        "authors": "Leonardos ID, Barka F, Lampros M, Anagnostou PC, Takis PG et al.",
+        "year": 2026,
+        "journal": "Neurosurgical review",
+        "entities": "TBI, neurogenesis"
+      },
+      {
+        "pmid": "43097873",
+        "title": "Metabolomic signatures of augmented renal clearance in traumatic brain injury and aneurysmal subarachnoid hemorrhage: A Neuro-Metabolome study.",
+        "authors": "Altobelli A, Kharouba M, Aboelezz A, Kutsogiannis DJ, Mahmoud SH",
+        "year": 2026,
+        "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+        "entities": "TBI, Arc"
+      },
+      {
+        "pmid": "43046857",
+        "title": "Metabolomics Profiling of Serum Small Extracellular Vesicle-Enriched Fractions Across Early Post-Injury Intervals Following Severe Traumatic Brain Injury.",
+        "authors": "Fowowe M, Oluokun O, Daramola O, Oluokun A, Adeniyi M et al.",
+        "year": 2026,
+        "journal": "ACS chemical neuroscience",
+        "entities": "TBI, Alzheimer"
+      },
+      {
+        "pmid": "42919461",
+        "title": "Precision Nanomedicine for Traumatic Neural Injury: Functional Paradigms and Translational Frameworks.",
+        "authors": "Sun M, Li S, He Z, Xie J, Luo Y et al.",
+        "year": 2026,
+        "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+        "entities": "ROS, neuroinflammation, oxidative stress, TBI"
+      },
+      {
+        "pmid": "42822390",
+        "title": "USP18/DDX5 axis ameliorates mitochondrial morphofunctional damage via OPA1 to inhibit neuronal apoptosis after traumatic brain injury.",
+        "authors": "Zhao Y, Lei P, Li Y, Liu C, Zhang Y et al.",
+        "year": 2026,
+        "journal": "Redox biology",
+        "entities": "ROS, oxidative stress, TBI, ubiquitin"
+      },
+      {
+        "pmid": "42817746",
+        "title": "Metabolomics in Mild Traumatic Brain Injury: A Scoping Review.",
+        "authors": "Rashid L, Pimentel E, Bishtawi N, Banoei MM, Lee CH et al.",
+        "year": 2026,
+        "journal": "Journal of neurotrauma",
+        "entities": "ROS, neuroinflammation, oxidative stress, mTBI, TBI"
+      },
+      {
+        "pmid": "42801604",
+        "title": "Fumarate Hydratase Lactylation Exacerbates Traumatic Brain Injury Pathology via Mitochondrial Dysfunction and Neuroinflammation.",
+        "authors": "Tian Y, Ma S, Yang B, Gao F, Guo H et al.",
+        "year": 2026,
+        "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+        "entities": "neuroinflammation, TBI"
       }
     ]
   },
@@ -795,92 +969,102 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 2325
+      "paper_count": 2384
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 1462
+      "paper_count": 1490
     },
     {
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 964
+      "paper_count": 994
     },
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 923
+      "paper_count": 946
     },
     {
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 604
+      "paper_count": 622
     },
     {
       "name": "tau",
       "type": "protein",
-      "paper_count": 566
+      "paper_count": 575
     },
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 468
+      "paper_count": 488
+    },
+    {
+      "name": "SLE",
+      "type": "disease",
+      "paper_count": 459
     },
     {
       "name": "NfL",
       "type": "protein",
-      "paper_count": 429
+      "paper_count": 439
     },
     {
       "name": "ROS",
       "type": "metabolite",
-      "paper_count": 337
+      "paper_count": 357
     },
     {
       "name": "oxidative stress",
       "type": "pathway",
-      "paper_count": 318
+      "paper_count": 335
     },
     {
       "name": "NQO2",
       "type": "protein",
-      "paper_count": 314
+      "paper_count": 320
     },
     {
       "name": "PPCS",
       "type": "disease",
-      "paper_count": 309
+      "paper_count": 314
+    },
+    {
+      "name": "ubiquitin",
+      "type": "protein",
+      "paper_count": 299
     },
     {
       "name": "UCH-L1",
       "type": "protein",
-      "paper_count": 282
+      "paper_count": 292
     },
     {
       "name": "S100B",
       "type": "protein",
-      "paper_count": 223
+      "paper_count": 227
     },
     {
       "name": "BBB",
       "type": "process",
-      "paper_count": 196
+      "paper_count": 206
     },
     {
       "name": "p-tau",
       "type": "protein",
-      "paper_count": 152
-    },
-    {
-      "name": "A\u03b242",
-      "type": "protein",
-      "paper_count": 128
+      "paper_count": 153
     },
     {
       "name": "IL-6",
       "type": "protein",
-      "paper_count": 125
+      "paper_count": 148
+    },
+    {
+      "name": "A\u03b242",
+      "type": "protein",
+      "paper_count": 131
     },
     {
       "name": "CTE",
@@ -890,7 +1074,7 @@
     {
       "name": "NSE",
       "type": "protein",
-      "paper_count": 120
+      "paper_count": 123
     },
     {
       "name": "NQO1",
@@ -898,176 +1082,191 @@
       "paper_count": 119
     },
     {
+      "name": "TNF-\u03b1",
+      "type": "protein",
+      "paper_count": 108
+    },
+    {
+      "name": "neurogenesis",
+      "type": "process",
+      "paper_count": 95
+    },
+    {
       "name": "NRH",
       "type": "metabolite",
       "paper_count": 94
     },
     {
-      "name": "TNF-\u03b1",
-      "type": "protein",
-      "paper_count": 86
-    },
-    {
       "name": "melatonin",
       "type": "drug",
-      "paper_count": 82
+      "paper_count": 84
     },
     {
       "name": "Simoa",
       "type": "drug",
-      "paper_count": 80
+      "paper_count": 82
     },
     {
-      "name": "MBP",
+      "name": "anti-dsDNA",
       "type": "protein",
-      "paper_count": 75
+      "paper_count": 79
     },
     {
-      "name": "GOS-E",
-      "type": "disease",
-      "paper_count": 67
-    },
-    {
-      "name": "BDNF",
+      "name": "TGM2",
       "type": "protein",
-      "paper_count": 57
-    },
-    {
-      "name": "dopamine",
-      "type": "metabolite",
-      "paper_count": 54
-    },
-    {
-      "name": "IL-1\u03b2",
-      "type": "protein",
-      "paper_count": 52
+      "paper_count": 79
     }
   ],
   "top_cooccurrences": [
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1037.0
+      "weight": 1058.0
     },
     {
       "source": "Alzheimer",
       "target": "aging",
-      "weight": 543.0
+      "weight": 557.0
     },
     {
       "source": "GFAP",
       "target": "TBI",
-      "weight": 496.0
-    },
-    {
-      "source": "mTBI",
-      "target": "PPCS",
-      "weight": 301.0
+      "weight": 512.0
     },
     {
       "source": "ROS",
       "target": "oxidative stress",
-      "weight": 296.0
+      "weight": 312.0
+    },
+    {
+      "source": "mTBI",
+      "target": "PPCS",
+      "weight": 304.0
     },
     {
       "source": "tau",
       "target": "TBI",
-      "weight": 294.0
+      "weight": 299.0
     },
     {
       "source": "tau",
       "target": "Alzheimer",
-      "weight": 293.0
+      "weight": 298.0
     },
     {
       "source": "UCH-L1",
       "target": "TBI",
-      "weight": 256.0
-    },
-    {
-      "source": "TBI",
-      "target": "Alzheimer",
-      "weight": 246.0
+      "weight": 264.0
     },
     {
       "source": "GFAP",
       "target": "UCH-L1",
-      "weight": 246.0
+      "weight": 255.0
+    },
+    {
+      "source": "TBI",
+      "target": "ubiquitin",
+      "weight": 254.0
+    },
+    {
+      "source": "TBI",
+      "target": "Alzheimer",
+      "weight": 252.0
     },
     {
       "source": "GFAP",
       "target": "mTBI",
-      "weight": 243.0
+      "weight": 249.0
     },
     {
       "source": "NfL",
       "target": "TBI",
-      "weight": 242.0
+      "weight": 247.0
     },
     {
       "source": "GFAP",
       "target": "NfL",
+      "weight": 234.0
+    },
+    {
+      "source": "GFAP",
+      "target": "ubiquitin",
+      "weight": 230.0
+    },
+    {
+      "source": "UCH-L1",
+      "target": "ubiquitin",
       "weight": 229.0
     },
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 219.0
+      "weight": 228.0
     },
     {
       "source": "NfL",
       "target": "tau",
-      "weight": 216.0
+      "weight": 219.0
     },
     {
       "source": "neuroinflammation",
       "target": "Alzheimer",
-      "weight": 209.0
-    },
-    {
-      "source": "TBI",
-      "target": "PPCS",
-      "weight": 203.0
-    },
-    {
-      "source": "GFAP",
-      "target": "tau",
-      "weight": 203.0
+      "weight": 216.0
     },
     {
       "source": "neuroinflammation",
       "target": "aging",
+      "weight": 208.0
+    },
+    {
+      "source": "GFAP",
+      "target": "tau",
+      "weight": 208.0
+    },
+    {
+      "source": "TBI",
+      "target": "PPCS",
+      "weight": 205.0
+    },
+    {
+      "source": "S100B",
+      "target": "TBI",
       "weight": 201.0
     },
     {
       "source": "tau",
       "target": "mTBI",
-      "weight": 199.0
-    },
-    {
-      "source": "S100B",
-      "target": "TBI",
-      "weight": 197.0
+      "weight": 201.0
     },
     {
       "source": "NfL",
       "target": "mTBI",
-      "weight": 177.0
+      "weight": 181.0
     },
     {
       "source": "ROS",
       "target": "aging",
-      "weight": 158.0
-    },
-    {
-      "source": "GFAP",
-      "target": "S100B",
-      "weight": 153.0
+      "weight": 162.0
     },
     {
       "source": "oxidative stress",
       "target": "aging",
-      "weight": 152.0
+      "weight": 157.0
+    },
+    {
+      "source": "GFAP",
+      "target": "S100B",
+      "weight": 155.0
+    },
+    {
+      "source": "NfL",
+      "target": "Alzheimer",
+      "weight": 150.0
+    },
+    {
+      "source": "tau",
+      "target": "aging",
+      "weight": 149.0
     },
     {
       "source": "tau",
@@ -1075,34 +1274,29 @@
       "weight": 147.0
     },
     {
-      "source": "tau",
-      "target": "aging",
-      "weight": 146.0
-    },
-    {
-      "source": "NfL",
-      "target": "Alzheimer",
-      "weight": 146.0
-    },
-    {
       "source": "UCH-L1",
       "target": "mTBI",
-      "weight": 137.0
+      "weight": 140.0
+    },
+    {
+      "source": "mTBI",
+      "target": "ubiquitin",
+      "weight": 135.0
     },
     {
       "source": "BBB",
       "target": "TBI",
-      "weight": 129.0
+      "weight": 134.0
     },
     {
       "source": "S100B",
       "target": "mTBI",
-      "weight": 120.0
+      "weight": 123.0
     },
     {
       "source": "ROS",
       "target": "Alzheimer",
-      "weight": 118.0
+      "weight": 120.0
     },
     {
       "source": "NQO2",
@@ -1112,6 +1306,11 @@
     {
       "source": "oxidative stress",
       "target": "Alzheimer",
+      "weight": 114.0
+    },
+    {
+      "source": "TBI",
+      "target": "NSE",
       "weight": 112.0
     },
     {
@@ -1120,34 +1319,29 @@
       "weight": 111.0
     },
     {
-      "source": "TBI",
-      "target": "NSE",
-      "weight": 109.0
-    },
-    {
       "source": "GFAP",
       "target": "Alzheimer",
-      "weight": 106.0
-    },
-    {
-      "source": "mTBI",
-      "target": "Alzheimer",
-      "weight": 103.0
-    },
-    {
-      "source": "UCH-L1",
-      "target": "tau",
-      "weight": 102.0
+      "weight": 109.0
     },
     {
       "source": "ROS",
       "target": "neuroinflammation",
-      "weight": 101.0
+      "weight": 106.0
     },
     {
       "source": "neuroinflammation",
       "target": "oxidative stress",
-      "weight": 101.0
+      "weight": 106.0
+    },
+    {
+      "source": "UCH-L1",
+      "target": "tau",
+      "weight": 105.0
+    },
+    {
+      "source": "mTBI",
+      "target": "Alzheimer",
+      "weight": 104.0
     },
     {
       "source": "PKR",
@@ -1155,44 +1349,24 @@
       "weight": 100.0
     },
     {
-      "source": "UCH-L1",
-      "target": "S100B",
-      "weight": 97.0
-    },
-    {
-      "source": "p-tau",
-      "target": "Alzheimer",
-      "weight": 97.0
+      "source": "tau",
+      "target": "ubiquitin",
+      "weight": 99.0
     },
     {
       "source": "oxidative stress",
       "target": "TBI",
-      "weight": 94.0
+      "weight": 98.0
+    },
+    {
+      "source": "p-tau",
+      "target": "Alzheimer",
+      "weight": 98.0
     },
     {
       "source": "UCH-L1",
-      "target": "NfL",
-      "weight": 93.0
-    },
-    {
-      "source": "ROS",
-      "target": "TBI",
-      "weight": 91.0
-    },
-    {
-      "source": "NQO2",
-      "target": "NRH",
-      "weight": 89.0
-    },
-    {
-      "source": "NQO2",
-      "target": "NRH",
-      "weight": 89.0
-    },
-    {
-      "source": "A\u03b242",
-      "target": "Alzheimer",
-      "weight": 87.0
+      "target": "S100B",
+      "weight": 97.0
     }
   ]
 }

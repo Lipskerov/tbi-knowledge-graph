@@ -1,489 +1,744 @@
 {
-  "generated_at": "2026-09-08T09:01:26.931674",
-  "n_papers": 4442,
-  "n_entities": 115,
-  "n_edges": 699,
+  "generated_at": "2026-12-01T09:19:44.460204",
+  "n_papers": 5150,
+  "n_entities": 151,
+  "n_edges": 1037,
   "cluster_stats": {
-    "aging_neuro": 1050,
-    "exosomal_rna": 375,
-    "gfap_uchl1": 438,
-    "nfl_tau": 439,
-    "nqo2": 378,
-    "ppcs_prognosis": 499,
+    "aging_neuro": 1068,
+    "exosomal_rna": 387,
+    "gfap_uchl1": 448,
+    "histone_serotonylation": 152,
+    "lupus_biomarkers": 463,
+    "nfl_tau": 448,
+    "nqo2": 383,
+    "ppcs_prognosis": 503,
+    "qr2_autoimmune": 1,
     "qr2_inhibitors": 5,
-    "tbi_mild_blood": 463,
-    "tbi_panel_poc": 247,
-    "tbi_proteomics": 548
+    "tbi_mild_blood": 471,
+    "tbi_panel_poc": 260,
+    "tbi_proteomics": 561
   },
   "nodes": [
     {
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 2325,
-      "centrality": 0.4474
+      "paper_count": 2384,
+      "centrality": 0.4667
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 1462,
-      "centrality": 0.3509
+      "paper_count": 1490,
+      "centrality": 0.3067
     },
     {
       "id": 42,
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 964,
-      "centrality": 0.4123
+      "paper_count": 994,
+      "centrality": 0.4467
     },
     {
       "id": 710,
       "name": "aging",
       "type": "disease",
-      "paper_count": 923,
-      "centrality": 0.3333
+      "paper_count": 946,
+      "centrality": 0.3667
     },
     {
       "id": 9,
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 604,
-      "centrality": 0.3158
+      "paper_count": 622,
+      "centrality": 0.2933
     },
     {
       "id": 14,
       "name": "tau",
       "type": "protein",
-      "paper_count": 566,
-      "centrality": 0.3158
+      "paper_count": 575,
+      "centrality": 0.2733
     },
     {
       "id": 32,
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 468,
-      "centrality": 0.3421
+      "paper_count": 488,
+      "centrality": 0.3467
+    },
+    {
+      "id": 7698,
+      "name": "SLE",
+      "type": "disease",
+      "paper_count": 459,
+      "centrality": 0.1867
     },
     {
       "id": 12,
       "name": "NfL",
       "type": "protein",
-      "paper_count": 429,
-      "centrality": 0.2895
+      "paper_count": 439,
+      "centrality": 0.2333
     },
     {
       "id": 4,
       "name": "ROS",
       "type": "metabolite",
-      "paper_count": 337,
-      "centrality": 0.386
+      "paper_count": 357,
+      "centrality": 0.3867
     },
     {
       "id": 35,
       "name": "oxidative stress",
       "type": "pathway",
-      "paper_count": 318,
-      "centrality": 0.3684
+      "paper_count": 335,
+      "centrality": 0.3667
     },
     {
       "id": 1,
       "name": "NQO2",
       "type": "protein",
-      "paper_count": 314,
-      "centrality": 0.3421
+      "paper_count": 320,
+      "centrality": 0.34
     },
     {
       "id": 40,
       "name": "PPCS",
       "type": "disease",
-      "paper_count": 309,
-      "centrality": 0.1842
+      "paper_count": 314,
+      "centrality": 0.1467
+    },
+    {
+      "id": 7717,
+      "name": "ubiquitin",
+      "type": "protein",
+      "paper_count": 299,
+      "centrality": 0.2667
     },
     {
       "id": 10,
       "name": "UCH-L1",
       "type": "protein",
-      "paper_count": 282,
-      "centrality": 0.2632
+      "paper_count": 292,
+      "centrality": 0.22
     },
     {
       "id": 11,
       "name": "S100B",
       "type": "protein",
-      "paper_count": 223,
-      "centrality": 0.2632
+      "paper_count": 227,
+      "centrality": 0.2133
     },
     {
       "id": 37,
       "name": "BBB",
       "type": "process",
-      "paper_count": 196,
-      "centrality": 0.2895
+      "paper_count": 206,
+      "centrality": 0.2533
     },
     {
       "id": 15,
       "name": "p-tau",
       "type": "protein",
-      "paper_count": 152,
-      "centrality": 0.2105
-    },
-    {
-      "id": 21,
-      "name": "A\u03b242",
-      "type": "protein",
-      "paper_count": 128,
-      "centrality": 0.2281
+      "paper_count": 153,
+      "centrality": 0.1667
     },
     {
       "id": 18,
       "name": "IL-6",
       "type": "protein",
-      "paper_count": 125,
-      "centrality": 0.2807
+      "paper_count": 148,
+      "centrality": 0.2933
+    },
+    {
+      "id": 21,
+      "name": "A\u03b242",
+      "type": "protein",
+      "paper_count": 131,
+      "centrality": 0.2
     },
     {
       "id": 41,
       "name": "CTE",
       "type": "disease",
       "paper_count": 123,
-      "centrality": 0.1491
+      "centrality": 0.12
     },
     {
       "id": 129,
       "name": "NSE",
       "type": "protein",
-      "paper_count": 120,
-      "centrality": 0.2281
+      "paper_count": 123,
+      "centrality": 0.1933
     },
     {
       "id": 2,
       "name": "NQO1",
       "type": "protein",
       "paper_count": 119,
-      "centrality": 0.2018
+      "centrality": 0.16
+    },
+    {
+      "id": 19,
+      "name": "TNF-\u03b1",
+      "type": "protein",
+      "paper_count": 108,
+      "centrality": 0.26
+    },
+    {
+      "id": 8313,
+      "name": "neurogenesis",
+      "type": "process",
+      "paper_count": 95,
+      "centrality": 0.1667
     },
     {
       "id": 101,
       "name": "NRH",
       "type": "metabolite",
       "paper_count": 94,
-      "centrality": 0.1754
-    },
-    {
-      "id": 19,
-      "name": "TNF-\u03b1",
-      "type": "protein",
-      "paper_count": 86,
-      "centrality": 0.2544
+      "centrality": 0.1533
     },
     {
       "id": 994,
       "name": "melatonin",
       "type": "drug",
-      "paper_count": 82,
-      "centrality": 0.2807
+      "paper_count": 84,
+      "centrality": 0.22
     },
     {
       "id": 44,
       "name": "Simoa",
       "type": "drug",
-      "paper_count": 80,
-      "centrality": 0.1579
+      "paper_count": 82,
+      "centrality": 0.1467
+    },
+    {
+      "id": 7705,
+      "name": "anti-dsDNA",
+      "type": "protein",
+      "paper_count": 79,
+      "centrality": 0.0667
+    },
+    {
+      "id": 7719,
+      "name": "TGM2",
+      "type": "protein",
+      "paper_count": 79,
+      "centrality": 0.16
     },
     {
       "id": 130,
       "name": "MBP",
       "type": "protein",
-      "paper_count": 75,
-      "centrality": 0.193
-    },
-    {
-      "id": 1004,
-      "name": "GOS-E",
-      "type": "disease",
-      "paper_count": 67,
-      "centrality": 0.1316
-    },
-    {
-      "id": 16,
-      "name": "BDNF",
-      "type": "protein",
-      "paper_count": 57,
-      "centrality": 0.2193
+      "paper_count": 78,
+      "centrality": 0.1667
     },
     {
       "id": 102,
       "name": "dopamine",
       "type": "metabolite",
-      "paper_count": 54,
-      "centrality": 0.1667
+      "paper_count": 74,
+      "centrality": 0.2133
+    },
+    {
+      "id": 7718,
+      "name": "serotonylation",
+      "type": "process",
+      "paper_count": 69,
+      "centrality": 0.0933
+    },
+    {
+      "id": 1004,
+      "name": "GOS-E",
+      "type": "disease",
+      "paper_count": 68,
+      "centrality": 0.1067
+    },
+    {
+      "id": 16,
+      "name": "BDNF",
+      "type": "protein",
+      "paper_count": 61,
+      "centrality": 0.2067
+    },
+    {
+      "id": 7709,
+      "name": "autophagy",
+      "type": "pathway",
+      "paper_count": 60,
+      "centrality": 0.24
+    },
+    {
+      "id": 8301,
+      "name": "H3Q5ser",
+      "type": "modification",
+      "paper_count": 60,
+      "centrality": 0.0933
     },
     {
       "id": 20,
       "name": "IL-1\u03b2",
       "type": "protein",
-      "paper_count": 52,
-      "centrality": 0.2368
+      "paper_count": 59,
+      "centrality": 0.22
     },
     {
       "id": 114,
       "name": "glutathione",
       "type": "metabolite",
-      "paper_count": 51,
-      "centrality": 0.2018
+      "paper_count": 54,
+      "centrality": 0.1867
+    },
+    {
+      "id": 7700,
+      "name": "rheumatoid arthritis",
+      "type": "disease",
+      "paper_count": 54,
+      "centrality": 0.0467
+    },
+    {
+      "id": 8311,
+      "name": "serotonin",
+      "type": "metabolite",
+      "paper_count": 53,
+      "centrality": 0.12
+    },
+    {
+      "id": 7704,
+      "name": "interferon-alpha",
+      "type": "protein",
+      "paper_count": 50,
+      "centrality": 0.0533
+    },
+    {
+      "id": 7708,
+      "name": "LPS",
+      "type": "drug",
+      "paper_count": 47,
+      "centrality": 0.1267
     },
     {
       "id": 110,
       "name": "resveratrol",
       "type": "drug",
-      "paper_count": 44,
-      "centrality": 0.1491
+      "paper_count": 45,
+      "centrality": 0.1333
     },
     {
       "id": 113,
       "name": "SOD",
       "type": "protein",
-      "paper_count": 35,
-      "centrality": 0.2018
+      "paper_count": 37,
+      "centrality": 0.1667
     },
     {
       "id": 111,
       "name": "Nrf2",
       "type": "protein",
-      "paper_count": 32,
-      "centrality": 0.1754
+      "paper_count": 34,
+      "centrality": 0.1467
     },
     {
       "id": 995,
       "name": "MT3",
       "type": "protein",
-      "paper_count": 31,
-      "centrality": 0.0965
+      "paper_count": 32,
+      "centrality": 0.0733
+    },
+    {
+      "id": 7715,
+      "name": "mTOR",
+      "type": "protein",
+      "paper_count": 30,
+      "centrality": 0.1733
+    },
+    {
+      "id": 7711,
+      "name": "lysosome",
+      "type": "process",
+      "paper_count": 27,
+      "centrality": 0.1
+    },
+    {
+      "id": 30,
+      "name": "miR-21",
+      "type": "rna",
+      "paper_count": 26,
+      "centrality": 0.0667
     },
     {
       "id": 46,
       "name": "Quanterix",
       "type": "drug",
       "paper_count": 26,
-      "centrality": 0.0965
+      "centrality": 0.08
     },
     {
-      "id": 30,
-      "name": "miR-21",
-      "type": "rna",
-      "paper_count": 25,
-      "centrality": 0.0877
+      "id": 7702,
+      "name": "TLR",
+      "type": "protein",
+      "paper_count": 26,
+      "centrality": 0.0733
     },
     {
       "id": 17,
       "name": "Iba1",
       "type": "protein",
-      "paper_count": 23,
-      "centrality": 0.1404
+      "paper_count": 24,
+      "centrality": 0.12
     },
     {
       "id": 1002,
       "name": "FAD",
       "type": "metabolite",
-      "paper_count": 22,
-      "centrality": 0.0965
+      "paper_count": 23,
+      "centrality": 0.0733
+    },
+    {
+      "id": 7706,
+      "name": "microparticles",
+      "type": "process",
+      "paper_count": 21,
+      "centrality": 0.0733
+    },
+    {
+      "id": 7720,
+      "name": "dopaminylation",
+      "type": "process",
+      "paper_count": 21,
+      "centrality": 0.06
+    },
+    {
+      "id": 8303,
+      "name": "H3Q5dop",
+      "type": "modification",
+      "paper_count": 21,
+      "centrality": 0.06
     },
     {
       "id": 115,
       "name": "catalase",
       "type": "protein",
-      "paper_count": 19,
-      "centrality": 0.1228
+      "paper_count": 20,
+      "centrality": 0.0933
     },
     {
       "id": 13,
       "name": "NfH",
       "type": "protein",
+      "paper_count": 19,
+      "centrality": 0.0933
+    },
+    {
+      "id": 45,
+      "name": "Olink",
+      "type": "drug",
       "paper_count": 18,
-      "centrality": 0.114
+      "centrality": 0.1
     },
     {
       "id": 109,
       "name": "quercetin",
       "type": "drug",
       "paper_count": 18,
-      "centrality": 0.1316
+      "centrality": 0.1
+    },
+    {
+      "id": 7703,
+      "name": "NF-kB",
+      "type": "protein",
+      "paper_count": 18,
+      "centrality": 0.1067
     },
     {
       "id": 104,
       "name": "cAMP",
       "type": "metabolite",
-      "paper_count": 14,
-      "centrality": 0.0965
+      "paper_count": 16,
+      "centrality": 0.08
     },
     {
-      "id": 45,
-      "name": "Olink",
+      "id": 8305,
+      "name": "monoaminylation",
+      "type": "modification",
+      "paper_count": 16,
+      "centrality": 0.0533
+    },
+    {
+      "id": 996,
+      "name": "chloroquine",
       "type": "drug",
-      "paper_count": 13,
-      "centrality": 0.1053
+      "paper_count": 14,
+      "centrality": 0.0733
+    },
+    {
+      "id": 7710,
+      "name": "mitophagy",
+      "type": "pathway",
+      "paper_count": 14,
+      "centrality": 0.06
     },
     {
       "id": 112,
       "name": "HO-1",
       "type": "protein",
-      "paper_count": 12,
-      "centrality": 0.114
+      "paper_count": 13,
+      "centrality": 0.0867
+    },
+    {
+      "id": 8314,
+      "name": "H3K4me3",
+      "type": "modification",
+      "paper_count": 13,
+      "centrality": 0.04
     },
     {
       "id": 108,
       "name": "S29434",
       "type": "drug",
       "paper_count": 11,
-      "centrality": 0.0965
+      "centrality": 0.08
+    },
+    {
+      "id": 7707,
+      "name": "MRL/lpr",
+      "type": "model",
+      "paper_count": 11,
+      "centrality": 0.0067
+    },
+    {
+      "id": 8302,
+      "name": "H3K4me3Q5ser",
+      "type": "modification",
+      "paper_count": 11,
+      "centrality": 0.0467
     },
     {
       "id": 116,
       "name": "4-HNE",
       "type": "metabolite",
       "paper_count": 9,
-      "centrality": 0.0702
+      "centrality": 0.0533
     },
     {
       "id": 128,
       "name": "NMDA receptor",
       "type": "protein",
       "paper_count": 9,
-      "centrality": 0.0526
+      "centrality": 0.04
+    },
+    {
+      "id": 8312,
+      "name": "DCX",
+      "type": "protein",
+      "paper_count": 9,
+      "centrality": 0.0333
     },
     {
       "id": 43,
       "name": "i-STAT TBI",
       "type": "drug",
       "paper_count": 8,
-      "centrality": 0.0439
+      "centrality": 0.04
     },
     {
       "id": 131,
       "name": "VILIP-1",
       "type": "protein",
       "paper_count": 8,
-      "centrality": 0.0877
+      "centrality": 0.0667
     },
     {
-      "id": 996,
-      "name": "chloroquine",
+      "id": 7701,
+      "name": "hydroxychloroquine",
       "type": "drug",
       "paper_count": 8,
-      "centrality": 0.0263
+      "centrality": 0.0267
+    },
+    {
+      "id": 7712,
+      "name": "LC3",
+      "type": "protein",
+      "paper_count": 8,
+      "centrality": 0.0867
     },
     {
       "id": 1001,
       "name": "imatinib",
       "type": "drug",
       "paper_count": 7,
-      "centrality": 0.0263
+      "centrality": 0.02
+    },
+    {
+      "id": 7699,
+      "name": "CNS lupus",
+      "type": "disease",
+      "paper_count": 7,
+      "centrality": 0.0133
+    },
+    {
+      "id": 7713,
+      "name": "p62",
+      "type": "protein",
+      "paper_count": 7,
+      "centrality": 0.08
     },
     {
       "id": 47,
       "name": "QR2 inhibitor",
       "type": "drug",
       "paper_count": 6,
-      "centrality": 0.0789
+      "centrality": 0.06
+    },
+    {
+      "id": 7714,
+      "name": "beclin-1",
+      "type": "protein",
+      "paper_count": 6,
+      "centrality": 0.06
+    },
+    {
+      "id": 8304,
+      "name": "H3Q5his",
+      "type": "modification",
+      "paper_count": 6,
+      "centrality": 0.04
     },
     {
       "id": 29,
       "name": "NEAT1",
       "type": "rna",
       "paper_count": 5,
-      "centrality": 0.0088
+      "centrality": 0.0133
+    },
+    {
+      "id": 126,
+      "name": "Arc",
+      "type": "protein",
+      "paper_count": 5,
+      "centrality": 0.0133
     },
     {
       "id": 1169,
       "name": "IODOMELATONIN",
       "type": "drug",
       "paper_count": 5,
-      "centrality": 0.0351
+      "centrality": 0.0267
     },
     {
       "id": 3,
       "name": "miR-182",
       "type": "rna",
       "paper_count": 4,
-      "centrality": 0.0175
+      "centrality": 0.0133
     },
     {
-      "id": 126,
-      "name": "Arc",
+      "id": 27,
+      "name": "MALAT1",
+      "type": "rna",
+      "paper_count": 4,
+      "centrality": 0.0067
+    },
+    {
+      "id": 119,
+      "name": "PERK",
       "type": "protein",
       "paper_count": 4,
-      "centrality": 0.0175
+      "centrality": 0.0533
+    },
+    {
+      "id": 123,
+      "name": "CHOP",
+      "type": "protein",
+      "paper_count": 4,
+      "centrality": 0.0267
+    },
+    {
+      "id": 127,
+      "name": "AMPA receptor",
+      "type": "protein",
+      "paper_count": 4,
+      "centrality": 0.04
     },
     {
       "id": 997,
       "name": "primaquine",
       "type": "drug",
       "paper_count": 4,
-      "centrality": 0.0263
+      "centrality": 0.02
     },
     {
       "id": 1000,
       "name": "prazosin",
       "type": "drug",
       "paper_count": 4,
-      "centrality": 0.0439
+      "centrality": 0.0333
+    },
+    {
+      "id": 28,
+      "name": "GAS5",
+      "type": "rna",
+      "paper_count": 3,
+      "centrality": 0.0067
     },
     {
       "id": 31,
       "name": "miR-let-7",
       "type": "rna",
       "paper_count": 3,
-      "centrality": 0.0175
-    },
-    {
-      "id": 119,
-      "name": "PERK",
-      "type": "protein",
-      "paper_count": 3,
-      "centrality": 0.0614
-    },
-    {
-      "id": 123,
-      "name": "CHOP",
-      "type": "protein",
-      "paper_count": 3,
-      "centrality": 0.0263
-    },
-    {
-      "id": 127,
-      "name": "AMPA receptor",
-      "type": "protein",
-      "paper_count": 3,
-      "centrality": 0.0351
+      "centrality": 0.0133
     },
     {
       "id": 1178,
       "name": "NILOTINIB",
       "type": "drug",
       "paper_count": 3,
-      "centrality": 0.0175
+      "centrality": 0.0133
     },
     {
-      "id": 27,
-      "name": "MALAT1",
-      "type": "rna",
-      "paper_count": 2,
-      "centrality": 0.0088
+      "id": 7716,
+      "name": "TFEB",
+      "type": "protein",
+      "paper_count": 3,
+      "centrality": 0.02
     },
     {
-      "id": 28,
-      "name": "GAS5",
-      "type": "rna",
+      "id": 8309,
+      "name": "TAF3",
+      "type": "protein",
+      "paper_count": 3,
+      "centrality": 0.0267
+    },
+    {
+      "id": 7,
+      "name": "PKR",
+      "type": "protein",
       "paper_count": 2,
-      "centrality": 0.0088
+      "centrality": 0.02
     },
     {
       "id": 999,
       "name": "casimiroin",
       "type": "drug",
       "paper_count": 2,
-      "centrality": 0.0088
+      "centrality": 0.0067
+    },
+    {
+      "id": 8308,
+      "name": "WDR5",
+      "type": "protein",
+      "paper_count": 2,
+      "centrality": 0.0133
+    },
+    {
+      "id": 8310,
+      "name": "KMT2E",
+      "type": "protein",
+      "paper_count": 2,
+      "centrality": 0.0
     },
     {
       "id": 5,
@@ -497,7 +752,7 @@
       "name": "eIF2\u03b1",
       "type": "protein",
       "paper_count": 1,
-      "centrality": 0.0351
+      "centrality": 0.0267
     },
     {
       "id": 26,
@@ -514,6 +769,20 @@
       "centrality": 0.0
     },
     {
+      "id": 48,
+      "name": "lecanemab",
+      "type": "drug",
+      "paper_count": 1,
+      "centrality": 0.0
+    },
+    {
+      "id": 49,
+      "name": "donanemab",
+      "type": "drug",
+      "paper_count": 1,
+      "centrality": 0.0
+    },
+    {
       "id": 103,
       "name": "DRD1",
       "type": "protein",
@@ -525,7 +794,14 @@
       "name": "ATF4",
       "type": "protein",
       "paper_count": 1,
-      "centrality": 0.0175
+      "centrality": 0.0133
+    },
+    {
+      "id": 125,
+      "name": "CaMKII",
+      "type": "protein",
+      "paper_count": 1,
+      "centrality": 0.02
     },
     {
       "id": 998,
@@ -546,7 +822,7 @@
       "name": "DABIGATRAN ETHYL ESTER",
       "type": "drug",
       "paper_count": 1,
-      "centrality": 0.0088
+      "centrality": 0.0067
     },
     {
       "id": 1185,
@@ -563,11 +839,11 @@
       "centrality": 0.0
     },
     {
-      "id": 7,
-      "name": "PKR",
+      "id": 8307,
+      "name": "POU2F1",
       "type": "protein",
-      "paper_count": 0,
-      "centrality": 0.0175
+      "paper_count": 1,
+      "centrality": 0.0
     },
     {
       "id": 8,
@@ -577,39 +853,18 @@
       "centrality": 0.0
     },
     {
-      "id": 48,
-      "name": "lecanemab",
-      "type": "drug",
-      "paper_count": 0,
-      "centrality": 0.0
-    },
-    {
-      "id": 49,
-      "name": "donanemab",
-      "type": "drug",
-      "paper_count": 0,
-      "centrality": 0.0
-    },
-    {
       "id": 120,
       "name": "GCN2",
       "type": "protein",
       "paper_count": 0,
-      "centrality": 0.0088
+      "centrality": 0.0067
     },
     {
       "id": 124,
       "name": "eIF2B",
       "type": "protein",
       "paper_count": 0,
-      "centrality": 0.0088
-    },
-    {
-      "id": 125,
-      "name": "CaMKII",
-      "type": "protein",
-      "paper_count": 0,
-      "centrality": 0.0263
+      "centrality": 0.0067
     },
     {
       "id": 1003,
@@ -651,7 +906,7 @@
       "name": "C-1311",
       "type": "drug",
       "paper_count": 0,
-      "centrality": 0.0088
+      "centrality": 0.0067
     },
     {
       "id": 1172,
@@ -672,7 +927,7 @@
       "name": "AMINACRINE",
       "type": "drug",
       "paper_count": 0,
-      "centrality": 0.0088
+      "centrality": 0.0067
     },
     {
       "id": 1175,
@@ -686,7 +941,7 @@
       "name": "PF-04418948",
       "type": "drug",
       "paper_count": 0,
-      "centrality": 0.0088
+      "centrality": 0.0067
     },
     {
       "id": 1177,
@@ -859,8 +1114,8 @@
       "relation": "generates",
       "edge_kind": "curated",
       "directed": true,
-      "weight": 72.0,
-      "n_papers": 72.0,
+      "weight": 73.0,
+      "n_papers": 73.0,
       "annotation": null
     },
     {
@@ -899,8 +1154,8 @@
       "relation": "activates",
       "edge_kind": "curated",
       "directed": true,
-      "weight": 17.0,
-      "n_papers": 17.0,
+      "weight": 18.0,
+      "n_papers": 18.0,
       "annotation": null
     },
     {
@@ -1759,8 +2014,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1037.0,
-      "n_papers": 1037.0,
+      "weight": 1058.0,
+      "n_papers": 1058.0,
       "annotation": null
     },
     {
@@ -1769,8 +2024,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 543.0,
-      "n_papers": 543.0,
+      "weight": 557.0,
+      "n_papers": 557.0,
       "annotation": null
     },
     {
@@ -1779,18 +2034,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 496.0,
-      "n_papers": 496.0,
-      "annotation": null
-    },
-    {
-      "source": "mTBI",
-      "target": "PPCS",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 301.0,
-      "n_papers": 301.0,
+      "weight": 512.0,
+      "n_papers": 512.0,
       "annotation": null
     },
     {
@@ -1799,8 +2044,18 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 296.0,
-      "n_papers": 296.0,
+      "weight": 312.0,
+      "n_papers": 312.0,
+      "annotation": null
+    },
+    {
+      "source": "mTBI",
+      "target": "PPCS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 304.0,
+      "n_papers": 304.0,
       "annotation": null
     },
     {
@@ -1809,8 +2064,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 294.0,
-      "n_papers": 294.0,
+      "weight": 299.0,
+      "n_papers": 299.0,
       "annotation": null
     },
     {
@@ -1819,8 +2074,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 293.0,
-      "n_papers": 293.0,
+      "weight": 298.0,
+      "n_papers": 298.0,
       "annotation": null
     },
     {
@@ -1829,18 +2084,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 256.0,
-      "n_papers": 256.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 246.0,
-      "n_papers": 246.0,
+      "weight": 264.0,
+      "n_papers": 264.0,
       "annotation": null
     },
     {
@@ -1849,8 +2094,28 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 246.0,
-      "n_papers": 246.0,
+      "weight": 255.0,
+      "n_papers": 255.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 254.0,
+      "n_papers": 254.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 252.0,
+      "n_papers": 252.0,
       "annotation": null
     },
     {
@@ -1859,8 +2124,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 243.0,
-      "n_papers": 243.0,
+      "weight": 249.0,
+      "n_papers": 249.0,
       "annotation": null
     },
     {
@@ -1869,13 +2134,33 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 242.0,
-      "n_papers": 242.0,
+      "weight": 247.0,
+      "n_papers": 247.0,
       "annotation": null
     },
     {
       "source": "GFAP",
       "target": "NfL",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 234.0,
+      "n_papers": 234.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 230.0,
+      "n_papers": 230.0,
+      "annotation": null
+    },
+    {
+      "source": "UCH-L1",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -1889,13 +2174,23 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 219.0,
-      "n_papers": 219.0,
+      "weight": 228.0,
+      "n_papers": 228.0,
       "annotation": null
     },
     {
       "source": "NfL",
       "target": "tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 219.0,
+      "n_papers": 219.0,
+      "annotation": null
+    },
+    {
+      "source": "neuroinflammation",
+      "target": "Alzheimer",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -1905,22 +2200,12 @@
     },
     {
       "source": "neuroinflammation",
-      "target": "Alzheimer",
+      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 209.0,
-      "n_papers": 209.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "PPCS",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 203.0,
-      "n_papers": 203.0,
+      "weight": 208.0,
+      "n_papers": 208.0,
       "annotation": null
     },
     {
@@ -1929,13 +2214,23 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 203.0,
-      "n_papers": 203.0,
+      "weight": 208.0,
+      "n_papers": 208.0,
       "annotation": null
     },
     {
-      "source": "neuroinflammation",
-      "target": "aging",
+      "source": "TBI",
+      "target": "PPCS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 205.0,
+      "n_papers": 205.0,
+      "annotation": null
+    },
+    {
+      "source": "S100B",
+      "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -1949,18 +2244,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 199.0,
-      "n_papers": 199.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "TBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 197.0,
-      "n_papers": 197.0,
+      "weight": 201.0,
+      "n_papers": 201.0,
       "annotation": null
     },
     {
@@ -1969,8 +2254,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 177.0,
-      "n_papers": 177.0,
+      "weight": 181.0,
+      "n_papers": 181.0,
       "annotation": null
     },
     {
@@ -1979,18 +2264,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 158.0,
-      "n_papers": 158.0,
-      "annotation": null
-    },
-    {
-      "source": "GFAP",
-      "target": "S100B",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 153.0,
-      "n_papers": 153.0,
+      "weight": 162.0,
+      "n_papers": 162.0,
       "annotation": null
     },
     {
@@ -1999,8 +2274,38 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 152.0,
-      "n_papers": 152.0,
+      "weight": 157.0,
+      "n_papers": 157.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "S100B",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 155.0,
+      "n_papers": 155.0,
+      "annotation": null
+    },
+    {
+      "source": "NfL",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 150.0,
+      "n_papers": 150.0,
+      "annotation": null
+    },
+    {
+      "source": "tau",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 149.0,
+      "n_papers": 149.0,
       "annotation": null
     },
     {
@@ -2014,33 +2319,23 @@
       "annotation": null
     },
     {
-      "source": "tau",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 146.0,
-      "n_papers": 146.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 146.0,
-      "n_papers": 146.0,
-      "annotation": null
-    },
-    {
       "source": "UCH-L1",
       "target": "mTBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 137.0,
-      "n_papers": 137.0,
+      "weight": 140.0,
+      "n_papers": 140.0,
+      "annotation": null
+    },
+    {
+      "source": "mTBI",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 135.0,
+      "n_papers": 135.0,
       "annotation": null
     },
     {
@@ -2049,8 +2344,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 129.0,
-      "n_papers": 129.0,
+      "weight": 134.0,
+      "n_papers": 134.0,
       "annotation": null
     },
     {
@@ -2059,8 +2354,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 120.0,
-      "n_papers": 120.0,
+      "weight": 123.0,
+      "n_papers": 123.0,
       "annotation": null
     },
     {
@@ -2069,8 +2364,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 118.0,
-      "n_papers": 118.0,
+      "weight": 120.0,
+      "n_papers": 120.0,
       "annotation": null
     },
     {
@@ -2089,8 +2384,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 112.0,
-      "n_papers": 112.0,
+      "weight": 114.0,
+      "n_papers": 114.0,
       "annotation": null
     },
     {
@@ -2099,8 +2394,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 109.0,
-      "n_papers": 109.0,
+      "weight": 112.0,
+      "n_papers": 112.0,
       "annotation": null
     },
     {
@@ -2109,28 +2404,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 106.0,
-      "n_papers": 106.0,
-      "annotation": null
-    },
-    {
-      "source": "mTBI",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 103.0,
-      "n_papers": 103.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "tau",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 102.0,
-      "n_papers": 102.0,
+      "weight": 109.0,
+      "n_papers": 109.0,
       "annotation": null
     },
     {
@@ -2139,8 +2414,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 101.0,
-      "n_papers": 101.0,
+      "weight": 106.0,
+      "n_papers": 106.0,
       "annotation": null
     },
     {
@@ -2149,8 +2424,58 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 101.0,
-      "n_papers": 101.0,
+      "weight": 106.0,
+      "n_papers": 106.0,
+      "annotation": null
+    },
+    {
+      "source": "UCH-L1",
+      "target": "tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 105.0,
+      "n_papers": 105.0,
+      "annotation": null
+    },
+    {
+      "source": "mTBI",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 104.0,
+      "n_papers": 104.0,
+      "annotation": null
+    },
+    {
+      "source": "tau",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 99.0,
+      "n_papers": 99.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "TBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 98.0,
+      "n_papers": 98.0,
+      "annotation": null
+    },
+    {
+      "source": "p-tau",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 98.0,
+      "n_papers": 98.0,
       "annotation": null
     },
     {
@@ -2164,23 +2489,13 @@
       "annotation": null
     },
     {
-      "source": "p-tau",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 97.0,
-      "n_papers": 97.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
+      "source": "ROS",
       "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 94.0,
-      "n_papers": 94.0,
+      "weight": 95.0,
+      "n_papers": 95.0,
       "annotation": null
     },
     {
@@ -2189,18 +2504,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 93.0,
-      "n_papers": 93.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "TBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 91.0,
-      "n_papers": 91.0,
+      "weight": 95.0,
+      "n_papers": 95.0,
       "annotation": null
     },
     {
@@ -2214,23 +2519,13 @@
       "annotation": null
     },
     {
-      "source": "A\u03b242",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 87.0,
-      "n_papers": 87.0,
-      "annotation": null
-    },
-    {
       "source": "GFAP",
       "target": "NSE",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 86.0,
-      "n_papers": 86.0,
+      "weight": 89.0,
+      "n_papers": 89.0,
       "annotation": null
     },
     {
@@ -2239,8 +2534,28 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 85.0,
-      "n_papers": 85.0,
+      "weight": 89.0,
+      "n_papers": 89.0,
+      "annotation": null
+    },
+    {
+      "source": "A\u03b242",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 88.0,
+      "n_papers": 88.0,
+      "annotation": null
+    },
+    {
+      "source": "NfL",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 87.0,
+      "n_papers": 87.0,
       "annotation": null
     },
     {
@@ -2249,8 +2564,18 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 83.0,
-      "n_papers": 83.0,
+      "weight": 85.0,
+      "n_papers": 85.0,
+      "annotation": null
+    },
+    {
+      "source": "neuroinflammation",
+      "target": "BBB",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 82.0,
+      "n_papers": 82.0,
       "annotation": null
     },
     {
@@ -2275,7 +2600,7 @@
     },
     {
       "source": "S100B",
-      "target": "tau",
+      "target": "NSE",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2285,7 +2610,17 @@
     },
     {
       "source": "S100B",
-      "target": "NSE",
+      "target": "tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 76.0,
+      "n_papers": 76.0,
+      "annotation": null
+    },
+    {
+      "source": "SLE",
+      "target": "anti-dsDNA",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2304,13 +2639,13 @@
       "annotation": null
     },
     {
-      "source": "neuroinflammation",
-      "target": "BBB",
+      "source": "NfL",
+      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 75.0,
-      "n_papers": 75.0,
+      "weight": 74.0,
+      "n_papers": 74.0,
       "annotation": null
     },
     {
@@ -2319,18 +2654,28 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 72.0,
-      "n_papers": 72.0,
+      "weight": 73.0,
+      "n_papers": 73.0,
       "annotation": null
     },
     {
-      "source": "NfL",
-      "target": "aging",
+      "source": "S100B",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 72.0,
-      "n_papers": 72.0,
+      "weight": 73.0,
+      "n_papers": 73.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 71.0,
+      "n_papers": 71.0,
       "annotation": null
     },
     {
@@ -2344,8 +2689,8 @@
       "annotation": null
     },
     {
-      "source": "GFAP",
-      "target": "neuroinflammation",
+      "source": "BBB",
+      "target": "Alzheimer",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2354,8 +2699,8 @@
       "annotation": null
     },
     {
-      "source": "BBB",
-      "target": "Alzheimer",
+      "source": "TBI",
+      "target": "GOS-E",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2364,8 +2709,8 @@
       "annotation": null
     },
     {
-      "source": "TBI",
-      "target": "GOS-E",
+      "source": "neuroinflammation",
+      "target": "mTBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2394,16 +2739,6 @@
       "annotation": null
     },
     {
-      "source": "neuroinflammation",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 64.0,
-      "n_papers": 64.0,
-      "annotation": null
-    },
-    {
       "source": "NfL",
       "target": "Simoa",
       "relation": "co-occurs",
@@ -2429,8 +2764,48 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
+      "weight": 60.0,
+      "n_papers": 60.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "H3Q5ser",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 60.0,
+      "n_papers": 60.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
       "weight": 59.0,
       "n_papers": 59.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 58.0,
+      "n_papers": 58.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "melatonin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 58.0,
+      "n_papers": 58.0,
       "annotation": null
     },
     {
@@ -2444,63 +2819,13 @@
       "annotation": null
     },
     {
-      "source": "GFAP",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 57.0,
-      "n_papers": 57.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 57.0,
-      "n_papers": 57.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 57.0,
-      "n_papers": 57.0,
-      "annotation": null
-    },
-    {
       "source": "tau",
       "target": "NSE",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 56.0,
-      "n_papers": 56.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "p-tau",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 56.0,
-      "n_papers": 56.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 54.0,
-      "n_papers": 54.0,
+      "weight": 58.0,
+      "n_papers": 58.0,
       "annotation": null
     },
     {
@@ -2509,8 +2834,28 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 54.0,
-      "n_papers": 54.0,
+      "weight": 57.0,
+      "n_papers": 57.0,
+      "annotation": null
+    },
+    {
+      "source": "NfL",
+      "target": "p-tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 57.0,
+      "n_papers": 57.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "oxidative stress",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 55.0,
+      "n_papers": 55.0,
       "annotation": null
     },
     {
@@ -2529,8 +2874,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 51.0,
-      "n_papers": 51.0,
+      "weight": 52.0,
+      "n_papers": 52.0,
       "annotation": null
     },
     {
@@ -2549,13 +2894,43 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 49.0,
-      "n_papers": 49.0,
+      "weight": 50.0,
+      "n_papers": 50.0,
       "annotation": null
     },
     {
       "source": "GFAP",
       "target": "p-tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 49.0,
+      "n_papers": 49.0,
+      "annotation": null
+    },
+    {
+      "source": "SLE",
+      "target": "rheumatoid arthritis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 48.0,
+      "n_papers": 48.0,
+      "annotation": null
+    },
+    {
+      "source": "IL-6",
+      "target": "TNF-\u03b1",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 48.0,
+      "n_papers": 48.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "neurogenesis",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2584,6 +2959,16 @@
       "annotation": null
     },
     {
+      "source": "SLE",
+      "target": "interferon-alpha",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 47.0,
+      "n_papers": 47.0,
+      "annotation": null
+    },
+    {
       "source": "tau",
       "target": "Simoa",
       "relation": "co-occurs",
@@ -2591,6 +2976,16 @@
       "directed": false,
       "weight": 46.0,
       "n_papers": 46.0,
+      "annotation": null
+    },
+    {
+      "source": "mTBI",
+      "target": "NSE",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 45.0,
+      "n_papers": 45.0,
       "annotation": null
     },
     {
@@ -2604,8 +2999,18 @@
       "annotation": null
     },
     {
-      "source": "mTBI",
-      "target": "NSE",
+      "source": "p-tau",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 45.0,
+      "n_papers": 45.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "IL-6",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2624,18 +3029,8 @@
       "annotation": null
     },
     {
-      "source": "p-tau",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 44.0,
-      "n_papers": 44.0,
-      "annotation": null
-    },
-    {
-      "source": "GFAP",
-      "target": "IL-6",
+      "source": "aging",
+      "target": "neurogenesis",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2649,23 +3044,23 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 42.0,
-      "n_papers": 42.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "TNF-\u03b1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 41.0,
-      "n_papers": 41.0,
+      "weight": 43.0,
+      "n_papers": 43.0,
       "annotation": null
     },
     {
       "source": "IL-6",
       "target": "mTBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 42.0,
+      "n_papers": 42.0,
+      "annotation": null
+    },
+    {
+      "source": "NSE",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2681,6 +3076,16 @@
       "directed": false,
       "weight": 41.0,
       "n_papers": 41.0,
+      "annotation": null
+    },
+    {
+      "source": "IL-6",
+      "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 39.0,
+      "n_papers": 39.0,
       "annotation": null
     },
     {
@@ -2694,13 +3099,33 @@
       "annotation": null
     },
     {
-      "source": "IL-6",
-      "target": "neuroinflammation",
+      "source": "IL-1\u03b2",
+      "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
       "weight": 38.0,
       "n_papers": 38.0,
+      "annotation": null
+    },
+    {
+      "source": "TNF-\u03b1",
+      "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 37.0,
+      "n_papers": 37.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "GOS-E",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 37.0,
+      "n_papers": 37.0,
       "annotation": null
     },
     {
@@ -2714,8 +3139,18 @@
       "annotation": null
     },
     {
-      "source": "GFAP",
-      "target": "GOS-E",
+      "source": "ROS",
+      "target": "glutathione",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 36.0,
+      "n_papers": 36.0,
+      "annotation": null
+    },
+    {
+      "source": "tau",
+      "target": "BBB",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2734,38 +3169,8 @@
       "annotation": null
     },
     {
-      "source": "ROS",
-      "target": "glutathione",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 35.0,
-      "n_papers": 35.0,
-      "annotation": null
-    },
-    {
-      "source": "tau",
+      "source": "oxidative stress",
       "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 35.0,
-      "n_papers": 35.0,
-      "annotation": null
-    },
-    {
-      "source": "TNF-\u03b1",
-      "target": "neuroinflammation",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 35.0,
-      "n_papers": 35.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-1\u03b2",
-      "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2776,6 +3181,16 @@
     {
       "source": "NQO1",
       "target": "ROS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 34.0,
+      "n_papers": 34.0,
+      "annotation": null
+    },
+    {
+      "source": "ROS",
+      "target": "BBB",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2814,8 +3229,18 @@
       "annotation": null
     },
     {
-      "source": "oxidative stress",
-      "target": "BBB",
+      "source": "Alzheimer",
+      "target": "neurogenesis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 33.0,
+      "n_papers": 33.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "serotonin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2825,7 +3250,7 @@
     },
     {
       "source": "ROS",
-      "target": "BBB",
+      "target": "SOD",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2834,8 +3259,38 @@
       "annotation": null
     },
     {
-      "source": "ROS",
-      "target": "SOD",
+      "source": "aging",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 31.0,
+      "n_papers": 31.0,
+      "annotation": null
+    },
+    {
+      "source": "H3Q5ser",
+      "target": "serotonin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 31.0,
+      "n_papers": 31.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "MT3",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 30.0,
+      "n_papers": 30.0,
+      "annotation": null
+    },
+    {
+      "source": "IL-6",
+      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2854,7 +3309,7 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
+      "source": "melatonin",
       "target": "MT3",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
@@ -2884,8 +3339,8 @@
       "annotation": null
     },
     {
-      "source": "IL-6",
-      "target": "aging",
+      "source": "UCH-L1",
+      "target": "GOS-E",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2914,8 +3369,8 @@
       "annotation": null
     },
     {
-      "source": "melatonin",
-      "target": "MT3",
+      "source": "IL-6",
+      "target": "Alzheimer",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2924,8 +3379,8 @@
       "annotation": null
     },
     {
-      "source": "UCH-L1",
-      "target": "GOS-E",
+      "source": "BDNF",
+      "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2944,18 +3399,8 @@
       "annotation": null
     },
     {
-      "source": "IL-6",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 27.0,
-      "n_papers": 27.0,
-      "annotation": null
-    },
-    {
-      "source": "BDNF",
-      "target": "TBI",
+      "source": "TNF-\u03b1",
+      "target": "IL-1\u03b2",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2974,6 +3419,26 @@
       "annotation": null
     },
     {
+      "source": "ROS",
+      "target": "mTBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 26.0,
+      "n_papers": 26.0,
+      "annotation": null
+    },
+    {
+      "source": "Alzheimer",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 26.0,
+      "n_papers": 26.0,
+      "annotation": null
+    },
+    {
       "source": "p-tau",
       "target": "neuroinflammation",
       "relation": "co-occurs",
@@ -2984,8 +3449,8 @@
       "annotation": null
     },
     {
-      "source": "ROS",
-      "target": "mTBI",
+      "source": "oxidative stress",
+      "target": "SOD",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -2996,6 +3461,16 @@
     {
       "source": "A\u03b242",
       "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 25.0,
+      "n_papers": 25.0,
+      "annotation": null
+    },
+    {
+      "source": "A\u03b242",
+      "target": "mTBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3024,8 +3499,18 @@
       "annotation": null
     },
     {
-      "source": "oxidative stress",
-      "target": "SOD",
+      "source": "ROS",
+      "target": "tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 24.0,
+      "n_papers": 24.0,
+      "annotation": null
+    },
+    {
+      "source": "tau",
+      "target": "oxidative stress",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3044,6 +3529,16 @@
       "annotation": null
     },
     {
+      "source": "IL-1\u03b2",
+      "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 24.0,
+      "n_papers": 24.0,
+      "annotation": null
+    },
+    {
       "source": "mTBI",
       "target": "GOS-E",
       "relation": "co-occurs",
@@ -3054,7 +3549,7 @@
       "annotation": null
     },
     {
-      "source": "A\u03b242",
+      "source": "oxidative stress",
       "target": "mTBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
@@ -3064,33 +3559,43 @@
       "annotation": null
     },
     {
-      "source": "TNF-\u03b1",
-      "target": "IL-1\u03b2",
+      "source": "GOS-E",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "tau",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
+      "weight": 24.0,
+      "n_papers": 24.0,
       "annotation": null
     },
     {
       "source": "tau",
-      "target": "oxidative stress",
+      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
+      "weight": 24.0,
+      "n_papers": 24.0,
+      "annotation": null
+    },
+    {
+      "source": "TNF-\u03b1",
+      "target": "mTBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 24.0,
+      "n_papers": 24.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "TGM2",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 24.0,
+      "n_papers": 24.0,
       "annotation": null
     },
     {
@@ -3124,16 +3629,6 @@
       "annotation": null
     },
     {
-      "source": "oxidative stress",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
-      "annotation": null
-    },
-    {
       "source": "mTBI",
       "target": "aging",
       "relation": "co-occurs",
@@ -3144,28 +3639,18 @@
       "annotation": null
     },
     {
-      "source": "tau",
-      "target": "MBP",
+      "source": "neuroinflammation",
+      "target": "LPS",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
+      "weight": 22.0,
+      "n_papers": 22.0,
       "annotation": null
     },
     {
-      "source": "TNF-\u03b1",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 23.0,
-      "n_papers": 23.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-1\u03b2",
-      "target": "neuroinflammation",
+      "source": "TGM2",
+      "target": "H3Q5ser",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3176,6 +3661,36 @@
     {
       "source": "S100B",
       "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
+      "source": "neuroinflammation",
+      "target": "neurogenesis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
+      "source": "Alzheimer",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "LPS",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3204,8 +3719,48 @@
       "annotation": null
     },
     {
+      "source": "dopaminylation",
+      "target": "H3Q5dop",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
       "source": "oxidative stress",
       "target": "NRH",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 20.0,
+      "n_papers": 20.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "FAD",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 20.0,
+      "n_papers": 20.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "Nrf2",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 20.0,
+      "n_papers": 20.0,
+      "annotation": null
+    },
+    {
+      "source": "mTBI",
+      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3244,6 +3799,16 @@
       "annotation": null
     },
     {
+      "source": "Alzheimer",
+      "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 20.0,
+      "n_papers": 20.0,
+      "annotation": null
+    },
+    {
       "source": "GFAP",
       "target": "TNF-\u03b1",
       "relation": "co-occurs",
@@ -3264,38 +3829,8 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
-      "target": "FAD",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 19.0,
-      "n_papers": 19.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "Nrf2",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 19.0,
-      "n_papers": 19.0,
-      "annotation": null
-    },
-    {
       "source": "TNF-\u03b1",
       "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 19.0,
-      "n_papers": 19.0,
-      "annotation": null
-    },
-    {
-      "source": "mTBI",
-      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3316,16 +3851,6 @@
     {
       "source": "GFAP",
       "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 19.0,
-      "n_papers": 19.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3364,8 +3889,48 @@
       "annotation": null
     },
     {
+      "source": "ROS",
+      "target": "Nrf2",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
       "source": "dopamine",
       "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
+      "source": "IL-6",
+      "target": "SLE",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
+      "source": "aging",
+      "target": "lysosome",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
+      "source": "NfH",
+      "target": "TBI",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3394,8 +3959,28 @@
       "annotation": null
     },
     {
+      "source": "ROS",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
       "source": "NfL",
       "target": "PPCS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 18.0,
+      "n_papers": 18.0,
+      "annotation": null
+    },
+    {
+      "source": "TGM2",
+      "target": "serotonin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3415,7 +4000,7 @@
     },
     {
       "source": "ROS",
-      "target": "Nrf2",
+      "target": "dopamine",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3424,8 +4009,8 @@
       "annotation": null
     },
     {
-      "source": "NfH",
-      "target": "TBI",
+      "source": "TNF-\u03b1",
+      "target": "SLE",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3474,6 +4059,16 @@
       "annotation": null
     },
     {
+      "source": "TBI",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 17.0,
+      "n_papers": 17.0,
+      "annotation": null
+    },
+    {
       "source": "UCH-L1",
       "target": "Simoa",
       "relation": "co-occurs",
@@ -3504,8 +4099,68 @@
       "annotation": null
     },
     {
+      "source": "S100B",
+      "target": "IL-6",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "microparticles",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
+      "source": "IL-6",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
+      "source": "tau",
+      "target": "GOS-E",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
+      "source": "UCH-L1",
+      "target": "Alzheimer",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
       "source": "UCH-L1",
       "target": "p-tau",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 16.0,
+      "n_papers": 16.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "monoaminylation",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3535,6 +4190,16 @@
     },
     {
       "source": "NQO2",
+      "target": "Nrf2",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 15.0,
+      "n_papers": 15.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
       "target": "dopamine",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
@@ -3544,8 +4209,8 @@
       "annotation": null
     },
     {
-      "source": "ROS",
-      "target": "dopamine",
+      "source": "MBP",
+      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3574,8 +4239,8 @@
       "annotation": null
     },
     {
-      "source": "S100B",
-      "target": "IL-6",
+      "source": "ROS",
+      "target": "neurogenesis",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3614,18 +4279,8 @@
       "annotation": null
     },
     {
-      "source": "tau",
-      "target": "GOS-E",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 15.0,
-      "n_papers": 15.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "Alzheimer",
+      "source": "aging",
+      "target": "mTOR",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3644,23 +4299,33 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
-      "target": "Nrf2",
+      "source": "neuroinflammation",
+      "target": "autophagy",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 14.0,
-      "n_papers": 14.0,
+      "weight": 15.0,
+      "n_papers": 15.0,
       "annotation": null
     },
     {
-      "source": "MBP",
-      "target": "aging",
+      "source": "Simoa",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 14.0,
-      "n_papers": 14.0,
+      "weight": 15.0,
+      "n_papers": 15.0,
+      "annotation": null
+    },
+    {
+      "source": "BBB",
+      "target": "neurogenesis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 15.0,
+      "n_papers": 15.0,
       "annotation": null
     },
     {
@@ -3696,6 +4361,26 @@
     {
       "source": "BDNF",
       "target": "NSE",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 14.0,
+      "n_papers": 14.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "neurogenesis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 14.0,
+      "n_papers": 14.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "autophagy",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3754,8 +4439,28 @@
       "annotation": null
     },
     {
+      "source": "neuroinflammation",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 14.0,
+      "n_papers": 14.0,
+      "annotation": null
+    },
+    {
       "source": "NQO1",
       "target": "glutathione",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 13.0,
+      "n_papers": 13.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "dopamine",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3796,6 +4501,16 @@
     {
       "source": "IL-6",
       "target": "oxidative stress",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 13.0,
+      "n_papers": 13.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "Alzheimer",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3874,6 +4589,16 @@
       "annotation": null
     },
     {
+      "source": "IL-1\u03b2",
+      "target": "mTBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 13.0,
+      "n_papers": 13.0,
+      "annotation": null
+    },
+    {
       "source": "NfL",
       "target": "TNF-\u03b1",
       "relation": "co-occurs",
@@ -3884,8 +4609,8 @@
       "annotation": null
     },
     {
-      "source": "oxidative stress",
-      "target": "dopamine",
+      "source": "aging",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3894,8 +4619,18 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
-      "target": "Alzheimer",
+      "source": "oxidative stress",
+      "target": "HO-1",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "aging",
+      "target": "LPS",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3906,6 +4641,76 @@
     {
       "source": "S100B",
       "target": "PPCS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "Iba1",
+      "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "MBP",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "SLE",
+      "target": "TLR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "S100B",
+      "target": "BDNF",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "BDNF",
+      "target": "mTBI",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "Alzheimer",
+      "target": "mTOR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
+      "source": "p-tau",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -3954,7 +4759,7 @@
       "annotation": null
     },
     {
-      "source": "oxidative stress",
+      "source": "ROS",
       "target": "HO-1",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
@@ -3974,8 +4779,8 @@
       "annotation": null
     },
     {
-      "source": "Iba1",
-      "target": "neuroinflammation",
+      "source": "SLE",
+      "target": "MRL/lpr",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4004,28 +4809,18 @@
       "annotation": null
     },
     {
-      "source": "S100B",
-      "target": "BDNF",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 11.0,
-      "n_papers": 11.0,
-      "annotation": null
-    },
-    {
-      "source": "BDNF",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 11.0,
-      "n_papers": 11.0,
-      "annotation": null
-    },
-    {
       "source": "TBI",
       "target": "melatonin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
+      "source": "ROS",
+      "target": "mTOR",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4054,6 +4849,56 @@
       "annotation": null
     },
     {
+      "source": "dopamine",
+      "target": "dopaminylation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
+      "source": "dopamine",
+      "target": "H3Q5dop",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
+      "source": "Alzheimer",
+      "target": "lysosome",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "dopaminylation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "H3Q5dop",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 11.0,
+      "n_papers": 11.0,
+      "annotation": null
+    },
+    {
       "source": "Alzheimer",
       "target": "NSE",
       "relation": "co-occurs",
@@ -4074,8 +4919,18 @@
       "annotation": null
     },
     {
+      "source": "Alzheimer",
+      "target": "LPS",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
       "source": "ROS",
-      "target": "HO-1",
+      "target": "SLE",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4094,8 +4949,48 @@
       "annotation": null
     },
     {
-      "source": "IL-1\u03b2",
-      "target": "mTBI",
+      "source": "BBB",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "GFAP",
+      "target": "NfH",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "mTOR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "autophagy",
+      "target": "mTOR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "neuroinflammation",
+      "target": "MBP",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4114,8 +5009,68 @@
       "annotation": null
     },
     {
+      "source": "TBI",
+      "target": "TLR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "Olink",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
       "source": "UCH-L1",
       "target": "neuroinflammation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "dopaminylation",
+      "target": "H3Q5ser",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "H3Q5ser",
+      "target": "H3Q5dop",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "H3K4me3Q5ser",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 10.0,
+      "n_papers": 10.0,
+      "annotation": null
+    },
+    {
+      "source": "H3Q5ser",
+      "target": "H3K4me3Q5ser",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4224,6 +5179,26 @@
       "annotation": null
     },
     {
+      "source": "dopamine",
+      "target": "serotonin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 9.0,
+      "n_papers": 9.0,
+      "annotation": null
+    },
+    {
+      "source": "Nrf2",
+      "target": "HO-1",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 9.0,
+      "n_papers": 9.0,
+      "annotation": null
+    },
+    {
       "source": "S100B",
       "target": "BBB",
       "relation": "co-occurs",
@@ -4234,8 +5209,8 @@
       "annotation": null
     },
     {
-      "source": "GFAP",
-      "target": "NfH",
+      "source": "S100B",
+      "target": "aging",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4244,8 +5219,8 @@
       "annotation": null
     },
     {
-      "source": "S100B",
-      "target": "aging",
+      "source": "autophagy",
+      "target": "lysosome",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4274,8 +5249,28 @@
       "annotation": null
     },
     {
-      "source": "TBI",
-      "target": "Olink",
+      "source": "Quanterix",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 9.0,
+      "n_papers": 9.0,
+      "annotation": null
+    },
+    {
+      "source": "ROS",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 9.0,
+      "n_papers": 9.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4304,6 +5299,16 @@
       "annotation": null
     },
     {
+      "source": "NSE",
+      "target": "GOS-E",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 9.0,
+      "n_papers": 9.0,
+      "annotation": null
+    },
+    {
       "source": "neuroinflammation",
       "target": "Nrf2",
       "relation": "co-occurs",
@@ -4311,6 +5316,36 @@
       "directed": false,
       "weight": 9.0,
       "n_papers": 9.0,
+      "annotation": null
+    },
+    {
+      "source": "chloroquine",
+      "target": "SLE",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "chloroquine",
+      "target": "hydroxychloroquine",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "SLE",
+      "target": "hydroxychloroquine",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
       "annotation": null
     },
     {
@@ -4326,6 +5361,36 @@
     {
       "source": "NRH",
       "target": "resveratrol",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "interferon-alpha",
+      "target": "anti-dsDNA",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "TNF-\u03b1",
+      "target": "LPS",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4384,8 +5449,18 @@
       "annotation": null
     },
     {
-      "source": "Nrf2",
-      "target": "HO-1",
+      "source": "IL-6",
+      "target": "BBB",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "BDNF",
+      "target": "IL-6",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4396,6 +5471,26 @@
     {
       "source": "CTE",
       "target": "aging",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "NQO2",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "autophagy",
+      "target": "LC3",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4424,8 +5519,28 @@
       "annotation": null
     },
     {
+      "source": "TNF-\u03b1",
+      "target": "ubiquitin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
       "source": "NfL",
       "target": "MBP",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "ROS",
+      "target": "LPS",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4455,7 +5570,37 @@
     },
     {
       "source": "neuroinflammation",
-      "target": "MBP",
+      "target": "mTOR",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "ROS",
+      "target": "mitophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "Alzheimer",
+      "target": "mitophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "serotonylation",
+      "target": "H3K4me3",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4466,6 +5611,26 @@
     {
       "source": "neuroinflammation",
       "target": "SOD",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "H3Q5ser",
+      "target": "monoaminylation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 8.0,
+      "n_papers": 8.0,
+      "annotation": null
+    },
+    {
+      "source": "BDNF",
+      "target": "neurogenesis",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4504,8 +5669,8 @@
       "annotation": null
     },
     {
-      "source": "NSE",
-      "target": "GOS-E",
+      "source": "TBI",
+      "target": "mTOR",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4566,6 +5731,16 @@
     {
       "source": "NRH",
       "target": "dopamine",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "rheumatoid arthritis",
+      "target": "anti-dsDNA",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4614,6 +5789,26 @@
       "annotation": null
     },
     {
+      "source": "GFAP",
+      "target": "neurogenesis",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "TBI",
+      "target": "DCX",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
       "source": "PPCS",
       "target": "NSE",
       "relation": "co-occurs",
@@ -4625,7 +5820,7 @@
     },
     {
       "source": "NQO2",
-      "target": "aging",
+      "target": "imatinib",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4634,8 +5829,8 @@
       "annotation": null
     },
     {
-      "source": "NQO2",
-      "target": "imatinib",
+      "source": "neuroinflammation",
+      "target": "TLR",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4664,28 +5859,18 @@
       "annotation": null
     },
     {
+      "source": "S100B",
+      "target": "NfH",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
       "source": "PPCS",
       "target": "CTE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 7.0,
-      "n_papers": 7.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 7.0,
-      "n_papers": 7.0,
-      "annotation": null
-    },
-    {
-      "source": "BDNF",
-      "target": "IL-6",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -4724,6 +5909,16 @@
       "annotation": null
     },
     {
+      "source": "SLE",
+      "target": "CNS lupus",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
       "source": "NfL",
       "target": "BDNF",
       "relation": "co-occurs",
@@ -4774,6 +5969,66 @@
       "annotation": null
     },
     {
+      "source": "tau",
+      "target": "autophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "oxidative stress",
+      "target": "mitophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "H3Q5ser",
+      "target": "H3K4me3",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "aging",
+      "target": "mitophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "neuroinflammation",
+      "target": "mitophagy",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "H3K4me3Q5ser",
+      "target": "serotonin",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
       "source": "GFAP",
       "target": "i-STAT TBI",
       "relation": "co-occurs",
@@ -4794,1033 +6049,33 @@
       "annotation": null
     },
     {
-      "source": "quercetin",
-      "target": "aging",
+      "source": "BBB",
+      "target": "autophagy",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
       "weight": 7.0,
       "n_papers": 7.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 7.0,
-      "n_papers": 7.0,
-      "annotation": null
-    },
-    {
-      "source": "Nrf2",
-      "target": "glutathione",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "quercetin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "quercetin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "MBP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "resveratrol",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO1",
-      "target": "resveratrol",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO1",
-      "target": "MT3",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "TNF-\u03b1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "NSE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "NSE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "cAMP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO1",
-      "target": "SOD",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "NfH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NfH",
-      "target": "IL-6",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "MBP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "resveratrol",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "glutathione",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "NfH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "BBB",
-      "target": "PPCS",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "Simoa",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "miR-21",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "p-tau",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "MBP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "HO-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "VILIP-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "TNF-\u03b1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "tau",
-      "target": "Olink",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "quercetin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 6.0,
-      "n_papers": 6.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "IODOMELATONIN",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "melatonin",
-      "target": "IODOMELATONIN",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "MT3",
-      "target": "IODOMELATONIN",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "MBP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "glutathione",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "resveratrol",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NRH",
-      "target": "MT3",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "resveratrol",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "HO-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "cAMP",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "S29434",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NfH",
-      "target": "NSE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "QR2 inhibitor",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "Iba1",
-      "target": "Alzheimer",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "BDNF",
-      "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "BBB",
-      "target": "NSE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "TNF-\u03b1",
-      "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "BDNF",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "PPCS",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "TNF-\u03b1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NfH",
-      "target": "mTBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "Simoa",
-      "target": "GOS-E",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "A\u03b242",
-      "target": "BBB",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "VILIP-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "CTE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "NSE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "IL-1\u03b2",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "p-tau",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "A\u03b242",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "TNF-\u03b1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "A\u03b242",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "CTE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "TNF-\u03b1",
-      "target": "PPCS",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "tau",
-      "target": "Iba1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "Simoa",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "GFAP",
-      "target": "Olink",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NfL",
-      "target": "Olink",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "p-tau",
-      "target": "Quanterix",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO1",
-      "target": "quercetin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "primaquine",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "quercetin",
-      "target": "resveratrol",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "resveratrol",
-      "target": "MT3",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "IL-1\u03b2",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "HO-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "HO-1",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NMDA receptor",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "cAMP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "4-HNE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "4-HNE",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "S29434",
-      "target": "melatonin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "melatonin",
-      "target": "prazosin",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "UCH-L1",
-      "target": "NfH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "Iba1",
-      "target": "IL-6",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "Alzheimer",
-      "target": "NRH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NRH",
-      "target": "S29434",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "Iba1",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "neuroinflammation",
-      "target": "cAMP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NEAT1",
-      "target": "TBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "mTBI",
-      "target": "cAMP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "TBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "TNF-\u03b1",
-      "target": "MBP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "IL-6",
-      "target": "glutathione",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "cAMP",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "CTE",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "tau",
-      "target": "IL-1\u03b2",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "HO-1",
-      "target": "aging",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "miR-21",
-      "target": "neuroinflammation",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "BDNF",
-      "target": "SOD",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
-      "annotation": null
-    },
-    {
-      "source": "BBB",
-      "target": "dopamine",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
       "annotation": null
     },
     {
       "source": "PPCS",
-      "target": "melatonin",
+      "target": "ubiquitin",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 4.0,
-      "n_papers": 4.0,
+      "weight": 7.0,
+      "n_papers": 7.0,
+      "annotation": null
+    },
+    {
+      "source": "TGM2",
+      "target": "monoaminylation",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 7.0,
+      "n_papers": 7.0,
       "annotation": null
     }
   ]

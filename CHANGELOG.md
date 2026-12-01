@@ -11,6 +11,43 @@ Dates are ISO-8601 (`YYYY-MM-DD`). Paper counts reflect the database at each rel
 
 ## [Unreleased]
 
+### Changed — PubMed sweep, KB to 5,150 papers (2026-12-01)
+- `python3 build_kb.py` over all 19 clusters: **+159 papers (4,991 → 5,150)**, graph rebuilt,
+  FTS index rebuilt, `knowledge_graph.json`, `paper_summaries.md` and `claude_context.json`
+  re-exported.
+- **Measured after rebuild:** 5,150 papers, 151 entities (unchanged), 13,736 paper-entity links
+  (was 13,325), 1,579 graph edges (was 1,556). Year range now 1975–2027.
+- New papers by cluster: lupus_biomarkers 63, aging_neuro 18, tbi_panel_poc 13, tbi_proteomics 13,
+  exosomal_rna 12, gfap_uchl1 10, nfl_tau 9, tbi_mild_blood 8, nqo2 5, histone_serotonylation 4,
+  ppcs_prognosis 4.
+- **Most relevant new paper: PMID 42975153** (Biochemistry 2026), "Quinone Reductase 2 Dimerization
+  is Dynamically Driven by Ligand Binding" — native mass spectrometry shows QR2 dimerisation is
+  ligand-dependent and decoupled from reductase activity: FAD and FMN both stabilise the dimer,
+  GTP drives it concentration-dependently, and the inhibitor YB537 promotes the dimer while
+  abolishing activity.
+- This release also carries the `histone_serotonylation` cluster and the 13 H3Q5ser entities added
+  on 2026-10-21 (entry below), which had not been committed before now.
+
+### Added — programme milestones due end of March (2026-10-22)
+- `04_reference/PROJECT_MILESTONES_end-March.md`: the team-wide milestone list (TH-1…TH-5 for
+  Tel HaShomer, HF-1…HF-5 for Haifa), filed verbatim with cross-site dependencies, repo pointers
+  and open questions. Year not stated in the source; reads as 31.03.2027, unconfirmed.
+- Root `CLAUDE.md` gained a **Programme milestones** section; `05_analysis/CLAUDE.md` gained a
+  pointer to the Haifa share (HF-1…HF-4).
+
+### Added — `histone_serotonylation` cluster and the H3Q5ser entity axis (2026-10-21)
+- New PubMed cluster `histone_serotonylation` in `kb/fetch_papers.py`, **148 papers**. The existing
+  `qr2_serotonylation` cluster requires NQO2/QR2 in the same query, so it missed the
+  writer/eraser/reader literature almost entirely (it held 4 papers, 3 of them off-topic).
+- **13 new entities** in `kb/build_graph.py::ENTITY_SEEDS`: H3Q5ser, H3K4me3Q5ser, H3Q5dop,
+  H3Q5his, monoaminylation, TGM2, POU2F1, WDR5, TAF3, KMT2E, serotonin, DCX, neurogenesis, H3K4me3.
+- Two papers inserted manually (`source='manual'`): PMID 31079897 (KMT2E haploinsufficiency causes
+  O'Donnell-Luria-Rodan syndrome) and PMID 36831225 (TG2 in hippocampal neurogenesis after TBI).
+- **Measured after rebuild:** 4,991 papers (was 4,843), 151 entities (was 138), 13,325
+  paper-entity links, 1,556 graph edges.
+- Companion deliverable outside the DB:
+  `04_reference/QR2_serotonylation_reader_research_brief.md`.
+
 ### Changed — Search now filters the graph (was: highlight only)
 - Searching re-renders the graph to show **only** the nodes hit by the query (via the
   existing `q` graph param), instead of dimming non-matches. The matching papers still

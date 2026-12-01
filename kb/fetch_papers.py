@@ -88,6 +88,42 @@ CLUSTERS = {
         'AND (quercetin OR resveratrol OR flavonoid OR casimiroin OR polyphenol '
         'OR genistein OR curcumin OR apigenin OR kaempferol)'
     ),
+    # ── v2.1 · autoimmune / autophagy / chromatin arms (added 2026-09-23) ───
+    "qr2_autoimmune": (
+        '(NQO2 OR QR2 OR "quinone reductase 2" OR "NRH:quinone oxidoreductase 2") '
+        'AND (lupus OR "systemic lupus erythematosus" OR SLE OR "rheumatoid arthritis" '
+        'OR autoimmune OR autoimmunity OR "toll-like receptor" OR TLR OR "NF-kappaB" '
+        'OR "NF-kB" OR microparticle OR microvesicle OR "anti-dsDNA" OR autoantibody '
+        'OR hydroxychloroquine OR "MRL/lpr" OR inflammation OR macrophage)'
+    ),
+    "qr2_autophagy": (
+        '(NQO2 OR QR2 OR "quinone reductase 2" OR "NRH:quinone oxidoreductase 2") '
+        'AND (autophagy OR autophagic OR mitophagy OR lysosome OR lysosomal OR LC3 '
+        'OR SQSTM1 OR p62 OR "autophagic flux" OR proteostasis OR chloroquine '
+        'OR "lysosomotropic" OR mTOR OR TFEB)'
+    ),
+    "qr2_serotonylation": (
+        '(NQO2 OR QR2 OR "quinone reductase 2") '
+        'AND (serotonylation OR serotonylated OR "H3Q5" OR "histone serotonylation" '
+        'OR transglutaminase OR TGM2 OR "monoaminylation" OR dopaminylation '
+        'OR chromatin OR "histone reader")'
+    ),
+    # Added 2026-10-21: the H3Q5ser field in its own right. The qr2_serotonylation
+    # cluster above requires NQO2/QR2 in the same query, so it misses the writer/eraser/
+    # reader literature (Farrelly, Zheng, Al-Kachak, Lepack) almost entirely.
+    "histone_serotonylation": (
+        '(serotonylation OR serotonylated OR monoaminylation OR dopaminylation '
+        'OR histaminylation OR "H3Q5ser" OR "H3Q5" OR "H3K4me3Q5ser" '
+        'OR "histone serotonylation") '
+        'OR ("transglutaminase 2" OR TGM2) AND (histone OR chromatin OR H3)'
+    ),
+    "lupus_biomarkers": (
+        '("systemic lupus erythematosus" OR "lupus nephritis" OR "CNS lupus" '
+        'OR "neuropsychiatric lupus") '
+        'AND (biomarker OR "disease activity" OR SLEDAI OR flare OR "interferon signature" '
+        'OR transcriptomic OR proteomic OR "RNA-seq") '
+        'AND (blood OR serum OR plasma OR PBMC OR "whole blood")'
+    ),
     "qr2_structure_kinetics": (
         '(NQO2 OR QR2 OR "quinone reductase 2") '
         'AND (crystal OR structure OR "X-ray" OR kinetics OR "active site" '
@@ -108,6 +144,11 @@ CLUSTER_CAPS = {
     "qr2_antimalarials":     None,
     "qr2_flavonoids":        None,
     "qr2_structure_kinetics": None,
+    "qr2_autoimmune":        None,
+    "qr2_autophagy":         None,
+    "qr2_serotonylation":    None,
+    "histone_serotonylation": None,
+    "lupus_biomarkers":      400,
 }
 MAX_PER_CLUSTER = 300
 
