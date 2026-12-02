@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-11-28*
-*Total papers: 7311*
+*Generated: 2026-12-02*
+*Total papers: 7314*
 
 
 ## Cluster: aging_neuro
@@ -30113,6 +30113,13 @@
 **Entities:** mTBI, TBI, PPCS  
 **Abstract:** OBJECTIVE: To determine the comparative predictive validity of the Subgroups for Targeted Treatment modified for concussion (STarT-C) with full-length psychological measures (legacy questionnaires) in...
 
+### The performance ceiling: why clinical data is insufficient for precision prognosis in concussion.
+**Authors:** Napora Z, Griffith O, Slobounov S  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 42158004  **DOI:** 10.3389/fneur.2026.1801044
+**Entities:** mTBI, PPCS  
+**Abstract:** The transition to active rehabilitation in concussion care requires precise tools to identify patients at risk of persistent post-concussive symptoms (PPCS). While machine learning (ML) offers the pot...
+
 ### Persistent post-concussion syndrome: pathophysiology, diagnosis, current and evolving treatment strategies.
 **Authors:** Hadanny A, Efrati S  
 **Journal:** Expert review of neurotherapeutics (2025)  
@@ -37839,6 +37846,13 @@
 **PMID:** 43054943  **DOI:** 10.3389/fneur.2026.1929474
 **Entities:** mTBI, TBI  
 **Abstract:** UNLABELLED: Mild traumatic brain injury (mTBI) is a neurological event caused by external mechanical force to the head. Athletes in contact sports are at particular risk for repeated mTBI, which may r...
+
+### Physician Adoption of a Rapid Plasma-Based Biomarker Test for Mild Traumatic Brain Injury in a Level I Trauma Center.
+**Authors:** Chen Y, Pandey S, Yue JK, Addo N, Colwell CB et al.  
+**Journal:** Academic emergency medicine : official journal of the Society for Academic Emergency Medicine (2026)  
+**PMID:** 43114768  **DOI:** 10.1111/acem.70448
+**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Abstract:** BACKGROUND: Blood biomarkers, including glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UCH-L1), have been developed to improve evaluation of mild traumatic brain ...
 
 ### Diagnostic Accuracy of S100B in Predicting Intracranial Abnormalities on CT Imaging Following Mild Traumatic Brain Injury: A Systematic Review and Meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Karamian A et al.  
@@ -46420,6 +46434,13 @@
 **PMID:** 43097873  **DOI:** 10.1016/j.jocn.2026.112411
 **Entities:** TBI, Arc  
 **Abstract:** BACKGROUND: Augmented renal clearance (ARC), defined as a creatinine clearance (CrCl) ≥ 130 mL/min/1.73 m2, occurs commonly in critically ill patients and accelerates elimination of renally cleared dr...
+
+### Mesenchymal Stromal Cell Secretome Reduces Chronic Neurodegeneration and Improves Functional Recovery in Aged Mice Following Traumatic Brain Injury.
+**Authors:** Pischiutta F, Bertani C, Magatti M, Tribuzio F, Real G et al.  
+**Journal:** Aging cell (2026)  
+**PMID:** 43113567  **DOI:** 10.1111/acel.70864
+**Entities:** NfL, TBI, Alzheimer, aging  
+**Abstract:** Aging is associated with impaired repair responses and poor outcome after traumatic brain injury (TBI), yet whether regenerative therapies retain efficacy in the aged brain remains unclear. We previou...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
