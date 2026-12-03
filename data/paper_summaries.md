@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-02*
-*Total papers: 7314*
+*Generated: 2026-12-03*
+*Total papers: 7315*
 
 
 ## Cluster: aging_neuro
@@ -37853,6 +37853,13 @@
 **PMID:** 43114768  **DOI:** 10.1111/acem.70448
 **Entities:** GFAP, UCH-L1, mTBI, TBI  
 **Abstract:** BACKGROUND: Blood biomarkers, including glial fibrillary acidic protein (GFAP) and ubiquitin carboxyl-terminal hydrolase L1 (UCH-L1), have been developed to improve evaluation of mild traumatic brain ...
+
+### Hemodynamic responses to static and dynamic motion stimuli in persons with Postural Orthostatic Tachycardia Syndrome with mild traumatic brain injury.
+**Authors:** Wynn CA, Gopinath AR, Klausing LN, Hayman AP, Crowder KL et al.  
+**Journal:** Autonomic neuroscience : basic & clinical (2026)  
+**PMID:** 42679513  **DOI:** 10.1016/j.autneu.2026.103470
+**Entities:** mTBI, TBI  
+**Abstract:** To investigate cardiovascular and hemodynamic responses in both static and dynamic motion stimuli in persons with Postural Orthostatic Tachycardia Syndrome (POTS) and chronic mild traumatic brain inju...
 
 ### Diagnostic Accuracy of S100B in Predicting Intracranial Abnormalities on CT Imaging Following Mild Traumatic Brain Injury: A Systematic Review and Meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Karamian A et al.  
