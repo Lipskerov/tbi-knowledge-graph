@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7315,
+  "n_papers": 7316,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -718,6 +718,14 @@
         "entities": "TBI"
       },
       {
+        "pmid": "43141871",
+        "title": "Akkermansia muciniphila in traumatic brain injury: from gut dysbiosis to microglial modulation via sphingolipid metabolism.",
+        "authors": "Liu L, Wang F, Li Y",
+        "year": 2026,
+        "journal": "Frontiers in microbiology",
+        "entities": "neuroinflammation, TBI"
+      },
+      {
         "pmid": "43113567",
         "title": "Mesenchymal Stromal Cell Secretome Reduces Chronic Neurodegeneration and Improves Functional Recovery in Aged Mice Following Traumatic Brain Injury.",
         "authors": "Pischiutta F, Bertani C, Magatti M, Tribuzio F, Real G et al.",
@@ -780,14 +788,6 @@
         "year": 2026,
         "journal": "Redox biology",
         "entities": "ROS, oxidative stress, TBI"
-      },
-      {
-        "pmid": "42817746",
-        "title": "Metabolomics in Mild Traumatic Brain Injury: A Scoping Review.",
-        "authors": "Rashid L, Pimentel E, Bishtawi N, Banoei MM, Lee CH et al.",
-        "year": 2026,
-        "journal": "Journal of neurotrauma",
-        "entities": "ROS, neuroinflammation, oxidative stress, mTBI, TBI"
       }
     ]
   },
@@ -795,7 +795,7 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3749
+      "paper_count": 3750
     },
     {
       "name": "mTBI",
@@ -825,7 +825,7 @@
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 711
+      "paper_count": 712
     },
     {
       "name": "NfL",
@@ -987,7 +987,7 @@
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 370.0
+      "weight": 371.0
     },
     {
       "source": "TBI",

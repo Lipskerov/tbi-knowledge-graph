@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-03*
-*Total papers: 7315*
+*Generated: 2026-12-06*
+*Total papers: 7316*
 
 
 ## Cluster: aging_neuro
@@ -46448,6 +46448,13 @@
 **PMID:** 43113567  **DOI:** 10.1111/acel.70864
 **Entities:** NfL, TBI, Alzheimer, aging  
 **Abstract:** Aging is associated with impaired repair responses and poor outcome after traumatic brain injury (TBI), yet whether regenerative therapies retain efficacy in the aged brain remains unclear. We previou...
+
+### Akkermansia muciniphila in traumatic brain injury: from gut dysbiosis to microglial modulation via sphingolipid metabolism.
+**Authors:** Liu L, Wang F, Li Y  
+**Journal:** Frontiers in microbiology (2026)  
+**PMID:** 43141871  **DOI:** 10.3389/fmicb.2026.1967134
+**Entities:** neuroinflammation, TBI  
+**Abstract:** Traumatic brain injury (TBI) remains a leading cause of long-term disability worldwide, yet disease-modifying therapies targeting chronic neuroinflammation remain scarce. Emerging evidence has positio...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
