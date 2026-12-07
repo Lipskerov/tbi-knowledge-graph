@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-06T16:18:26.857367",
-  "n_papers": 7316,
+  "generated_at": "2026-12-07T20:42:05.369059",
+  "n_papers": 7322,
   "n_entities": 115,
   "n_edges": 760,
   "cluster_stats": {
-    "aging_neuro": 1871,
+    "aging_neuro": 1874,
     "exosomal_rna": 400,
     "gfap_uchl1": 790,
     "nfl_tau": 805,
     "nqo2": 384,
-    "ppcs_prognosis": 1034,
+    "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 946,
     "tbi_panel_poc": 260,
@@ -20,28 +20,28 @@
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3750,
+      "paper_count": 3751,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2388,
+      "paper_count": 2390,
       "centrality": 0.3684
     },
     {
       "id": 710,
       "name": "aging",
       "type": "disease",
-      "paper_count": 1579,
+      "paper_count": 1582,
       "centrality": 0.3684
     },
     {
       "id": 42,
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1558,
+      "paper_count": 1560,
       "centrality": 0.4211
     },
     {
@@ -55,7 +55,7 @@
       "id": 14,
       "name": "tau",
       "type": "protein",
-      "paper_count": 908,
+      "paper_count": 909,
       "centrality": 0.3246
     },
     {
@@ -76,7 +76,7 @@
       "id": 40,
       "name": "PPCS",
       "type": "disease",
-      "paper_count": 545,
+      "paper_count": 546,
       "centrality": 0.2193
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1610.0,
-      "n_papers": 1610.0,
+      "weight": 1611.0,
+      "n_papers": 1611.0,
       "annotation": null
     },
     {
@@ -1769,8 +1769,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 865.0,
-      "n_papers": 865.0,
+      "weight": 867.0,
+      "n_papers": 867.0,
       "annotation": null
     },
     {
@@ -1789,8 +1789,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 519.0,
-      "n_papers": 519.0,
+      "weight": 520.0,
+      "n_papers": 520.0,
       "annotation": null
     },
     {
@@ -1809,8 +1809,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 482.0,
-      "n_papers": 482.0,
+      "weight": 483.0,
+      "n_papers": 483.0,
       "annotation": null
     },
     {
@@ -1979,8 +1979,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 238.0,
-      "n_papers": 238.0,
+      "weight": 239.0,
+      "n_papers": 239.0,
       "annotation": null
     },
     {

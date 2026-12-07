@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-06*
-*Total papers: 7316*
+*Generated: 2026-12-07*
+*Total papers: 7322*
 
 
 ## Cluster: aging_neuro
@@ -1656,6 +1656,27 @@
 **PMID:** 43089951  **DOI:** 10.3390/biom16111562
 **Entities:** tau, neuroinflammation, Alzheimer, MBP, aging  
 **Abstract:** Ageing is a major biological context for late-onset Alzheimer disease (AD), but its relationship with AD neuroinflammation remains incompletely understood. This review compares immune and glial change...
+
+### Distribution Bias in Brain Age Research: Toward Age-Specific Interpretation of Brain Age Gaps.
+**Authors:** Konowski M, Ernsting J, Winter NR, Richter M, Fisch L et al.  
+**Journal:** Biological psychiatry. Cognitive neuroscience and neuroimaging (2026)  
+**PMID:** 41850583  **DOI:** 10.1016/j.bpsc.2026.03.005
+**Entities:** aging  
+**Abstract:** BACKGROUND: The brain age biomarker estimates biological age from brain structure and is discussed as a potential screening tool for clinically relevant brain aging patterns in individuals. For brain ...
+
+### Abstract Supplement: Basic Science and Pathogenesis.
+**Authors:** Cho M, Huang YN, Park T, Liu S, Chaudhuri S et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43137222  **DOI:** 10.1002/alz71965_009492
+**Entities:** tau, Alzheimer, aging  
+**Abstract:** BACKGROUND: Accelerated brain aging, quantified as the discrepancy between chronological age and MRI-estimated brain age, has been reported to be associated with Alzheimer's disease (AD). However, the...
+
+### Abstract Supplement: Basic Science and Pathogenesis.
+**Authors:** Winford ED, Huber BD, Avila-Rieger JF, Turney IC, Pyne JD et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43136636  **DOI:** 10.1002/alz71965_010352
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Alzheimer's disease (AD) risk increases with age. However, chronological age is a poor measure of biological aging. DNA methylation (DNAm) patterns change with aging and are associated wit...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  
@@ -34278,6 +34299,13 @@
 **Entities:** mTBI, TBI  
 **Abstract:** The primary objective was to determine if poor sleep predicts postconcussion symptoms in the subacute period after mild traumatic brain injury (TBI). The impact of poor sleep pre- and post-injury was ...
 
+### Impact of pre-injury family functioning and resources on self-reported post-concussive symptoms and functional outcomes in persons with mild TBI.
+**Authors:** Temple JL, Struchen MA, Pappadis MR  
+**Journal:** Brain injury (2016)  
+**PMID:** 27740864  
+**Entities:** mTBI, TBI  
+**Abstract:** OBJECTIVE: This study investigates the contribution of pre-injury family functioning and resources on self-reported post-concussive symptoms and functional outcomes in persons with mild TBI (mTBI). DE...
+
 ### Physiological, vestibulo-ocular and cervicogenic post-concussion disorders: an evidence-based classification system with directions for treatment.
 **Authors:** Ellis MJ, Leddy JJ, Willer B  
 **Journal:** Brain injury (2015)  
@@ -35741,6 +35769,13 @@
 **Entities:** mTBI, TBI, PPCS  
 **Abstract:** PRIMARY OBJECTIVES: To describe the symptoms of chronic post-concussion syndrome (PCS) and to investigate the relationship between the persistence of these symptoms and different aspects of social lif...
 
+### Differences in change scores and the predictive validity of three commonly used measures following concussion in the middle school and high school aged population.
+**Authors:** Barlow M, Schlabach D, Peiffer J, Cook C  
+**Journal:** International journal of sports physical therapy (2011)  
+**PMID:** 21904694  
+**Entities:** mTBI, PPCS  
+**Abstract:** BACKGROUND: A battery of tests is commonly used to measure disability with and recovery from concussion. A number of different concussion-oriented assessment tests exist and each is considered useful....
+
 ### Bomb blast, mild traumatic brain injury and psychiatric morbidity: a review.
 **Authors:** Rosenfeld JV, Ford NL  
 **Journal:** Injury (2010)  
@@ -36356,6 +36391,13 @@
 **PMID:** 16484427  
 **Entities:** mTBI, TBI, PPCS  
 **Abstract:** PURPOSE: To explore the role of single-photon emission CT (SPECT) in initial diagnostic evaluation of patients with mild traumatic brain injury (MTBI) and to identify subgroups in which it may serve a...
+
+### [Mild brain injuries: definition, classifications and prognosis].
+**Authors:** Kosakevitch-Ricbourg L  
+**Journal:** Revue de stomatologie et de chirurgie maxillo-faciale (2006)  
+**PMID:** 17003754  
+**Entities:** —  
+**Abstract:** Brain injuries may be graded into mild, moderate and severe depending on clinical and radiological criterions. Mild brain injuries (MBI) are usually defined by an initial unconsciousness limited to 30...
 
 ### Opinion about post-concussion syndrome in health professionals.
 **Authors:** Davies R, McMillan TM  
