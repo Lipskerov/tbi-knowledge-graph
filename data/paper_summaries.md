@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-07*
-*Total papers: 7322*
+*Generated: 2026-12-09*
+*Total papers: 7328*
 
 
 ## Cluster: aging_neuro
@@ -1677,6 +1677,13 @@
 **PMID:** 43136636  **DOI:** 10.1002/alz71965_010352
 **Entities:** Alzheimer, aging  
 **Abstract:** BACKGROUND: Alzheimer's disease (AD) risk increases with age. However, chronological age is a poor measure of biological aging. DNA methylation (DNAm) patterns change with aging and are associated wit...
+
+### Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.
+**Authors:** Berliocchi L, Grimm MOW, Hartmann T, Tirinato L, Freude K et al.  
+**Journal:** BMC medicine (2026)  
+**PMID:** 43150289  **DOI:** 10.1186/s12916-026-05175-2
+**Entities:** neuroinflammation, Alzheimer, aging  
+**Abstract:** BACKGROUND: Lipids are essential for brain structure and function, contributing to membrane integrity, synaptic activity, signal transduction, and energy metabolism. Converging evidence from human gen...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  
@@ -13378,6 +13385,20 @@
 **Entities:** S100B, mTBI, TBI  
 **Abstract:** An accurate diagnosis and longitudinal monitoring of traumatic brain injury (TBI) require non-invasive, objective metrics. This systematic review evaluates the clinical utility of urinary biomarkers a...
 
+### Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury.
+**Authors:** Xiao-Lin F, Jin-Xuan M, Hong W, Bo-Ya Y, Liang L et al.  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 43157080  **DOI:** 10.3389/fneur.2026.1935479
+**Entities:** GFAP, NfL, tau, BDNF, Iba1  
+**Abstract:** Repeated Low-Level Blast (rLLB) exposure is commonly encountered in scenarios, such as explosive breaching, heavy weapons training, and combat. It is increasingly recognized as a significant threat to...
+
+### Diagnostic and Predictive Value of Circulating and Exosomal microRNAs in Ferroptosis-Associated Neurological Conditions: A Systematic Review and Meta-analysis.
+**Authors:** Sharma Y, Parihar A, Mohan AJ, Arya N, Kanwar RK et al.  
+**Journal:** Molecular neurobiology (2026)  
+**PMID:** 42704590  **DOI:** 10.1007/s12035-026-06180-5
+**Entities:** —  
+**Abstract:** Circulating microRNAs (miRNAs) have emerged as potential non-invasive markers for intracranial pathology, yet their diagnostic accuracy and relationship with ferroptosis-mediated neuronal damage remai...
+
 ### Biomarkers of acute brain injury.
 **Authors:** Prus K, Sekuła M, Bilotta F  
 **Journal:** Current opinion in anaesthesiology (2025)  
@@ -13636,6 +13657,13 @@
 **PMID:** 40991042  **DOI:** 10.1007/s00430-025-00853-z
 **Entities:** TBI  
 **Abstract:** As regulators of innate and adaptive immunity, microRNAs (miRNAs) could aid in the discrimination between tuberculosis disease (TB) and (latent) TB infection (TBI). We analysed 754 circulating miRNAs ...
+
+### Ectopic expression of the cation-chloride cotransporter KCC2 in blood exosomes as a biomarker for functional rehabilitation.
+**Authors:** Caccialupi Da Prato L, Rezzag Lebza A, Consumi A, Tessier M, Srinivasan A et al.  
+**Journal:** Frontiers in molecular neuroscience (2025)  
+**PMID:** 39974187  **DOI:** 10.3389/fnmol.2025.1522571
+**Entities:** TBI  
+**Abstract:** BACKGROUND: Traumatic brain injury (TBI) is a major cause of disabilities in industrialized countries. Cognitive decline typically occurs in the chronic phase of the condition, following cellular and ...
 
 ### M2 Microglia-Derived Exosomes Protect Against Glutamate-Induced HT22 Cell Injury via Exosomal miR-124-3p.
 **Authors:** Zhu L, Ma L, Du X, Jiang Y, Gao J et al.  
@@ -15928,6 +15956,13 @@
 
 
 ## Cluster: gfap_uchl1
+
+### Negative differential resistance biomarker sensors based on MoS2-liquid heterojunctions.
+**Authors:** Ghanbari H, Fawzy M, Abnavi A, Mohammadzadeh MR, Ahmadi R et al.  
+**Journal:** Biosensors & bioelectronics (2027)  
+**PMID:** 43110744  **DOI:** 10.1016/j.bios.2026.119461
+**Entities:** GFAP, TBI, Alzheimer  
+**Abstract:** Glial fibrillary acidic protein (GFAP), an intermediate filament protein found in the astroglia of the central nervous system, is a blood biomarker of multiple neurological disorders including Alzheim...
 
 ### Glial Fibrillary Acidic Protein and Ubiquitin C-Terminal Hydrolase L1 for Acute Traumatic Intracranial Lesions: The PIONEER Diagnostic Accuracy Study.
 **Authors:** Roberts NB, Xie T, Falk H, Bapuraj J, Demski D et al.  
@@ -46497,6 +46532,13 @@
 **PMID:** 43141871  **DOI:** 10.3389/fmicb.2026.1967134
 **Entities:** neuroinflammation, TBI  
 **Abstract:** Traumatic brain injury (TBI) remains a leading cause of long-term disability worldwide, yet disease-modifying therapies targeting chronic neuroinflammation remain scarce. Emerging evidence has positio...
+
+### Cerebral endothelial cell-derived exosomes target injury sites to rescue cerebral energy crisis after traumatic brain injury.
+**Authors:** Zhang WY, Wang L, Zhang T, Lu K, Wang KY et al.  
+**Journal:** Cell death discovery (2026)  
+**PMID:** 43155065  **DOI:** 10.1038/s41420-026-03350-1
+**Entities:** TBI, Alzheimer  
+**Abstract:** Traumatic brain injury (TBI) triggers a severe cerebral energy crisis causing irreversible neurodegeneration, with no effective targeted therapies available. Traditional TBI research neglects the secr...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
