@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T22:16:23.252175",
-  "n_papers": 7328,
+  "generated_at": "2026-12-12T00:23:19.511630",
+  "n_papers": 7331,
   "n_entities": 115,
   "n_edges": 761,
   "cluster_stats": {
     "aging_neuro": 1875,
     "exosomal_rna": 403,
     "gfap_uchl1": 791,
-    "nfl_tau": 805,
+    "nfl_tau": 807,
     "nqo2": 384,
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 946,
-    "tbi_panel_poc": 260,
+    "tbi_panel_poc": 261,
     "tbi_proteomics": 822
   },
   "nodes": [
@@ -20,14 +20,14 @@
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3755,
+      "paper_count": 3758,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2390,
+      "paper_count": 2392,
       "centrality": 0.3684
     },
     {
@@ -48,14 +48,14 @@
       "id": 9,
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 965,
+      "paper_count": 966,
       "centrality": 0.3596
     },
     {
       "id": 14,
       "name": "tau",
       "type": "protein",
-      "paper_count": 910,
+      "paper_count": 911,
       "centrality": 0.3246
     },
     {
@@ -69,7 +69,7 @@
       "id": 12,
       "name": "NfL",
       "type": "protein",
-      "paper_count": 553,
+      "paper_count": 554,
       "centrality": 0.2895
     },
     {
@@ -97,7 +97,7 @@
       "id": 10,
       "name": "UCH-L1",
       "type": "protein",
-      "paper_count": 332,
+      "paper_count": 333,
       "centrality": 0.2719
     },
     {
@@ -118,7 +118,7 @@
       "id": 11,
       "name": "S100B",
       "type": "protein",
-      "paper_count": 284,
+      "paper_count": 285,
       "centrality": 0.2632
     },
     {
@@ -188,7 +188,7 @@
       "id": 1004,
       "name": "GOS-E",
       "type": "disease",
-      "paper_count": 101,
+      "paper_count": 102,
       "centrality": 0.1754
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1611.0,
-      "n_papers": 1611.0,
+      "weight": 1613.0,
+      "n_papers": 1613.0,
       "annotation": null
     },
     {
@@ -1779,8 +1779,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 805.0,
-      "n_papers": 805.0,
+      "weight": 806.0,
+      "n_papers": 806.0,
       "annotation": null
     },
     {
@@ -1799,8 +1799,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 487.0,
-      "n_papers": 487.0,
+      "weight": 488.0,
+      "n_papers": 488.0,
       "annotation": null
     },
     {
@@ -1859,8 +1859,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 302.0,
-      "n_papers": 302.0,
+      "weight": 303.0,
+      "n_papers": 303.0,
       "annotation": null
     },
     {
@@ -1869,8 +1869,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 301.0,
-      "n_papers": 301.0,
+      "weight": 302.0,
+      "n_papers": 302.0,
       "annotation": null
     },
     {
@@ -1879,8 +1879,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 292.0,
-      "n_papers": 292.0,
+      "weight": 293.0,
+      "n_papers": 293.0,
       "annotation": null
     },
     {
@@ -1899,8 +1899,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 288.0,
-      "n_papers": 288.0,
+      "weight": 289.0,
+      "n_papers": 289.0,
       "annotation": null
     },
     {
@@ -1909,8 +1909,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 277.0,
-      "n_papers": 277.0,
+      "weight": 278.0,
+      "n_papers": 278.0,
       "annotation": null
     },
     {
@@ -1959,8 +1959,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 260.0,
-      "n_papers": 260.0,
+      "weight": 261.0,
+      "n_papers": 261.0,
       "annotation": null
     },
     {
@@ -1969,8 +1969,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 245.0,
-      "n_papers": 245.0,
+      "weight": 246.0,
+      "n_papers": 246.0,
       "annotation": null
     },
     {
@@ -2019,8 +2019,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 200.0,
-      "n_papers": 200.0,
+      "weight": 201.0,
+      "n_papers": 201.0,
       "annotation": null
     },
     {
@@ -2039,8 +2039,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 184.0,
-      "n_papers": 184.0,
+      "weight": 185.0,
+      "n_papers": 185.0,
       "annotation": null
     },
     {
@@ -2079,8 +2079,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 156.0,
-      "n_papers": 156.0,
+      "weight": 157.0,
+      "n_papers": 157.0,
       "annotation": null
     },
     {
@@ -2149,8 +2149,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 142.0,
-      "n_papers": 142.0,
+      "weight": 143.0,
+      "n_papers": 143.0,
       "annotation": null
     },
     {
@@ -2299,8 +2299,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 108.0,
-      "n_papers": 108.0,
+      "weight": 109.0,
+      "n_papers": 109.0,
       "annotation": null
     },
     {
@@ -2329,8 +2329,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 105.0,
-      "n_papers": 105.0,
+      "weight": 106.0,
+      "n_papers": 106.0,
       "annotation": null
     },
     {
@@ -2349,8 +2349,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 101.0,
-      "n_papers": 101.0,
+      "weight": 102.0,
+      "n_papers": 102.0,
       "annotation": null
     },
     {
@@ -2524,6 +2524,16 @@
       "annotation": null
     },
     {
+      "source": "S100B",
+      "target": "NfL",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 70.0,
+      "n_papers": 70.0,
+      "annotation": null
+    },
+    {
       "source": "GFAP",
       "target": "IL-6",
       "relation": "co-occurs",
@@ -2536,16 +2546,6 @@
     {
       "source": "A\u03b242",
       "target": "TBI",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 69.0,
-      "n_papers": 69.0,
-      "annotation": null
-    },
-    {
-      "source": "S100B",
-      "target": "NfL",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,

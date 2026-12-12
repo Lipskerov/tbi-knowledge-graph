@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-09*
-*Total papers: 7328*
+*Generated: 2026-12-12*
+*Total papers: 7331*
 
 
 ## Cluster: aging_neuro
@@ -21993,6 +21993,20 @@
 **PMID:** 43056193  **DOI:** 10.48095/ccrvch2026426
 **Entities:** GFAP, UCH-L1, NfL, tau, mTBI  
 **Abstract:** Sport-related concussion (SRC) is an issue affecting common clinical practice across medical specialties. Accurate diagnosis, therapy, and prevention are essential for acute management and the athlete...
+
+### Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.
+**Authors:** Yang LJ, Ahl E, Bondesson E, Wikström E, Sandqvist K et al.  
+**Journal:** Scandinavian journal of trauma, resuscitation and emergency medicine (2026)  
+**PMID:** 43167790  **DOI:** 10.1186/s13049-026-01734-x
+**Entities:** GFAP, UCH-L1, S100B, NfL, mTBI  
+**Abstract:** BACKGROUND: Blood-based biomarkers may help reduce unnecessary computed tomography (CT) imaging in adults with mild traumatic brain injury (mTBI), but their comparative diagnostic performance and safe...
+
+### Clinically meaningful change following compensatory cognitive training in veterans with a history of mild traumatic brain injury: A brief report.
+**Authors:** Clauss K, Shirley K, Cameron DC, Sano E, Maye J et al.  
+**Journal:** Applied neuropsychology. Adult (2026)  
+**PMID:** 43046276  **DOI:** 10.1080/23279095.2025.2534923
+**Entities:** tau, mTBI, TBI  
+**Abstract:** Compensatory Cognitive Training (CCT) is a group-based cognitive rehabilitation intervention that has been shown to improve cognition following mild traumatic brain injury (mTBI). However, statistical...
 
 ### Post-traumatic headache phenotypes and clinical characteristics.
 **Authors:** Cortel-LeBlanc A, Cortel-LeBlanc M, Webster RJ, Chen K, Schytz HW et al.  
@@ -44051,6 +44065,13 @@
 **PMID:** 43084405  **DOI:** 10.1097/TA.0000000000005211
 **Entities:** TBI  
 **Abstract:** BACKGROUND: Alterations in neutrophil receptors provide valuable insights into the immune response after polytrauma. Point-of-care (POC) technologies enable rapid on-site analysis of neutrophils. Prev...
+
+### Relationship Between Quadriceps Depth as a Surrogate Measure of Frailty and Outcome After Traumatic Brain Injury: A Prospective Observational Study.
+**Authors:** Gupta N, Mahajan C, Kumar N, Roy H  
+**Journal:** Journal of neurosurgical anesthesiology (2026)  
+**PMID:** 43170168  **DOI:** 10.1097/ANA.0000000000001186
+**Entities:** TBI, GOS-E  
+**Abstract:** BACKGROUND: Quadriceps depth (QD), a possible surrogate marker of frailty, remains unstudied in patients with traumatic brain injury (TBI). Our study aimed to assess the relationships between QD measu...
 
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  

@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7328,
+  "n_papers": 7331,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -282,12 +282,28 @@
         "entities": "tau, p-tau, Alzheimer"
       },
       {
+        "pmid": "43167790",
+        "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.",
+        "authors": "Yang LJ, Ahl E, Bondesson E, Wikstr\u00f6m E, Sandqvist K et al.",
+        "year": 2026,
+        "journal": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+        "entities": "GFAP, UCH-L1, S100B, NfL, mTBI, TBI"
+      },
+      {
         "pmid": "43056193",
         "title": "Sport-related concussion.",
         "authors": "Kaluskov\u00e1 I, Hon P, Voln\u00fd O",
         "year": 2026,
         "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
         "entities": "GFAP, UCH-L1, NfL, tau, mTBI"
+      },
+      {
+        "pmid": "43046276",
+        "title": "Clinically meaningful change following compensatory cognitive training in veterans with a history of mild traumatic brain injury: A brief report.",
+        "authors": "Clauss K, Shirley K, Cameron DC, Sano E, Maye J et al.",
+        "year": 2026,
+        "journal": "Applied neuropsychology. Adult",
+        "entities": "tau, mTBI, TBI"
       },
       {
         "pmid": "42799927",
@@ -319,22 +335,6 @@
         "authors": "Zynda AJ, Collins MW, Holland CL, Mozel AE, Master CL et al.",
         "year": 2026,
         "journal": "The Journal of pediatrics",
-        "entities": "NfL, mTBI"
-      },
-      {
-        "pmid": "42684699",
-        "title": "Neuropsychological Profile of Autopsy-Confirmed Chronic Traumatic Encephalopathy.",
-        "authors": "Aaronson A, Nosek SB, Abdolmohammadi B, Hadley J, Labonte J et al.",
-        "year": 2026,
-        "journal": "JAMA network open",
-        "entities": "NfL, tau, p-tau, CTE, Alzheimer"
-      },
-      {
-        "pmid": "42675586",
-        "title": "The Role of Self-Reporting in the Evaluation and Diagnosis of Concussion Among National Football League Players.",
-        "authors": "Giuliani-Dewig HK, Shrestha R, Wasserman EB, Mack CD, Solomon G et al.",
-        "year": 2026,
-        "journal": "Clinical journal of sport medicine : official journal of the Canadian Academy of Sport Medicine",
         "entities": "NfL, mTBI"
       }
     ],
@@ -636,6 +636,14 @@
         "entities": "mTBI, TBI"
       },
       {
+        "pmid": "43170168",
+        "title": "Relationship Between Quadriceps Depth as a Surrogate Measure of Frailty and Outcome After Traumatic Brain Injury: A Prospective Observational Study.",
+        "authors": "Gupta N, Mahajan C, Kumar N, Roy H",
+        "year": 2026,
+        "journal": "Journal of neurosurgical anesthesiology",
+        "entities": "TBI, GOS-E"
+      },
+      {
         "pmid": "43091682",
         "title": "Comparison of Prognostic Performance, Sensitivity, Specificity, and Long-Term Outcome Prediction in Biomarkers for Pediatric Traumatic Brain Injuries: A Review.",
         "authors": "Fracasso JL, Russo L, Ahmed N",
@@ -698,14 +706,6 @@
         "year": 2026,
         "journal": "The Lancet. Neurology",
         "entities": "TBI, aging"
-      },
-      {
-        "pmid": "42776453",
-        "title": "Serum neutrophil extracellular trap-related biomarkers for identifying cognitive impairment after mild traumatic brain injury.",
-        "authors": "Zhang M, Zhang W, Su C, Xia H, Dong S et al.",
-        "year": 2026,
-        "journal": "Irish journal of medical science",
-        "entities": "TNF-\u03b1, IL-1\u03b2, neuroinflammation, mTBI, TBI"
       }
     ],
     "tbi_proteomics": [
@@ -795,12 +795,12 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3755
+      "paper_count": 3758
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2390
+      "paper_count": 2392
     },
     {
       "name": "aging",
@@ -815,12 +815,12 @@
     {
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 965
+      "paper_count": 966
     },
     {
       "name": "tau",
       "type": "protein",
-      "paper_count": 910
+      "paper_count": 911
     },
     {
       "name": "neuroinflammation",
@@ -830,7 +830,7 @@
     {
       "name": "NfL",
       "type": "protein",
-      "paper_count": 553
+      "paper_count": 554
     },
     {
       "name": "PPCS",
@@ -850,7 +850,7 @@
     {
       "name": "UCH-L1",
       "type": "protein",
-      "paper_count": 332
+      "paper_count": 333
     },
     {
       "name": "NQO2",
@@ -865,7 +865,7 @@
     {
       "name": "S100B",
       "type": "protein",
-      "paper_count": 284
+      "paper_count": 285
     },
     {
       "name": "p-tau",
@@ -915,7 +915,7 @@
     {
       "name": "GOS-E",
       "type": "disease",
-      "paper_count": 101
+      "paper_count": 102
     },
     {
       "name": "Simoa",
@@ -947,7 +947,7 @@
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1611.0
+      "weight": 1613.0
     },
     {
       "source": "Alzheimer",
@@ -957,7 +957,7 @@
     {
       "source": "GFAP",
       "target": "TBI",
-      "weight": 805.0
+      "weight": 806.0
     },
     {
       "source": "mTBI",
@@ -967,7 +967,7 @@
     {
       "source": "tau",
       "target": "TBI",
-      "weight": 487.0
+      "weight": 488.0
     },
     {
       "source": "tau",
@@ -997,17 +997,17 @@
     {
       "source": "NfL",
       "target": "TBI",
-      "weight": 302.0
+      "weight": 303.0
     },
     {
       "source": "UCH-L1",
       "target": "TBI",
-      "weight": 301.0
+      "weight": 302.0
     },
     {
       "source": "GFAP",
       "target": "mTBI",
-      "weight": 292.0
+      "weight": 293.0
     },
     {
       "source": "neuroinflammation",
@@ -1017,12 +1017,12 @@
     {
       "source": "GFAP",
       "target": "UCH-L1",
-      "weight": 288.0
+      "weight": 289.0
     },
     {
       "source": "GFAP",
       "target": "NfL",
-      "weight": 277.0
+      "weight": 278.0
     },
     {
       "source": "neuroinflammation",
@@ -1047,12 +1047,12 @@
     {
       "source": "tau",
       "target": "mTBI",
-      "weight": 260.0
+      "weight": 261.0
     },
     {
       "source": "S100B",
       "target": "TBI",
-      "weight": 245.0
+      "weight": 246.0
     },
     {
       "source": "tau",
@@ -1077,7 +1077,7 @@
     {
       "source": "NfL",
       "target": "mTBI",
-      "weight": 200.0
+      "weight": 201.0
     },
     {
       "source": "NfL",
@@ -1087,7 +1087,7 @@
     {
       "source": "GFAP",
       "target": "S100B",
-      "weight": 184.0
+      "weight": 185.0
     },
     {
       "source": "p-tau",
@@ -1107,7 +1107,7 @@
     {
       "source": "UCH-L1",
       "target": "mTBI",
-      "weight": 156.0
+      "weight": 157.0
     },
     {
       "source": "mTBI",
@@ -1142,7 +1142,7 @@
     {
       "source": "S100B",
       "target": "mTBI",
-      "weight": 142.0
+      "weight": 143.0
     },
     {
       "source": "A\u03b242",
