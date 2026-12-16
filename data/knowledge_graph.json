@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:23:19.511630",
-  "n_papers": 7331,
+  "generated_at": "2026-12-16T17:53:48.300072",
+  "n_papers": 7332,
   "n_entities": 115,
   "n_edges": 761,
   "cluster_stats": {
@@ -13,21 +13,21 @@
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 946,
     "tbi_panel_poc": 261,
-    "tbi_proteomics": 822
+    "tbi_proteomics": 823
   },
   "nodes": [
     {
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3758,
+      "paper_count": 3759,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2392,
+      "paper_count": 2393,
       "centrality": 0.3684
     },
     {
@@ -48,7 +48,7 @@
       "id": 9,
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 966,
+      "paper_count": 967,
       "centrality": 0.3596
     },
     {
@@ -69,7 +69,7 @@
       "id": 12,
       "name": "NfL",
       "type": "protein",
-      "paper_count": 554,
+      "paper_count": 555,
       "centrality": 0.2895
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1613.0,
-      "n_papers": 1613.0,
+      "weight": 1614.0,
+      "n_papers": 1614.0,
       "annotation": null
     },
     {
@@ -1779,8 +1779,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 806.0,
-      "n_papers": 806.0,
+      "weight": 807.0,
+      "n_papers": 807.0,
       "annotation": null
     },
     {
@@ -1859,8 +1859,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 303.0,
-      "n_papers": 303.0,
+      "weight": 304.0,
+      "n_papers": 304.0,
       "annotation": null
     },
     {
@@ -1879,8 +1879,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 293.0,
-      "n_papers": 293.0,
+      "weight": 294.0,
+      "n_papers": 294.0,
       "annotation": null
     },
     {
@@ -1909,8 +1909,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 278.0,
-      "n_papers": 278.0,
+      "weight": 279.0,
+      "n_papers": 279.0,
       "annotation": null
     },
     {
@@ -2019,8 +2019,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 201.0,
-      "n_papers": 201.0,
+      "weight": 202.0,
+      "n_papers": 202.0,
       "annotation": null
     },
     {

@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-12*
-*Total papers: 7331*
+*Generated: 2026-12-16*
+*Total papers: 7332*
 
 
 ## Cluster: aging_neuro
@@ -46560,6 +46560,13 @@
 **PMID:** 43155065  **DOI:** 10.1038/s41420-026-03350-1
 **Entities:** TBI, Alzheimer  
 **Abstract:** Traumatic brain injury (TBI) triggers a severe cerebral energy crisis causing irreversible neurodegeneration, with no effective targeted therapies available. Traditional TBI research neglects the secr...
+
+### Reliability-aware integration of clinical and multi-omics evidence for biosensing target prioritisation in mild traumatic brain injury.
+**Authors:** Liu Z, He X, Shi J  
+**Journal:** Frontiers in human neuroscience (2026)  
+**PMID:** 43194937  **DOI:** 10.3389/fnhum.2026.1970723
+**Entities:** GFAP, NfL, mTBI, TBI  
+**Abstract:** BACKGROUND: Biosensing target prioritisation for mild traumatic brain injury (mTBI) requires clinical relevance, molecular support, and biofluid measurement to be evaluated together. METHODS: We integ...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
