@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-16*
-*Total papers: 7332*
+*Generated: 2026-12-17*
+*Total papers: 7333*
 
 
 ## Cluster: aging_neuro
@@ -46567,6 +46567,13 @@
 **PMID:** 43194937  **DOI:** 10.3389/fnhum.2026.1970723
 **Entities:** GFAP, NfL, mTBI, TBI  
 **Abstract:** BACKGROUND: Biosensing target prioritisation for mild traumatic brain injury (mTBI) requires clinical relevance, molecular support, and biofluid measurement to be evaluated together. METHODS: We integ...
+
+### Temporal metabolic alterations in cerebrospinal fluid-derived small extracellular vesicles following severe traumatic brain injury.
+**Authors:** Fowowe M, Daramola O, Oluokun O, Oluokun A, Adeniyi M et al.  
+**Journal:** Fluids and barriers of the CNS (2026)  
+**PMID:** 43200056  **DOI:** 10.1186/s12987-026-00877-4
+**Entities:** TBI, dopamine  
+**Abstract:** Severe traumatic brain injury (sTBI) initiates complex secondary injury mechanisms that evolve over time and are difficult to monitor using current clinical tools. Small extracellular vesicles (sEVs) ...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:53:48.300072",
-  "n_papers": 7332,
+  "generated_at": "2026-12-17T14:08:50.362995",
+  "n_papers": 7333,
   "n_entities": 115,
   "n_edges": 761,
   "cluster_stats": {
@@ -13,14 +13,14 @@
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 946,
     "tbi_panel_poc": 261,
-    "tbi_proteomics": 823
+    "tbi_proteomics": 824
   },
   "nodes": [
     {
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3759,
+      "paper_count": 3760,
       "centrality": 0.4825
     },
     {
@@ -223,7 +223,7 @@
       "id": 102,
       "name": "dopamine",
       "type": "metabolite",
-      "paper_count": 85,
+      "paper_count": 86,
       "centrality": 0.2105
     },
     {
@@ -3334,6 +3334,16 @@
       "annotation": null
     },
     {
+      "source": "TBI",
+      "target": "dopamine",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 27.0,
+      "n_papers": 27.0,
+      "annotation": null
+    },
+    {
       "source": "mTBI",
       "target": "MBP",
       "relation": "co-occurs",
@@ -3356,16 +3366,6 @@
     {
       "source": "TBI",
       "target": "glutathione",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 26.0,
-      "n_papers": 26.0,
-      "annotation": null
-    },
-    {
-      "source": "TBI",
-      "target": "dopamine",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
