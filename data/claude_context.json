@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7333,
+  "n_papers": 7366,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -60,36 +60,36 @@
         "entities": "aging"
       },
       {
-        "pmid": "43150289",
-        "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
-        "authors": "Berliocchi L, Grimm MOW, Hartmann T, Tirinato L, Freude K et al.",
-        "year": 2026,
-        "journal": "BMC medicine",
-        "entities": "neuroinflammation, Alzheimer, aging"
-      },
-      {
-        "pmid": "43137222",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "authors": "Cho M, Huang YN, Park T, Liu S, Chaudhuri S et al.",
+        "pmid": "43185630",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "da Silva Mendonca P, Spelta LEW, Brizola JM, Righini CM, de Britto LRG et al.",
         "year": 2026,
         "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-        "entities": "tau, Alzheimer, aging"
+        "entities": "Iba1, neuroinflammation, Alzheimer, aging"
       },
       {
-        "pmid": "43136636",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "authors": "Winford ED, Huber BD, Avila-Rieger JF, Turney IC, Pyne JD et al.",
+        "pmid": "43185599",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "Gray EE",
         "year": 2026,
         "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
         "entities": "Alzheimer, aging"
       },
       {
-        "pmid": "43089951",
-        "title": "Single-Cell and Spatial Transcriptomic Perspectives on Brain Ageing and Alzheimer Disease Neuroinflammation: Shared Programs and Disease-Related Reorganization.",
-        "authors": "Guan J, Li X, Huang L",
+        "pmid": "43185410",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "Zhang Y, Li H, Fan Y",
         "year": 2026,
-        "journal": "Biomolecules",
-        "entities": "tau, neuroinflammation, Alzheimer, MBP, aging"
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "entities": "Alzheimer, aging"
+      },
+      {
+        "pmid": "43185350",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "Campion JP, Srirambhatla R, Andreescu C, Desmidt T, Karim HT",
+        "year": 2026,
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "entities": "Alzheimer, aging"
       }
     ],
     "exosomal_rna": [
@@ -200,6 +200,22 @@
         "entities": "TBI, dopamine"
       },
       {
+        "pmid": "43193941",
+        "title": "Serum GFAP and UCH-L1 in selected older emergency department patients: positivity beyond documented head injury.",
+        "authors": "No\u017cewski J, B\u0142aszkiewicz M, Gackowska L",
+        "year": 2026,
+        "journal": "BMC geriatrics",
+        "entities": "GFAP, UCH-L1, mTBI, TBI"
+      },
+      {
+        "pmid": "43185106",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "Srihagulang C, Apaijai N, Teera-Anisakkul S, Praphanuwat T, Vongsfak J et al.",
+        "year": 2026,
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "entities": "ROS, GFAP, S100B, IL-6, oxidative stress, TBI, catalase"
+      },
+      {
         "pmid": "42949696",
         "title": "Associations Between Diagnostic Blood-Based Biomarkers and Neuroimaging Findings in Mild Traumatic Brain Injury.",
         "authors": "Pandey S, Chen Y, Yue JK, Jain S, Sun X et al.",
@@ -238,22 +254,6 @@
         "year": 2026,
         "journal": "Epileptic disorders : international epilepsy journal with videotape",
         "entities": "GFAP, UCH-L1, NfL, tau, TBI, Simoa"
-      },
-      {
-        "pmid": "42762327",
-        "title": "Repeated impacts induce acute neurobehavioral and molecular deficits in a mouse model of traumatic brain injury.",
-        "authors": "McDonald BZ, Gee CC, Tarudji AW, Curtis ET, Kievit FM",
-        "year": 2026,
-        "journal": "Experimental brain research",
-        "entities": "GFAP, UCH-L1, TBI"
-      },
-      {
-        "pmid": "42746312",
-        "title": "Whole-blood point-of-care glial fibrillary acidic protein and ubiquitin C-terminal hydrolase L1 biomarkers after traumatic brain injury in the US: a prospective diagnostic prediction of intracranial injury on head CT.",
-        "authors": "Puccio AM, McCrea MA, Okonkwo DO, Pradhan-Bhatt S, Curley K et al.",
-        "year": 2026,
-        "journal": "Lancet regional health. Americas",
-        "entities": "GFAP, UCH-L1, TBI"
       }
     ],
     "nfl_tau": [
@@ -280,6 +280,14 @@
         "year": 2026,
         "journal": "bioRxiv",
         "entities": "tau, p-tau, Alzheimer"
+      },
+      {
+        "pmid": "43184301",
+        "title": "Abstract Supplement: Biomarkers.",
+        "authors": "Zhuang X, John A, Cordes D, Bernick C",
+        "year": 2026,
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "entities": "GFAP, NfL, CTE"
       },
       {
         "pmid": "43167790",
@@ -328,14 +336,6 @@
         "year": 2026,
         "journal": "Clinical laboratory",
         "entities": "GFAP, UCH-L1, NfL, tau, TBI, Alzheimer"
-      },
-      {
-        "pmid": "42705378",
-        "title": "Associations between Saliva-Based Biomarkers and Pediatric Concussion Subtypes.",
-        "authors": "Zynda AJ, Collins MW, Holland CL, Mozel AE, Master CL et al.",
-        "year": 2026,
-        "journal": "The Journal of pediatrics",
-        "entities": "NfL, mTBI"
       }
     ],
     "nqo2": [
@@ -718,6 +718,14 @@
         "entities": "TBI"
       },
       {
+        "pmid": "43202553",
+        "title": "Neuroinflammation as a Converging Mechanism in Acute and Chronic Brain Injury: Molecular Pathways, Clinical Implications, and Therapeutic Opportunities.",
+        "authors": "Maurya A, Paliwal D, Thakur A, Yadav A, Kaushik N et al.",
+        "year": 2026,
+        "journal": "Current neurovascular research",
+        "entities": "ROS, neuroinflammation, oxidative stress, BBB, TBI, CTE, Alzheimer"
+      },
+      {
         "pmid": "43200056",
         "title": "Temporal metabolic alterations in cerebrospinal fluid-derived small extracellular vesicles following severe traumatic brain injury.",
         "authors": "Fowowe M, Daramola O, Oluokun O, Oluokun A, Adeniyi M et al.",
@@ -780,14 +788,6 @@
         "year": 2026,
         "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
         "entities": "TBI, Arc"
-      },
-      {
-        "pmid": "43046857",
-        "title": "Metabolomics Profiling of Serum Small Extracellular Vesicle-Enriched Fractions Across Early Post-Injury Intervals Following Severe Traumatic Brain Injury.",
-        "authors": "Fowowe M, Oluokun O, Daramola O, Oluokun A, Adeniyi M et al.",
-        "year": 2026,
-        "journal": "ACS chemical neuroscience",
-        "entities": "TBI, Alzheimer"
       }
     ]
   },
@@ -795,42 +795,42 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3760
+      "paper_count": 3763
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2393
+      "paper_count": 2394
     },
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 1583
+      "paper_count": 1611
     },
     {
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1563
+      "paper_count": 1593
     },
     {
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 967
+      "paper_count": 973
     },
     {
       "name": "tau",
       "type": "protein",
-      "paper_count": 911
+      "paper_count": 919
     },
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 714
+      "paper_count": 722
     },
     {
       "name": "NfL",
       "type": "protein",
-      "paper_count": 555
+      "paper_count": 562
     },
     {
       "name": "PPCS",
@@ -840,17 +840,17 @@
     {
       "name": "ROS",
       "type": "metabolite",
-      "paper_count": 483
+      "paper_count": 487
     },
     {
       "name": "oxidative stress",
       "type": "pathway",
-      "paper_count": 457
+      "paper_count": 460
     },
     {
       "name": "UCH-L1",
       "type": "protein",
-      "paper_count": 333
+      "paper_count": 334
     },
     {
       "name": "NQO2",
@@ -860,32 +860,32 @@
     {
       "name": "BBB",
       "type": "process",
-      "paper_count": 314
+      "paper_count": 317
     },
     {
       "name": "S100B",
       "type": "protein",
-      "paper_count": 285
+      "paper_count": 286
     },
     {
       "name": "p-tau",
       "type": "protein",
-      "paper_count": 271
-    },
-    {
-      "name": "IL-6",
-      "type": "protein",
-      "paper_count": 221
+      "paper_count": 275
     },
     {
       "name": "CTE",
       "type": "disease",
-      "paper_count": 221
+      "paper_count": 223
+    },
+    {
+      "name": "IL-6",
+      "type": "protein",
+      "paper_count": 222
     },
     {
       "name": "A\u03b242",
       "type": "protein",
-      "paper_count": 209
+      "paper_count": 214
     },
     {
       "name": "NSE",
@@ -920,7 +920,7 @@
     {
       "name": "Simoa",
       "type": "drug",
-      "paper_count": 95
+      "paper_count": 98
     },
     {
       "name": "NRH",
@@ -947,17 +947,17 @@
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1614.0
+      "weight": 1615.0
     },
     {
       "source": "Alzheimer",
       "target": "aging",
-      "weight": 868.0
+      "weight": 896.0
     },
     {
       "source": "GFAP",
       "target": "TBI",
-      "weight": 807.0
+      "weight": 809.0
     },
     {
       "source": "mTBI",
@@ -966,28 +966,28 @@
     },
     {
       "source": "tau",
+      "target": "Alzheimer",
+      "weight": 491.0
+    },
+    {
+      "source": "tau",
       "target": "TBI",
       "weight": 488.0
     },
     {
-      "source": "tau",
-      "target": "Alzheimer",
-      "weight": 483.0
-    },
-    {
       "source": "ROS",
       "target": "oxidative stress",
-      "weight": 422.0
+      "weight": 425.0
     },
     {
       "source": "TBI",
       "target": "Alzheimer",
-      "weight": 415.0
+      "weight": 416.0
     },
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 372.0
+      "weight": 373.0
     },
     {
       "source": "TBI",
@@ -1002,47 +1002,47 @@
     {
       "source": "UCH-L1",
       "target": "TBI",
-      "weight": 302.0
-    },
-    {
-      "source": "GFAP",
-      "target": "mTBI",
-      "weight": 294.0
+      "weight": 303.0
     },
     {
       "source": "neuroinflammation",
       "target": "Alzheimer",
-      "weight": 290.0
+      "weight": 298.0
+    },
+    {
+      "source": "GFAP",
+      "target": "mTBI",
+      "weight": 295.0
     },
     {
       "source": "GFAP",
       "target": "UCH-L1",
-      "weight": 289.0
+      "weight": 290.0
     },
     {
       "source": "GFAP",
       "target": "NfL",
-      "weight": 279.0
+      "weight": 283.0
     },
     {
       "source": "neuroinflammation",
       "target": "aging",
+      "weight": 274.0
+    },
+    {
+      "source": "tau",
+      "target": "p-tau",
       "weight": 268.0
     },
     {
       "source": "GFAP",
       "target": "tau",
-      "weight": 264.0
-    },
-    {
-      "source": "tau",
-      "target": "p-tau",
-      "weight": 264.0
+      "weight": 265.0
     },
     {
       "source": "NfL",
       "target": "tau",
-      "weight": 262.0
+      "weight": 264.0
     },
     {
       "source": "tau",
@@ -1050,29 +1050,29 @@
       "weight": 261.0
     },
     {
-      "source": "S100B",
-      "target": "TBI",
-      "weight": 246.0
-    },
-    {
       "source": "tau",
       "target": "aging",
-      "weight": 239.0
+      "weight": 247.0
+    },
+    {
+      "source": "S100B",
+      "target": "TBI",
+      "weight": 247.0
     },
     {
       "source": "ROS",
       "target": "aging",
-      "weight": 234.0
+      "weight": 236.0
     },
     {
       "source": "oxidative stress",
       "target": "aging",
-      "weight": 227.0
+      "weight": 228.0
     },
     {
       "source": "BBB",
       "target": "TBI",
-      "weight": 216.0
+      "weight": 217.0
     },
     {
       "source": "NfL",
@@ -1082,37 +1082,47 @@
     {
       "source": "NfL",
       "target": "Alzheimer",
-      "weight": 191.0
+      "weight": 197.0
     },
     {
       "source": "GFAP",
       "target": "S100B",
-      "weight": 185.0
+      "weight": 186.0
     },
     {
       "source": "p-tau",
       "target": "Alzheimer",
-      "weight": 175.0
+      "weight": 179.0
     },
     {
       "source": "GFAP",
       "target": "Alzheimer",
-      "weight": 164.0
+      "weight": 167.0
     },
     {
       "source": "ROS",
       "target": "Alzheimer",
-      "weight": 158.0
+      "weight": 161.0
     },
     {
       "source": "UCH-L1",
       "target": "mTBI",
-      "weight": 157.0
+      "weight": 158.0
     },
     {
       "source": "mTBI",
       "target": "Alzheimer",
       "weight": 155.0
+    },
+    {
+      "source": "oxidative stress",
+      "target": "Alzheimer",
+      "weight": 154.0
+    },
+    {
+      "source": "ROS",
+      "target": "TBI",
+      "weight": 153.0
     },
     {
       "source": "tau",
@@ -1121,18 +1131,8 @@
     },
     {
       "source": "oxidative stress",
-      "target": "Alzheimer",
-      "weight": 152.0
-    },
-    {
-      "source": "ROS",
       "target": "TBI",
       "weight": 151.0
-    },
-    {
-      "source": "oxidative stress",
-      "target": "TBI",
-      "weight": 149.0
     },
     {
       "source": "TBI",
@@ -1140,44 +1140,44 @@
       "weight": 147.0
     },
     {
+      "source": "A\u03b242",
+      "target": "Alzheimer",
+      "weight": 146.0
+    },
+    {
       "source": "S100B",
       "target": "mTBI",
       "weight": 143.0
     },
     {
-      "source": "A\u03b242",
-      "target": "Alzheimer",
-      "weight": 141.0
-    },
-    {
       "source": "IL-6",
       "target": "TBI",
-      "weight": 138.0
-    },
-    {
-      "source": "TBI",
-      "target": "CTE",
-      "weight": 132.0
+      "weight": 139.0
     },
     {
       "source": "tau",
       "target": "neuroinflammation",
-      "weight": 132.0
+      "weight": 136.0
+    },
+    {
+      "source": "TBI",
+      "target": "CTE",
+      "weight": 133.0
     },
     {
       "source": "ROS",
       "target": "neuroinflammation",
-      "weight": 127.0
+      "weight": 129.0
     },
     {
       "source": "neuroinflammation",
       "target": "oxidative stress",
-      "weight": 127.0
+      "weight": 129.0
     },
     {
       "source": "GFAP",
       "target": "neuroinflammation",
-      "weight": 122.0
+      "weight": 124.0
     },
     {
       "source": "p-tau",
@@ -1187,12 +1187,12 @@
     {
       "source": "tau",
       "target": "A\u03b242",
-      "weight": 115.0
+      "weight": 118.0
     },
     {
-      "source": "NQO2",
-      "target": "NQO1",
-      "weight": 114.0
+      "source": "CTE",
+      "target": "Alzheimer",
+      "weight": 115.0
     }
   ]
 }

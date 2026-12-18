@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-17*
-*Total papers: 7333*
+*Generated: 2026-12-18*
+*Total papers: 7366*
 
 
 ## Cluster: aging_neuro
@@ -1684,6 +1684,209 @@
 **PMID:** 43150289  **DOI:** 10.1186/s12916-026-05175-2
 **Entities:** neuroinflammation, Alzheimer, aging  
 **Abstract:** BACKGROUND: Lipids are essential for brain structure and function, contributing to membrane integrity, synaptic activity, signal transduction, and energy metabolism. Converging evidence from human gen...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Blew CO, Tsitsipatis D, Duggan MR, Joynes CM, Duran T et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184322  **DOI:** 10.1002/alz71966_009041
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Aging is the primary risk factor for cognitive decline and dementia, yet the molecular mechanisms linking aging biology to neurodegeneration remain incompletely understood. Senolytic treat...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Contreras JA, Najmi Z, Dharmapuri A, Winston C, Hayes CA  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184201  **DOI:** 10.1002/alz71966_002425
+**Entities:** Alzheimer, Simoa, Quanterix, aging  
+**Abstract:** BACKGROUND: Plasma phosphorylated tau217 (p-tau217) is a promising biomarker for early Alzheimer's disease (AD) detection, yet validation has largely relied on non-Hispanic White (NHW) cohorts. Whethe...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Silva DRA, Santos LE, Pinheiro-Brígido TL, Silva A, de Moraes FHP et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184469  **DOI:** 10.1002/alz71966_009918
+**Entities:** NfL, Alzheimer, Simoa, Quanterix, aging  
+**Abstract:** BACKGROUND: Plasma biomarkers have emerged as promising tools for the diagnosis, prognosis, and monitoring of neurodegenerative diseases. Neurofilament light chain (NfL) is a sensitive biomarker of ne...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Damuka N, Gollapelli KK, Miller M, Bhuvanachandra B, Fitzgerald RW et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185138  **DOI:** 10.1002/alz71966_003727
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Aging brain cells can enter cellular senescence, promoting chronic inflammation and neurodegeneration. Large-scale transcriptomic analyses, including the SenMayo gene set, identify FOXO1 a...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Tsotras M, Karat BG, Majbri A, Grams ME, Coresh J et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183252  **DOI:** 10.1002/alz71966_002666
+**Entities:** Alzheimer, Olink, aging  
+**Abstract:** BACKGROUND: Alzheimer's disease and related dementias (ADRD) are a major public health burden with sex-based disparities. Despite women's higher lifetime risk, the biological pathways driving sex diff...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Gray EE  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185599  **DOI:** 10.1002/alz71966_006680
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Age is a major risk factor for developing Alzheimer's disease (AD), with imaging and biomarker data suggesting that the pathophysiological processes of AD begin more than a decade prior to...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Jahng GH, Lee MB, Rhee HY, Park S, Ryu CW et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183675  **DOI:** 10.1002/alz71966_000442
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Electrical or ionic conductivity escalates with increasing ion concentrations and ionic mobility. Magnetic resonance electrical properties tomography (MREPT) is a noninvasive technique for...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Cambronero FE, Zhang P, Liu D, Vyas Y, Pechman KR et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183644  **DOI:** 10.1002/alz71966_010687
+**Entities:** tau, p-tau, Aβ42, BBB, Alzheimer  
+**Abstract:** BACKGROUND: Neighborhood socioeconomic disadvantage has been linked to accelerated brain aging and Alzheimer's disease (AD) neuropathology, but the interplay of these factors remains unclear. We inves...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** DePaula CJ, Cambronero FE, Liu D, Zhang P, Vyas Y et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184206  **DOI:** 10.1002/alz71966_006814
+**Entities:** tau, p-tau, Aβ42, BBB, Alzheimer  
+**Abstract:** BACKGROUND: Aortic stiffness, a sensitive marker of central arterial aging, has been linked to changes in cerebral hemodynamics among older adults. Although vascular risk and Alzheimer's disease (AD) ...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Cui L, Wang QM, Zhang Z, Wang M, Tu YY et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183488  **DOI:** 10.1002/alz71966_003921
+**Entities:** GFAP, NfL, Aβ42, Alzheimer, aging  
+**Abstract:** BACKGROUND: Brain age gap (BAG), defined as the difference between predicted and chronological age, is a promising marker of neurobiological aging but MRI-only models may insufficiently reflect Alzhei...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Sarmento CD, Drouard G, Saari TT, Aaltonen A, Heikkinen A et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185078  **DOI:** 10.1002/alz71966_000688
+**Entities:** NfL, tau, neuroinflammation, Alzheimer, aging  
+**Abstract:** BACKGROUND: Alzheimer's disease (AD) is characterised by its multifactoriality and co-occurrence of other age-related diseases. To disentangle this complexity and improve early diagnosis, a more holis...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Suryadevara V  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183444  **DOI:** 10.1002/alz71966_006593
+**Entities:** ROS, tau, Alzheimer, aging  
+**Abstract:** BACKGROUND: Alzheimer's disease(AD) is a state of progressive cognitive decline and is often found with other age related comorbidities such as decreased bone health and increased inflammation(Pinnama...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Zamani J, Pereira BA, Vahid A, Jounghani AR, Hosseini SMH  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183722  **DOI:** 10.1002/alz71966_011061
+**Entities:** ROS, tau, neuroinflammation, oxidative stress, Alzheimer  
+**Abstract:** BACKGROUND: Age is the strongest risk factor for late-onset Alzheimer's disease, with risk doubling every five years after age 65. Most neuroimaging studies of AD treat age as a confounding variable. ...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** da Silva Mendonca P, Spelta LEW, Brizola JM, Righini CM, de Britto LRG et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185630  **DOI:** 10.1002/alz71966_007104
+**Entities:** Iba1, neuroinflammation, Alzheimer, aging  
+**Abstract:** BACKGROUND: Individuals with Down syndrome (DS) exhibit accelerated aging associated with chronic neuroinflammation, glial reactivity, and neuronal loss. Microglia play a central role in this process,...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Peng B, Du L, Mingxi D, Li T, Li Z et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183656  **DOI:** 10.1002/alz71966_000358
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: The neuroanatomy of mild cognitive impairment (MCI) is heterogeneous, complicated by overlapping influences from normal aging and other confounders. Conventional neuroimaging methods often...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Irimia A  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185083  **DOI:** 10.1002/alz71966_001440
+**Entities:** Alzheimer, aging  
+**Abstract:** Global brain health initiatives emphasize the need to understand brain aging and risk for Alzheimer's disease and related dementias (ADRD) across diverse populations. However, most models of brain hea...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Zhang Y, Li H, Fan Y  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185410  **DOI:** 10.1002/alz71966_010814
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Accurate characterization of brain aging is essential for understanding neurodegenerative risk and variability in cognitive decline. Brain age estimated from cross-sectional MRI provides a...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Brown J  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183405  **DOI:** 10.1002/alz71966_008784
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Across the Alzheimer's disease-frontotemporal dementia spectrum, resting-state fMRI studies report both hypo- and hyper-connectivity, but their organizing principle has been unclear. We re...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Campion JP, Srirambhatla R, Andreescu C, Desmidt T, Karim HT  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185350  **DOI:** 10.1002/alz71966_004138
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Brain age estimation from structural MRI has emerged as a promising biomarker of neurobiological aging. However, existing models lack validation at scale across heterogeneous diseases, dis...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Niu X, Sun Q, Luna A, Schindler SE, Cruchaga C et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184587  **DOI:** 10.1002/alz71966_006355
+**Entities:** Aβ42, neuroinflammation, Alzheimer  
+**Abstract:** BACKGROUND: Epidemiological data indicate that women have increased susceptibility to Alzheimer disease (AD), particularly in older age, which may be linked to the impact of the menopause-associated n...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Frye BM, Sutphen C, Craft S, Register T, Jorgensen MJ et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185315  **DOI:** 10.1002/alz71966_010382
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Age is the strongest risk factor for Alzheimer's disease (AD), yet the neurobiological trajectories distinguishing normal from pathological aging remain poorly understood. Nonhuman primate...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Freccero P, Vallejo-Azar MN, Postillone MB, Princich JP, Solis P et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184459  **DOI:** 10.1002/alz71966_009914
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Latin American countries are undergoing rapid population aging and an increasing burden of Alzheimer's disease and related dementias. However, most neuroimaging biomarkers used in research...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Hun S, Wang Y, Cohen A, Ristow K  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184529  **DOI:** 10.1002/alz71966_001197
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Neurodegeneration involves progressive neuronal dysfunction and loss, driven by mechanisms like protein misfolding and synaptic failure, ultimately leading to cognitive decline in disorder...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Ren T, Kurt M  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183533  **DOI:** 10.1002/alz71966_006198
+**Entities:** Alzheimer, aging  
+**Abstract:** BACKGROUND: Brain aging is a complex biological process, and age estimation from MRI serves as a valuable biomarker for assessing neurological health. While accurate brain age predictions show potenti...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Borger J, Licata S, Callies L, Buxton J, Lo C et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183353  **DOI:** 10.1002/alz71966_003502
+**Entities:** GFAP, NfL, neuroinflammation, Alzheimer, Simoa  
+**Abstract:** BACKGROUND: Earlier age at menopause is associated with increased risk for Alzheimer's disease (AD), but mechanisms underlying this link remain unclear. Previous research has observed poorer multi-sys...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Bekena S, Singh RK, Zhu Y, Trani JF, Ances BM et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183323  **DOI:** 10.1002/alz71966_009284
+**Entities:** GFAP, NfL, tau, p-tau, neuroinflammation  
+**Abstract:** BACKGROUND: Blood-based biomarkers have transformed Alzheimer's disease (AD) research by enabling scalable detection of tau pathology, neurodegeneration, and glial activation in preclinical and early ...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Lhérault M, Palix C, Lehodey A, Chocat A, Landeau B et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183820  **DOI:** 10.1002/alz71966_003047
+**Entities:** tau, p-tau, neuroinflammation, Alzheimer, aging  
+**Abstract:** BACKGROUND: Chronic stress and systemic inflammation accumulate across the lifespan and are central features of aging. These processes have been associated with brain aging and increased vulnerability...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Russell J, Schlachetzki Z, Wen J, Rafii M  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183519  **DOI:** 10.1002/alz71966_006186
+**Entities:** tau, Aβ42, Alzheimer, aging  
+**Abstract:** BACKGROUND: Individuals with Down syndrome (DS) are genetically determined to develop Alzheimer's disease (AD) through APP gain. Adults with DS display high concordance between clinical and biological...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Shirzadi Z, Wang J, Schultz S, Schultz AP, Johnson K et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43183786  **DOI:** 10.1002/alz71966_009195
+**Entities:** NfL, Alzheimer, aging  
+**Abstract:** BACKGROUND: White matter injury (WMI) is a common, nonspecific finding in aging and AD. Our prior studies demonstrated that white matter hyperintensity (WMH) volume is independently associated with am...
 
 ### Chronic social stress induces p16-mediated senescent cell accumulation in mice.
 **Authors:** Lyons CE, Pallais JP, McGonigle S, Mansk RP, Collinge CW et al.  
@@ -16440,6 +16643,20 @@
 **Entities:** GFAP, UCH-L1, mTBI, TBI  
 **Abstract:** STUDY OBJECTIVE: Mild traumatic brain injury (mTBI) is a prevalent and resource-intensive injury in the emergency department (ED). The blood-based biomarkers glial fibrillary acidic protein (GFAP) and...
 
+### Abstract Supplement: Biomarkers.
+**Authors:** Srihagulang C, Apaijai N, Teera-Anisakkul S, Praphanuwat T, Vongsfak J et al.  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43185106  **DOI:** 10.1002/alz71966_001459
+**Entities:** ROS, GFAP, S100B, IL-6, oxidative stress  
+**Abstract:** BACKGROUND: The secondary brain injury after traumatic brain injury (TBI), such as inflammation, oxidative stress, and mitochondrial dysfunction, contributes to neuronal damage, however clinical bioma...
+
+### Serum GFAP and UCH-L1 in selected older emergency department patients: positivity beyond documented head injury.
+**Authors:** Nożewski J, Błaszkiewicz M, Gackowska L  
+**Journal:** BMC geriatrics (2026)  
+**PMID:** 43193941  **DOI:** 10.1186/s12877-026-08300-1
+**Entities:** GFAP, UCH-L1, mTBI, TBI  
+**Abstract:** BACKGROUND: Older adults frequently present to emergency departments (EDs) after falls or suspected head injury, often with multimorbidity, cognitive impairment, and uncertain injury timing. Glial fib...
+
 ### Update on traumatic brain injury in the ICU.
 **Authors:** Slot RER, Helbok R, van der Jagt M  
 **Journal:** Current opinion in anaesthesiology (2025)  
@@ -22007,6 +22224,13 @@
 **PMID:** 43046276  **DOI:** 10.1080/23279095.2025.2534923
 **Entities:** tau, mTBI, TBI  
 **Abstract:** Compensatory Cognitive Training (CCT) is a group-based cognitive rehabilitation intervention that has been shown to improve cognition following mild traumatic brain injury (mTBI). However, statistical...
+
+### Abstract Supplement: Biomarkers.
+**Authors:** Zhuang X, John A, Cordes D, Bernick C  
+**Journal:** Alzheimer's & dementia : the journal of the Alzheimer's Association (2026)  
+**PMID:** 43184301  **DOI:** 10.1002/alz71966_002470
+**Entities:** GFAP, NfL, CTE  
+**Abstract:** BACKGROUND: Fighters sustaining repetitive head impact (RHI) during both training and sanctioned games are at heightened risk for neurodegenerative conditions, including chronic traumatic encephalopat...
 
 ### Post-traumatic headache phenotypes and clinical characteristics.
 **Authors:** Cortel-LeBlanc A, Cortel-LeBlanc M, Webster RJ, Chen K, Schytz HW et al.  
@@ -46574,6 +46798,13 @@
 **PMID:** 43200056  **DOI:** 10.1186/s12987-026-00877-4
 **Entities:** TBI, dopamine  
 **Abstract:** Severe traumatic brain injury (sTBI) initiates complex secondary injury mechanisms that evolve over time and are difficult to monitor using current clinical tools. Small extracellular vesicles (sEVs) ...
+
+### Neuroinflammation as a Converging Mechanism in Acute and Chronic Brain Injury: Molecular Pathways, Clinical Implications, and Therapeutic Opportunities.
+**Authors:** Maurya A, Paliwal D, Thakur A, Yadav A, Kaushik N et al.  
+**Journal:** Current neurovascular research (2026)  
+**PMID:** 43202553  **DOI:** 10.2174/0115672026528229261207104007
+**Entities:** ROS, neuroinflammation, oxidative stress, BBB, TBI  
+**Abstract:** INTRODUCTION: Neuroinflammation is a central pathological process contributing to the onset and progression of acute and chronic brain injuries, including Traumatic Brain Injury (TBI), ischemic and he...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  
