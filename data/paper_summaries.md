@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-18*
-*Total papers: 7366*
+*Generated: 2026-12-19*
+*Total papers: 7367*
 
 
 ## Cluster: aging_neuro
@@ -22231,6 +22231,13 @@
 **PMID:** 43184301  **DOI:** 10.1002/alz71966_002470
 **Entities:** GFAP, NfL, CTE  
 **Abstract:** BACKGROUND: Fighters sustaining repetitive head impact (RHI) during both training and sanctioned games are at heightened risk for neurodegenerative conditions, including chronic traumatic encephalopat...
+
+### Early Concussion Symptom Recovery Trajectories Among Collegiate Athletes and Military Cadets.
+**Authors:** Nolan KE, Carmichael JS, Caccese JB, Zynda AJ, Kontos AP et al.  
+**Journal:** JAMA network open (2026)  
+**PMID:** 43185227  **DOI:** 10.1001/jamanetworkopen.2026.49073
+**Entities:** mTBI  
+**Abstract:** IMPORTANCE: Recovery following concussion varies widely among athletes and military cadets, yet symptom trajectories and factors associated with prolonged recovery remain unclear. OBJECTIVES: To ident...
 
 ### Post-traumatic headache phenotypes and clinical characteristics.
 **Authors:** Cortel-LeBlanc A, Cortel-LeBlanc M, Webster RJ, Chen K, Schytz HW et al.  

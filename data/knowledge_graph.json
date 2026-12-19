@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:45:17.013552",
-  "n_papers": 7366,
+  "generated_at": "2026-12-19T13:05:07.203087",
+  "n_papers": 7367,
   "n_entities": 115,
   "n_edges": 764,
   "cluster_stats": {
     "aging_neuro": 1904,
     "exosomal_rna": 403,
     "gfap_uchl1": 793,
-    "nfl_tau": 808,
+    "nfl_tau": 809,
     "nqo2": 384,
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
@@ -27,7 +27,7 @@
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2394,
+      "paper_count": 2395,
       "centrality": 0.3684
     },
     {
