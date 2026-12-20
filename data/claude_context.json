@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7367,
+  "n_papers": 7368,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -11,6 +11,14 @@
   },
   "cluster_papers": {
     "aging_neuro": [
+      {
+        "pmid": "43131837",
+        "title": "The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease.",
+        "authors": "Maraqah J",
+        "year": 2027,
+        "journal": "Journal of neuroimmunology",
+        "entities": "neuroinflammation, TBI, Alzheimer, aging"
+      },
       {
         "pmid": "biorxiv:10.1101/2025.11.08.687161",
         "title": "Control of Prion Uptake by Bone Morphogenetic Protein Signaling",
@@ -79,14 +87,6 @@
         "pmid": "43185410",
         "title": "Abstract Supplement: Biomarkers.",
         "authors": "Zhang Y, Li H, Fan Y",
-        "year": 2026,
-        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-        "entities": "Alzheimer, aging"
-      },
-      {
-        "pmid": "43185350",
-        "title": "Abstract Supplement: Biomarkers.",
-        "authors": "Campion JP, Srirambhatla R, Andreescu C, Desmidt T, Karim HT",
         "year": 2026,
         "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
         "entities": "Alzheimer, aging"
@@ -795,7 +795,7 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3763
+      "paper_count": 3764
     },
     {
       "name": "mTBI",
@@ -805,12 +805,12 @@
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 1611
+      "paper_count": 1612
     },
     {
       "name": "Alzheimer",
       "type": "disease",
-      "paper_count": 1593
+      "paper_count": 1594
     },
     {
       "name": "GFAP",
@@ -825,7 +825,7 @@
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 722
+      "paper_count": 723
     },
     {
       "name": "NfL",
@@ -952,7 +952,7 @@
     {
       "source": "Alzheimer",
       "target": "aging",
-      "weight": 896.0
+      "weight": 897.0
     },
     {
       "source": "GFAP",
@@ -982,12 +982,12 @@
     {
       "source": "TBI",
       "target": "Alzheimer",
-      "weight": 416.0
+      "weight": 417.0
     },
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 373.0
+      "weight": 374.0
     },
     {
       "source": "TBI",
@@ -1007,7 +1007,7 @@
     {
       "source": "neuroinflammation",
       "target": "Alzheimer",
-      "weight": 298.0
+      "weight": 299.0
     },
     {
       "source": "GFAP",
@@ -1027,7 +1027,7 @@
     {
       "source": "neuroinflammation",
       "target": "aging",
-      "weight": 274.0
+      "weight": 275.0
     },
     {
       "source": "tau",

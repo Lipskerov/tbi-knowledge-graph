@@ -1,9 +1,16 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-19*
-*Total papers: 7367*
+*Generated: 2026-12-20*
+*Total papers: 7368*
 
 
 ## Cluster: aging_neuro
+
+### The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease.
+**Authors:** Maraqah J  
+**Journal:** Journal of neuroimmunology (2027)  
+**PMID:** 43131837  **DOI:** 10.1016/j.jneuroim.2026.579142
+**Entities:** neuroinflammation, TBI, Alzheimer, aging  
+**Abstract:** The glymphatic-meningeal lymphatic axis is an integrated brain fluid-clearance and neuroimmune pathway that links metabolic waste removal with peripheral immune surveillance. Its dysfunction may becom...
 
 ### Biological age acceleration associates with Alzheimer's disease plasma biomarker levels.
 **Authors:** Eissman JM, Ma Y, Qiao M, Reyes-Dumeyer D, Piriz A et al.  
