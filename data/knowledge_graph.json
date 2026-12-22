@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:11:05.473610",
-  "n_papers": 7368,
+  "generated_at": "2026-12-22T14:54:56.852021",
+  "n_papers": 7370,
   "n_entities": 115,
   "n_edges": 764,
   "cluster_stats": {
@@ -11,8 +11,8 @@
     "nqo2": 384,
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
-    "tbi_mild_blood": 946,
-    "tbi_panel_poc": 261,
+    "tbi_mild_blood": 947,
+    "tbi_panel_poc": 262,
     "tbi_proteomics": 825
   },
   "nodes": [
@@ -20,14 +20,14 @@
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3764,
+      "paper_count": 3765,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2395,
+      "paper_count": 2396,
       "centrality": 0.3684
     },
     {
@@ -76,7 +76,7 @@
       "id": 40,
       "name": "PPCS",
       "type": "disease",
-      "paper_count": 546,
+      "paper_count": 547,
       "centrality": 0.2193
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1615.0,
-      "n_papers": 1615.0,
+      "weight": 1616.0,
+      "n_papers": 1616.0,
       "annotation": null
     },
     {
@@ -1789,8 +1789,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 520.0,
-      "n_papers": 520.0,
+      "weight": 521.0,
+      "n_papers": 521.0,
       "annotation": null
     },
     {
@@ -1849,8 +1849,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 348.0,
-      "n_papers": 348.0,
+      "weight": 349.0,
+      "n_papers": 349.0,
       "annotation": null
     },
     {

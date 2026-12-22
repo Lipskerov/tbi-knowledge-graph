@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-20*
-*Total papers: 7368*
+*Generated: 2026-12-22*
+*Total papers: 7370*
 
 
 ## Cluster: aging_neuro
@@ -38190,6 +38190,13 @@
 **Entities:** mTBI, TBI  
 **Abstract:** To investigate cardiovascular and hemodynamic responses in both static and dynamic motion stimuli in persons with Postural Orthostatic Tachycardia Syndrome (POTS) and chronic mild traumatic brain inju...
 
+### Physiological biomarkers for identifying persistent post-concussive symptoms (PPCS) and monitoring recovery: a scoping review protocol.
+**Authors:** Dehghani A, Singh J  
+**Journal:** BMJ open (2026)  
+**PMID:** 43223592  **DOI:** 10.1136/bmjopen-2026-128027
+**Entities:** mTBI, TBI, PPCS  
+**Abstract:** INTRODUCTION: Persistent post-concussive symptoms (PPCS) can last for weeks, months or years following a concussion and are currently diagnosed mainly through subjective symptom reporting and clinical...
+
 ### Diagnostic Accuracy of S100B in Predicting Intracranial Abnormalities on CT Imaging Following Mild Traumatic Brain Injury: A Systematic Review and Meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Karamian A et al.  
 **Journal:** Neurocritical care (2025)  
@@ -44310,6 +44317,13 @@
 **PMID:** 43170168  **DOI:** 10.1097/ANA.0000000000001186
 **Entities:** TBI, GOS-E  
 **Abstract:** BACKGROUND: Quadriceps depth (QD), a possible surrogate marker of frailty, remains unstudied in patients with traumatic brain injury (TBI). Our study aimed to assess the relationships between QD measu...
+
+### Potential utility of point-of-care glucose testing in the prehospital management of patients with mild traumatic brain injury.
+**Authors:** Lampros M, Vlachodimitropoulou L, Voulgaris S, Alexiou G  
+**Journal:** Semergen (2026)  
+**PMID:** 43222831  **DOI:** 10.1016/j.semerg.2026.102892
+**Entities:** —  
+**Abstract:** 
 
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  
