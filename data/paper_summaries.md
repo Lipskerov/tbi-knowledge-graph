@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-22*
-*Total papers: 7370*
+*Generated: 2026-12-23*
+*Total papers: 7371*
 
 
 ## Cluster: aging_neuro
@@ -27540,6 +27540,13 @@
 **PMID:** 43103014  **DOI:** 10.1016/j.bioorg.2026.110793
 **Entities:** NQO2, melatonin, MT3  
 **Abstract:** Glaucoma is a chronic multifactorial neurodegenerative disease that leads to irreversible blindness. The established treatment of glaucoma is focused on lowering the intraocular pressure (IOP) in comb...
+
+### Thioredoxin Reductase 1 and NRH:Quinone Oxidoreductase 2 as Potential Prognostic and Therapeutic Targets in Breast Cancer.
+**Authors:** Arbitrio M, Altomare E, Polerà N, Agapito G, Puleio R et al.  
+**Journal:** Free radical biology & medicine (2026)  
+**PMID:** 43228058  **DOI:** 10.1016/j.freeradbiomed.2026.12.028
+**Entities:** NQO2, ROS, oxidative stress, NRH, S29434  
+**Abstract:** Redox-regulating enzymes such as thioredoxin reductase 1 (TrxR1) and NRH:quinone oxidoreductase 2 (NQO2) contribute to tumor cell survival and treatment resistance, but their functional interplay in b...
 
 ### Insights into the cellular function and mechanism of action of quinone reductase 2 (NQO2).
 **Authors:** Islam F, Shilton B  

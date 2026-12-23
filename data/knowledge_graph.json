@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T14:54:56.852021",
-  "n_papers": 7370,
+  "generated_at": "2026-12-23T14:45:59.537949",
+  "n_papers": 7371,
   "n_entities": 115,
   "n_edges": 764,
   "cluster_stats": {
@@ -8,7 +8,7 @@
     "exosomal_rna": 403,
     "gfap_uchl1": 793,
     "nfl_tau": 809,
-    "nqo2": 384,
+    "nqo2": 385,
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 947,
@@ -83,14 +83,14 @@
       "id": 4,
       "name": "ROS",
       "type": "metabolite",
-      "paper_count": 487,
+      "paper_count": 488,
       "centrality": 0.3947
     },
     {
       "id": 35,
       "name": "oxidative stress",
       "type": "pathway",
-      "paper_count": 460,
+      "paper_count": 461,
       "centrality": 0.386
     },
     {
@@ -104,7 +104,7 @@
       "id": 1,
       "name": "NQO2",
       "type": "protein",
-      "paper_count": 320,
+      "paper_count": 321,
       "centrality": 0.3421
     },
     {
@@ -202,7 +202,7 @@
       "id": 101,
       "name": "NRH",
       "type": "metabolite",
-      "paper_count": 94,
+      "paper_count": 95,
       "centrality": 0.1754
     },
     {
@@ -339,17 +339,17 @@
       "centrality": 0.0614
     },
     {
-      "id": 116,
-      "name": "4-HNE",
-      "type": "metabolite",
+      "id": 108,
+      "name": "S29434",
+      "type": "drug",
       "paper_count": 12,
       "centrality": 0.0965
     },
     {
-      "id": 108,
-      "name": "S29434",
-      "type": "drug",
-      "paper_count": 11,
+      "id": 116,
+      "name": "4-HNE",
+      "type": "metabolite",
+      "paper_count": 12,
       "centrality": 0.0965
     },
     {
@@ -849,8 +849,8 @@
       "relation": "uses_substrate",
       "edge_kind": "curated",
       "directed": true,
-      "weight": 89.0,
-      "n_papers": 89.0,
+      "weight": 90.0,
+      "n_papers": 90.0,
       "annotation": null
     },
     {
@@ -859,8 +859,8 @@
       "relation": "generates",
       "edge_kind": "curated",
       "directed": true,
-      "weight": 73.0,
-      "n_papers": 73.0,
+      "weight": 74.0,
+      "n_papers": 74.0,
       "annotation": null
     },
     {
@@ -944,6 +944,16 @@
       "annotation": "IC50/Kd/Ki \u2248 913 nM \u00b7 pChEMBL 6.04 \u00b7 n=13 (ChEMBL)"
     },
     {
+      "source": "S29434",
+      "target": "NQO2",
+      "relation": "inhibits",
+      "edge_kind": "curated",
+      "directed": true,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
       "source": "PERK",
       "target": "Nrf2",
       "relation": "activates",
@@ -952,16 +962,6 @@
       "weight": 12.0,
       "n_papers": 12.0,
       "annotation": "HPRD, PhosphoPoint, ProtMapper, REACH \u00b7 9 refs (OmniPath)"
-    },
-    {
-      "source": "S29434",
-      "target": "NQO2",
-      "relation": "inhibits",
-      "edge_kind": "curated",
-      "directed": true,
-      "weight": 11.0,
-      "n_papers": 11.0,
-      "annotation": null
     },
     {
       "source": "ATF4",
@@ -1819,8 +1819,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 425.0,
-      "n_papers": 425.0,
+      "weight": 426.0,
+      "n_papers": 426.0,
       "annotation": null
     },
     {
@@ -2419,8 +2419,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 89.0,
-      "n_papers": 89.0,
+      "weight": 90.0,
+      "n_papers": 90.0,
       "annotation": null
     },
     {
@@ -2499,8 +2499,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 73.0,
-      "n_papers": 73.0,
+      "weight": 74.0,
+      "n_papers": 74.0,
       "annotation": null
     },
     {
@@ -2714,6 +2714,16 @@
       "annotation": null
     },
     {
+      "source": "NQO2",
+      "target": "oxidative stress",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 56.0,
+      "n_papers": 56.0,
+      "annotation": null
+    },
+    {
       "source": "oxidative stress",
       "target": "glutathione",
       "relation": "co-occurs",
@@ -2731,16 +2741,6 @@
       "directed": false,
       "weight": 56.0,
       "n_papers": 56.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 55.0,
-      "n_papers": 55.0,
       "annotation": null
     },
     {
@@ -3294,6 +3294,16 @@
       "annotation": null
     },
     {
+      "source": "ROS",
+      "target": "NRH",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 28.0,
+      "n_papers": 28.0,
+      "annotation": null
+    },
+    {
       "source": "S100B",
       "target": "MBP",
       "relation": "co-occurs",
@@ -3311,16 +3321,6 @@
       "directed": false,
       "weight": 28.0,
       "n_papers": 28.0,
-      "annotation": null
-    },
-    {
-      "source": "ROS",
-      "target": "NRH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 27.0,
-      "n_papers": 27.0,
       "annotation": null
     },
     {
@@ -3584,6 +3584,16 @@
       "annotation": null
     },
     {
+      "source": "oxidative stress",
+      "target": "NRH",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 21.0,
+      "n_papers": 21.0,
+      "annotation": null
+    },
+    {
       "source": "ROS",
       "target": "Nrf2",
       "relation": "co-occurs",
@@ -3631,16 +3641,6 @@
       "directed": false,
       "weight": 21.0,
       "n_papers": 21.0,
-      "annotation": null
-    },
-    {
-      "source": "oxidative stress",
-      "target": "NRH",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 20.0,
-      "n_papers": 20.0,
       "annotation": null
     },
     {
@@ -4314,6 +4314,16 @@
       "annotation": null
     },
     {
+      "source": "NQO2",
+      "target": "S29434",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 12.0,
+      "n_papers": 12.0,
+      "annotation": null
+    },
+    {
       "source": "S100B",
       "target": "BBB",
       "relation": "co-occurs",
@@ -4406,16 +4416,6 @@
     {
       "source": "S100B",
       "target": "oxidative stress",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 11.0,
-      "n_papers": 11.0,
-      "annotation": null
-    },
-    {
-      "source": "NQO2",
-      "target": "S29434",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
@@ -5494,6 +5494,16 @@
       "annotation": null
     },
     {
+      "source": "ROS",
+      "target": "S29434",
+      "relation": "co-occurs",
+      "edge_kind": "cooccur",
+      "directed": false,
+      "weight": 6.0,
+      "n_papers": 6.0,
+      "annotation": null
+    },
+    {
       "source": "NQO1",
       "target": "SOD",
       "relation": "co-occurs",
@@ -5794,16 +5804,6 @@
       "annotation": null
     },
     {
-      "source": "ROS",
-      "target": "S29434",
-      "relation": "co-occurs",
-      "edge_kind": "cooccur",
-      "directed": false,
-      "weight": 5.0,
-      "n_papers": 5.0,
-      "annotation": null
-    },
-    {
       "source": "NQO2",
       "target": "QR2 inhibitor",
       "relation": "co-occurs",
@@ -5814,8 +5814,8 @@
       "annotation": null
     },
     {
-      "source": "neuroinflammation",
-      "target": "cAMP",
+      "source": "NRH",
+      "target": "S29434",
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
