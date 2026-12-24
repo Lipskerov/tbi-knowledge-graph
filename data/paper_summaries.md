@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-23*
-*Total papers: 7371*
+*Generated: 2026-12-24*
+*Total papers: 7372*
 
 
 ## Cluster: aging_neuro
@@ -44331,6 +44331,13 @@
 **PMID:** 43222831  **DOI:** 10.1016/j.semerg.2026.102892
 **Entities:** —  
 **Abstract:** 
+
+### Differential expression of neuropeptide Y in traumatic brain injury and spinal cord injury: Implications for bone remodelling.
+**Authors:** Iyidobi EC, Uzuegbunam CO, Iyidobi TO, Nwachukwu DC, Anyaehie B  
+**Journal:** Neuropeptides (2026)  
+**PMID:** 43233574  **DOI:** 10.1016/j.npep.2026.102682
+**Entities:** TBI  
+**Abstract:** BACKGROUND: Neuropeptide Y (NPY) modulates bone homeostasis, but its relationship with bone turnover biomarkers in acute central nervous system (CNS) injury is unclear. OBJECTIVE: To investigate serum...
 
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  
