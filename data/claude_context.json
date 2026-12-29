@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7372,
+  "n_papers": 7373,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -546,6 +546,14 @@
     ],
     "tbi_mild_blood": [
       {
+        "pmid": "43245818",
+        "title": "The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms.",
+        "authors": "Mavroudis I, Ahmed K, Ciobica A, Burlui V, Cojocariu RO et al.",
+        "year": 2026,
+        "journal": "Frontiers in neurology",
+        "entities": "GFAP, NfL, tau, neuroinflammation, BBB, mTBI, TBI"
+      },
+      {
         "pmid": "43223592",
         "title": "Physiological biomarkers for identifying persistent post-concussive symptoms (PPCS) and monitoring recovery: a scoping review protocol.",
         "authors": "Dehghani A, Singh J",
@@ -616,14 +624,6 @@
         "year": 2026,
         "journal": "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
         "entities": "TNF-\u03b1, neuroinflammation, mTBI, TBI"
-      },
-      {
-        "pmid": "42729666",
-        "title": "Impact of Hemolysis on UCH-L1 Quantification in Serum and Plasma.",
-        "authors": "Mart\u00edn PG, Rodr\u00edguez S\u00c1, Macarro CS, Obaya RV, Mart\u00ednez-Morillo E",
-        "year": 2026,
-        "journal": "EJIFCC",
-        "entities": "UCH-L1, mTBI, TBI, i-STAT TBI"
       }
     ],
     "tbi_panel_poc": [
@@ -795,12 +795,12 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3766
+      "paper_count": 3767
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2396
+      "paper_count": 2397
     },
     {
       "name": "aging",
@@ -815,22 +815,22 @@
     {
       "name": "GFAP",
       "type": "protein",
-      "paper_count": 973
+      "paper_count": 974
     },
     {
       "name": "tau",
       "type": "protein",
-      "paper_count": 919
+      "paper_count": 920
     },
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 723
+      "paper_count": 724
     },
     {
       "name": "NfL",
       "type": "protein",
-      "paper_count": 562
+      "paper_count": 563
     },
     {
       "name": "PPCS",
@@ -860,7 +860,7 @@
     {
       "name": "BBB",
       "type": "process",
-      "paper_count": 317
+      "paper_count": 318
     },
     {
       "name": "S100B",
@@ -947,7 +947,7 @@
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1616.0
+      "weight": 1617.0
     },
     {
       "source": "Alzheimer",
@@ -957,7 +957,7 @@
     {
       "source": "GFAP",
       "target": "TBI",
-      "weight": 809.0
+      "weight": 810.0
     },
     {
       "source": "mTBI",
@@ -972,7 +972,7 @@
     {
       "source": "tau",
       "target": "TBI",
-      "weight": 488.0
+      "weight": 489.0
     },
     {
       "source": "ROS",
@@ -987,7 +987,7 @@
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 374.0
+      "weight": 375.0
     },
     {
       "source": "TBI",
@@ -997,7 +997,7 @@
     {
       "source": "NfL",
       "target": "TBI",
-      "weight": 304.0
+      "weight": 305.0
     },
     {
       "source": "UCH-L1",
@@ -1012,7 +1012,7 @@
     {
       "source": "GFAP",
       "target": "mTBI",
-      "weight": 295.0
+      "weight": 296.0
     },
     {
       "source": "GFAP",
@@ -1022,7 +1022,7 @@
     {
       "source": "GFAP",
       "target": "NfL",
-      "weight": 283.0
+      "weight": 284.0
     },
     {
       "source": "neuroinflammation",
@@ -1037,17 +1037,17 @@
     {
       "source": "GFAP",
       "target": "tau",
-      "weight": 265.0
+      "weight": 266.0
     },
     {
       "source": "NfL",
       "target": "tau",
-      "weight": 264.0
+      "weight": 265.0
     },
     {
       "source": "tau",
       "target": "mTBI",
-      "weight": 261.0
+      "weight": 262.0
     },
     {
       "source": "tau",
@@ -1072,12 +1072,12 @@
     {
       "source": "BBB",
       "target": "TBI",
-      "weight": 217.0
+      "weight": 218.0
     },
     {
       "source": "NfL",
       "target": "mTBI",
-      "weight": 202.0
+      "weight": 203.0
     },
     {
       "source": "NfL",
@@ -1157,7 +1157,7 @@
     {
       "source": "tau",
       "target": "neuroinflammation",
-      "weight": 136.0
+      "weight": 137.0
     },
     {
       "source": "TBI",
@@ -1177,7 +1177,7 @@
     {
       "source": "GFAP",
       "target": "neuroinflammation",
-      "weight": 124.0
+      "weight": 125.0
     },
     {
       "source": "p-tau",

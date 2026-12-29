@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-24*
-*Total papers: 7372*
+*Generated: 2026-12-29*
+*Total papers: 7373*
 
 
 ## Cluster: aging_neuro
@@ -38203,6 +38203,13 @@
 **PMID:** 43223592  **DOI:** 10.1136/bmjopen-2026-128027
 **Entities:** mTBI, TBI, PPCS  
 **Abstract:** INTRODUCTION: Persistent post-concussive symptoms (PPCS) can last for weeks, months or years following a concussion and are currently diagnosed mainly through subjective symptom reporting and clinical...
+
+### The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms.
+**Authors:** Mavroudis I, Ahmed K, Ciobica A, Burlui V, Cojocariu RO et al.  
+**Journal:** Frontiers in neurology (2026)  
+**PMID:** 43245818  **DOI:** 10.3389/fneur.2026.2019331
+**Entities:** GFAP, NfL, tau, neuroinflammation, BBB  
+**Abstract:** Mild traumatic brain injury (mTBI) is the most prevalent form of traumatic brain injury and a major contributor to both transient and persistent neurological morbidity; it overlaps with, but is not fu...
 
 ### Diagnostic Accuracy of S100B in Predicting Intracranial Abnormalities on CT Imaging Following Mild Traumatic Brain Injury: A Systematic Review and Meta-analysis.
 **Authors:** Karamian A, Farzaneh H, Khoshnoodi M, Maleki N, Karamian A et al.  
