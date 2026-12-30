@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-29*
-*Total papers: 7373*
+*Generated: 2026-12-30*
+*Total papers: 7375*
 
 
 ## Cluster: aging_neuro
@@ -44346,6 +44346,13 @@
 **Entities:** TBI  
 **Abstract:** BACKGROUND: Neuropeptide Y (NPY) modulates bone homeostasis, but its relationship with bone turnover biomarkers in acute central nervous system (CNS) injury is unclear. OBJECTIVE: To investigate serum...
 
+### Clinician perspectives on point-of-care biomarkers and artificial intelligence for mild traumatic brain injury in UK emergency departments: a reflexive thematic analysis.
+**Authors:** Smith BG, Hobbs L, Kohler K, Forsyth F, Lecky F et al.  
+**Journal:** Emergency medicine journal : EMJ (2026)  
+**PMID:** 43254580  **DOI:** 10.1136/emermed-2026-215953
+**Entities:** mTBI, TBI  
+**Abstract:** BACKGROUND: Mild traumatic brain injury (mTBI) is a common presentation to emergency departments (EDs). Variation in assessment practices, clinical pathways and the use of clinical decision support to...
+
 ### Structural and functional neuroplasticity in music and dance-based rehabilitation: a systematic review.
 **Authors:** Blasi V, Rapisarda L, Cacciatore DM, Palumbo E, Di Tella S et al.  
 **Journal:** Journal of neurology (2025)  
@@ -46854,6 +46861,13 @@
 **PMID:** 43202553  **DOI:** 10.2174/0115672026528229261207104007
 **Entities:** ROS, neuroinflammation, oxidative stress, BBB, TBI  
 **Abstract:** INTRODUCTION: Neuroinflammation is a central pathological process contributing to the onset and progression of acute and chronic brain injuries, including Traumatic Brain Injury (TBI), ischemic and he...
+
+### Microglial metabolic reprogramming after traumatic brain injury: from adaptive metabolic flexibility to failed metabolic resolution.
+**Authors:** Xu J, An T, Wu Q, Jin J, Li C et al.  
+**Journal:** Frontiers in cellular neuroscience (2026)  
+**PMID:** 43255809  **DOI:** 10.3389/fncel.2026.2032029
+**Entities:** neuroinflammation, TBI, aging  
+**Abstract:** BACKGROUND: Traumatic brain injury (TBI) causes metabolic stress and neuroinflammation that change over time. Microglia adjust how they use glucose, mitochondrial substrates, lipids, and amino acids, ...
 
 ### Selenized neural stem cell-derived exosomes: A neotype therapeutic agent for traumatic injuries of the central nervous system.
 **Authors:** Wang W, Lu G, Guo P, Zhang H, Wang Y et al.  

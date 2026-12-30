@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7373,
+  "n_papers": 7375,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -636,6 +636,14 @@
         "entities": "mTBI, TBI"
       },
       {
+        "pmid": "43254580",
+        "title": "Clinician perspectives on point-of-care biomarkers and artificial intelligence for mild traumatic brain injury in UK emergency departments: a reflexive thematic analysis.",
+        "authors": "Smith BG, Hobbs L, Kohler K, Forsyth F, Lecky F et al.",
+        "year": 2026,
+        "journal": "Emergency medicine journal : EMJ",
+        "entities": "mTBI, TBI"
+      },
+      {
         "pmid": "43233574",
         "title": "Differential expression of neuropeptide Y in traumatic brain injury and spinal cord injury: Implications for bone remodelling.",
         "authors": "Iyidobi EC, Uzuegbunam CO, Iyidobi TO, Nwachukwu DC, Anyaehie B",
@@ -698,14 +706,6 @@
         "year": 2026,
         "journal": "Neurotrauma reports",
         "entities": "GFAP, tau, mTBI, TBI, NSE"
-      },
-      {
-        "pmid": "42950372",
-        "title": "[Mild traumatic brain injury in prehospital primary care emergency services: care pathway and the opportunity of point-of-care biomarkers].",
-        "authors": "Almenara Abell\u00e1n JL, Gragera Hidalgo M, Fern\u00e1ndez Natera A, Gracia Romero M\u00c1, Pa\u00f1os Maturana E et al.",
-        "year": 2026,
-        "journal": "Semergen",
-        "entities": "GFAP, UCH-L1, mTBI, TBI"
       }
     ],
     "tbi_proteomics": [
@@ -716,6 +716,14 @@
         "year": 2027,
         "journal": "Bioactive materials",
         "entities": "TBI"
+      },
+      {
+        "pmid": "43255809",
+        "title": "Microglial metabolic reprogramming after traumatic brain injury: from adaptive metabolic flexibility to failed metabolic resolution.",
+        "authors": "Xu J, An T, Wu Q, Jin J, Li C et al.",
+        "year": 2026,
+        "journal": "Frontiers in cellular neuroscience",
+        "entities": "neuroinflammation, TBI, aging"
       },
       {
         "pmid": "43202553",
@@ -780,14 +788,6 @@
         "year": 2026,
         "journal": "Neurosurgical review",
         "entities": "TBI"
-      },
-      {
-        "pmid": "43097873",
-        "title": "Metabolomic signatures of augmented renal clearance in traumatic brain injury and aneurysmal subarachnoid hemorrhage: A Neuro-Metabolome study.",
-        "authors": "Altobelli A, Kharouba M, Aboelezz A, Kutsogiannis DJ, Mahmoud SH",
-        "year": 2026,
-        "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
-        "entities": "TBI, Arc"
       }
     ]
   },
@@ -795,17 +795,17 @@
     {
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3767
+      "paper_count": 3769
     },
     {
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2397
+      "paper_count": 2398
     },
     {
       "name": "aging",
       "type": "disease",
-      "paper_count": 1612
+      "paper_count": 1613
     },
     {
       "name": "Alzheimer",
@@ -825,7 +825,7 @@
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 724
+      "paper_count": 725
     },
     {
       "name": "NfL",
@@ -947,7 +947,7 @@
     {
       "source": "mTBI",
       "target": "TBI",
-      "weight": 1617.0
+      "weight": 1618.0
     },
     {
       "source": "Alzheimer",
@@ -987,7 +987,7 @@
     {
       "source": "neuroinflammation",
       "target": "TBI",
-      "weight": 375.0
+      "weight": 376.0
     },
     {
       "source": "TBI",
@@ -1027,7 +1027,7 @@
     {
       "source": "neuroinflammation",
       "target": "aging",
-      "weight": 275.0
+      "weight": 276.0
     },
     {
       "source": "tau",

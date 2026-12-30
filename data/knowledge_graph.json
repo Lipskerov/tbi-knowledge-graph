@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:43:20.970683",
-  "n_papers": 7373,
+  "generated_at": "2026-12-30T14:59:37.837847",
+  "n_papers": 7375,
   "n_entities": 115,
   "n_edges": 764,
   "cluster_stats": {
@@ -12,29 +12,29 @@
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
     "tbi_mild_blood": 948,
-    "tbi_panel_poc": 263,
-    "tbi_proteomics": 825
+    "tbi_panel_poc": 264,
+    "tbi_proteomics": 826
   },
   "nodes": [
     {
       "id": 39,
       "name": "TBI",
       "type": "disease",
-      "paper_count": 3767,
+      "paper_count": 3769,
       "centrality": 0.4825
     },
     {
       "id": 38,
       "name": "mTBI",
       "type": "disease",
-      "paper_count": 2397,
+      "paper_count": 2398,
       "centrality": 0.3684
     },
     {
       "id": 710,
       "name": "aging",
       "type": "disease",
-      "paper_count": 1612,
+      "paper_count": 1613,
       "centrality": 0.3684
     },
     {
@@ -62,7 +62,7 @@
       "id": 32,
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 724,
+      "paper_count": 725,
       "centrality": 0.386
     },
     {
@@ -1759,8 +1759,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 1617.0,
-      "n_papers": 1617.0,
+      "weight": 1618.0,
+      "n_papers": 1618.0,
       "annotation": null
     },
     {
@@ -1839,8 +1839,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 375.0,
-      "n_papers": 375.0,
+      "weight": 376.0,
+      "n_papers": 376.0,
       "annotation": null
     },
     {
@@ -1919,8 +1919,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 275.0,
-      "n_papers": 275.0,
+      "weight": 276.0,
+      "n_papers": 276.0,
       "annotation": null
     },
     {
@@ -2409,8 +2409,8 @@
       "relation": "co-occurs",
       "edge_kind": "cooccur",
       "directed": false,
-      "weight": 93.0,
-      "n_papers": 93.0,
+      "weight": 94.0,
+      "n_papers": 94.0,
       "annotation": null
     },
     {
