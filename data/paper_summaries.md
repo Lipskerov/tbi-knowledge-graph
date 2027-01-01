@@ -1,6 +1,6 @@
 # TBI Knowledge Base — Paper Index
-*Generated: 2026-12-30*
-*Total papers: 7375*
+*Generated: 2027-01-01*
+*Total papers: 7376*
 
 
 ## Cluster: aging_neuro
@@ -22245,6 +22245,13 @@
 **PMID:** 43185227  **DOI:** 10.1001/jamanetworkopen.2026.49073
 **Entities:** mTBI  
 **Abstract:** IMPORTANCE: Recovery following concussion varies widely among athletes and military cadets, yet symptom trajectories and factors associated with prolonged recovery remain unclear. OBJECTIVES: To ident...
+
+### Pro-inflammatory infiltrating T cells promote persistent microglial activation and neuronal loss following SAH.
+**Authors:** Moro F, Mazzone E, Vasco C, Bataclan M, Threja S et al.  
+**Journal:** Neurobiology of disease (2026)  
+**PMID:** 43009027  **DOI:** 10.1016/j.nbd.2026.107680
+**Entities:** neuroinflammation  
+**Abstract:** Aneurysmal subarachnoid hemorrhage (SAH) initiates a robust neuroinflammatory response, yet the specific contribution of T cells to injury evolution remains poorly understood. Here, we demonstrate tha...
 
 ### Post-traumatic headache phenotypes and clinical characteristics.
 **Authors:** Cortel-LeBlanc A, Cortel-LeBlanc M, Webster RJ, Chen K, Schytz HW et al.  

@@ -1,6 +1,6 @@
 {
   "description": "TBI Knowledge Base \u2014 compact context for Claude queries",
-  "n_papers": 7375,
+  "n_papers": 7376,
   "clusters": {
     "nqo2": "NQO2/QR2 pathway in brain/TBI/neurodegeneration",
     "gfap_uchl1": "GFAP and UCH-L1 as TBI diagnostic biomarkers",
@@ -322,20 +322,20 @@
         "entities": "tau, mTBI, TBI"
       },
       {
+        "pmid": "43009027",
+        "title": "Pro-inflammatory infiltrating T cells promote persistent microglial activation and neuronal loss following SAH.",
+        "authors": "Moro F, Mazzone E, Vasco C, Bataclan M, Threja S et al.",
+        "year": 2026,
+        "journal": "Neurobiology of disease",
+        "entities": "neuroinflammation"
+      },
+      {
         "pmid": "42799927",
         "title": "Sunflower oil-loaded lycopene protects intestinal barrier integrity following traumatic brain injury.",
         "authors": "Lin T, Liu Q, Liu M, Chen X, Huang L et al.",
         "year": 2026,
         "journal": "Journal of molecular histology",
         "entities": "GFAP, UCH-L1, S100B, NfL, IL-6, TNF-\u03b1, IL-1\u03b2, TBI, NSE"
-      },
-      {
-        "pmid": "42792797",
-        "title": "Traumatic Brain Injury and the Road to Alzheimer's Disease.",
-        "authors": "Kaveh R, Kamari F, H\u00f8ilund-Carlsen PF, Blaabjerg M, Christensen AA et al.",
-        "year": 2026,
-        "journal": "Biomedicines",
-        "entities": "ROS, tau, neuroinflammation, oxidative stress, BBB, TBI, Alzheimer"
       }
     ],
     "nqo2": [
@@ -825,7 +825,7 @@
     {
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 725
+      "paper_count": 726
     },
     {
       "name": "NfL",

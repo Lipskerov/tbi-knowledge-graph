@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T14:59:37.837847",
-  "n_papers": 7375,
+  "generated_at": "2027-01-01T15:44:30.130166",
+  "n_papers": 7376,
   "n_entities": 115,
   "n_edges": 764,
   "cluster_stats": {
     "aging_neuro": 1905,
     "exosomal_rna": 403,
     "gfap_uchl1": 793,
-    "nfl_tau": 809,
+    "nfl_tau": 810,
     "nqo2": 385,
     "ppcs_prognosis": 1037,
     "qr2_inhibitors": 5,
@@ -62,7 +62,7 @@
       "id": 32,
       "name": "neuroinflammation",
       "type": "pathway",
-      "paper_count": 725,
+      "paper_count": 726,
       "centrality": 0.386
     },
     {
